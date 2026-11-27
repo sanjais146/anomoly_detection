@@ -1,0 +1,21 @@
+{
+  "requests": 100,
+  "threads": 1,
+  "p50_ms": 2.8689000000667875,
+  "p95_ms": 24.931445000265736,
+  "peak_working_set_mib": 292.45703125,
+  "example": {
+    "day": "2013-12-27",
+    "reviewer": "A3KO6JEVS1FJ8X",
+    "product": "B00000J1UQ"
+  },
+  "response": {
+    "prior_reviewer_reviews": 1,
+    "prior_product_reviews": 85,
+    "threshold": 0.42138436436653137,
+    "as_of": "2013-12-27",
+    "status": "scored",
+    "score": 0.005069607403129339,
+    "alert": false
+  }
+}

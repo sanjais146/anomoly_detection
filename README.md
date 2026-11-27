@@ -1,69 +1,48 @@
-# E-Commerce Anomaly Detection using Temporal Graph Attention Networks
+# E-commerce anomaly detection · Phase 1
 
-**Status:** Final Master Deployment
-**Primary Model:** PyTorch TGAT (`HybridAmazonModel`)
-**Primary Dataset:** Amazon Electronics
+This version scores an Amazon reviewer–product link using earlier review history. Use the tagged Phase 1 release for review. The upstream application and its historical metrics are preserved at `baseline/upstream-fdac653`. The Phase 1 dashboard also exposes the upstream application at `/legacy` when using the combined entry point.
 
-This repository contains the complete, executable pipeline for **E-Commerce Anomaly Detection**. The project utilizes Temporal Graph Attention Networks (TGAT) to model the evolving topology of user-product interactions, successfully identifying structurally unexpected (anomalous) links without relying on static rules or fabricated fraud labels.
+## Academic demonstration
 
----
+From the repository root, use a Python environment with the tested packages. The recorded environment is Windows x64, Python 3.14.7, CPU. The event streams, seed-13 checkpoint and measured results are included. No external data download or tunnel is required for local replay.
 
-## 1. System Architecture (The Amazon TGAT Pipeline)
+```sh
+python -m pip install -r requirements-phase1.txt
+python -m uvicorn phase1.api:app --host 127.0.0.1 --port 8000
+```
 
-The final system models **Amazon Electronics** interactions as a bipartite temporal graph (Users → Reviews → Products). 
+1. Open http://127.0.0.1:8000/ . The page loads an actual held-out Electronics review. Read the previous reviewer and product counts and submit it again. Its score is deterministic.
+2. Use reviewer `A3KO6JEVS1FJ8X`, ASIN `B00000J1UQ`, and day `2013-12-27`. Move the date forward one day. The review enters the history only after its UTC day has ended. Try a new product ID to see the explicit abstention.
+3. Read the uniform and popularity-matched results below the form. The API exposes the full report at `/results` and the request schema at `/docs`.
+4. Run the future-event perturbation and API parity tests, then show the [Phase 1 experimental report](reports/phase1/REVIEW.md). Use the archived F1 only for the historical sampled-link task.
 
-### How it Works
-- **Graph Construction:** Reviewer IDs and Product ASINs become nodes. The reviews are time-stamped edges.
-- **Causal Masking:** The `CausalAmazonEncoder` ensures that when evaluating an interaction at time $t$, only strictly prior historical interactions ($t_{hist} < t$) are aggregated. Future leakage is mathematically prevented.
-- **Temporal Decay:** The network independently learned a decay parameter $\tau = 0.431$ (half-life ≈ 1.6 days), dynamically down-weighting older interactions.
-- **Anomaly Scoring:** The model attempts to reconstruct the link. The anomaly score is $1 - \sigma(E_u \cdot E_p)$. If the topological history strongly suggests the user and product should not interact, the score is high (Anomaly). 
+## Reproduce the experiments
 
-### Live Dashboard & API
-The system is deployed as a live **FastAPI** backend powering a dense, dark-mode **Vercel-inspired Analytics Command Center**. The dashboard executes cold-start demo inference through the frozen PyTorch checkpoint (`models/amazon_tgat.pt`).
+```sh
+python -m src.train_amazon_tgat
+python -m phase1.experiment february
+python -m pytest tests -q
+```
 
----
+Each command trains three seeds on the uniform policy, evaluates both candidate policies and writes its results to `reports/phase1/`. Re-running the experiments overwrites the derived reports and fitted phase checkpoints. The upstream checkpoint stays in `models/`. For the combined FastAPI service use `python -m uvicorn app.main:app`; its root opens the Phase 1 demo. The Colab notebook can check out the supplied Git bundle using the Files panel.
 
-## 2. Historical Research Context (IEEE-CIS Benchmark)
+### Rebuild the two data inputs
 
-To maintain scientific integrity and provide context, we preserve our prior research on the **IEEE-CIS Transaction Fraud Detection** dataset. 
+Download the [McAuley Electronics raw gzip](https://snap.stanford.edu/data/amazon/productGraph/categoryFiles/reviews_Electronics.json.gz) and the March 2026 CSV ZIP from the [Amazon campaign data release](https://bretthollenbeck.com/fake-reviews-data/). Run:
 
-- **Task:** Supervised Fraud Classification (`isFraud`).
-- **Model:** E10 Static Causal CatBoost Ensemble.
-- **Result:** **62.25% Test F1**
+```sh
+python -m phase1.prepare reviews_Electronics.json.gz --campaign public_reviews_dataset_cleaned.csv_.zip
+python -m phase1.campaign_census public_reviews_dataset_cleaned.csv_.zip
+```
 
-**Important Distinction:** The 62.25% F1 is a historical supervised fraud classification benchmark. It is *not* the score of the unsupervised Amazon TGAT anomaly detector. The systems are explicitly separated to prevent dataset and metric conflation.
+Preparation checks the SHA-256 of the first 20,000 raw Electronics lines and the full campaign ZIP. It writes four columns per event and sorts by UTC day and IDs. The second cohort comprises all reviews dated February 2020 in the cleaned release. It starts with an empty history. Campaign evidence is used only by the separate descriptive census. The original dashboard JSON is excluded from both experiments.
 
----
+### Restore the Git checkpoint
 
-## 3. How to Run
+```sh
+git clone -b phase-1-baseline phase1-review.bundle review
+cd review
+git checkout v0.3-baseline
+```
 
-### Google Colab
-
-1. Open `colab/run_demo.ipynb` in Google Colab.
-2. Configure the required Colab Secret(s) (e.g., `NGROK_AUTHTOKEN`).
-3. Run all cells.
-4. Wait for FastAPI and ngrok to start.
-5. Open the generated public URL.
-6. Use `/docs` on the same URL for API documentation.
-
-*Note: Google Colab is the ONLY supported execution environment for this project. Local installation is not supported.*
-
----
-
-## 4. Documentation & Audits
-
-Comprehensive final audits and reports are located in the `reports/` and `docs/` directories:
-- **`reports/master_project_consistency_audit.md`** - Answers all dataset, identity, and artifact questions.
-- **`reports/final_dataset_decision.md`** - Justification for Amazon Electronics.
-- **`reports/final_anomaly_definition.md`** - Mathematical definition of the anomaly score.
-- **`reports/final_tgat_audit.md`** - Checkpoint and model architecture audit.
-- **`reports/final_system_acceptance_audit.md`** - Final PASS/FAIL matrix.
-- **`docs/viva_explanations.md`** - Explanations and defenses for the final viva.
-- **`docs/final_demo_script.md`** - Step-by-step instructions for demonstrating the live system.
-
----
-
-## 5. Security & Scientific Integrity
-- **No Fabricated Data:** The dashboard visualizes a real 100-record sample of Amazon Electronics. No synthetic interactions, fake users, or random math functions are used.
-- **Verified Execution:** Every anomaly score in the UI is generated by a live tensor pass through `models/amazon_tgat.pt`.
-- **No Secrets:** No Ngrok tokens, GitHub PATs, or API keys are committed to this repository.
+If Git LFS attempts network access for the historical IEEE-CIS CatBoost weights, set `GIT_LFS_SKIP_SMUDGE=1` before cloning. The Phase 1 experiment and its Amazon checkpoint do not depend on those weights.

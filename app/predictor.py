@@ -90,5 +90,12 @@ predictor_instance = None
 def get_predictor():
     global predictor_instance
     if predictor_instance is None:
+        for filename in ("e10_base.cbm", "e10_deep.cbm", "e10_weight.cbm"):
+            path = os.path.join("models", filename)
+            if not os.path.isfile(path):
+                return None
+            with open(path, "rb") as model_file:
+                if model_file.read(42).startswith(b"version https://git-lfs.github.com/spec/"):
+                    return None
         predictor_instance = E10EnsemblePredictor()
     return predictor_instance

@@ -27,7 +27,8 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
-from fastapi.responses import FileResponse, JSONResponse
+from fastapi.responses import FileResponse, JSONResponse, RedirectResponse
+from phase1.api import app as phase1_app
 
 # Old schemas/predictors for baseline comparison
 from app.schemas import TransactionInput
@@ -64,6 +65,12 @@ class AmazonInteractionInput(BaseModel):
 
 @app.get("/")
 def read_root():
+    return RedirectResponse("/phase1/")
+
+app.mount("/phase1", phase1_app)
+
+@app.get("/legacy")
+def legacy_dashboard():
     if os.path.exists("frontend/index.html"):
         return FileResponse("frontend/index.html")
     return {"message": "Amazon E-Commerce Anomaly Detection API. Visit /docs."}
@@ -219,6 +226,8 @@ def predict_ieee_transaction(tx: TransactionInput):
         if e10 is None:
             raise HTTPException(status_code=503, detail="E10 model not loaded")
         return e10.predict(tx.dict())
+    except HTTPException:
+        raise
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
