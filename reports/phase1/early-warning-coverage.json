@@ -1,0 +1,22 @@
+{
+  "labeled_products": 423,
+  "review_history_start": "2020-02-01",
+  "development_posts": [
+    "2020-03-01",
+    "2020-04-24"
+  ],
+  "days_before_post": {
+    "1": {
+      "previously_seen": 351,
+      "review_in_trailing_week": 255
+    },
+    "3": {
+      "previously_seen": 345,
+      "review_in_trailing_week": 249
+    },
+    "7": {
+      "previously_seen": 332,
+      "review_in_trailing_week": 233
+    }
+  }
+}
