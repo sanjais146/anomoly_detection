@@ -36,3 +36,19 @@ Run from the repository root using the pinned Phase 1 environment:
 The command regenerates the trusted local fitted estimator in reports/phase1/early-warning.joblib and the dashboard forecasts in frontend/phase1/early-warning.json. The preceding coverage study is reproducible using python -m phase1.early_warning_coverage with the same archive.
 
 Of the 221 labeled products, 172 were present in at least one eligible risk set in the week before recruitment. In the demo, select April 10, 2020: B082W5V95W appears on the watchlist and its recorded post is dated April 15. This is one of three correct alerts across all 60 slots. Two independent training runs reproduced identical forecast JSON (SHA-256 2a55c20d3cb2666788210af36aab642904b5ea16781bbc53e9af82bde82080d6).
+
+## Audit of the frozen forecasts
+
+The audit loads the saved estimator and verifies exact agreement with every released learned watchlist before exporting dated evidence and the five alert slots for each detector. Each sensitivity scenario changes a single input group. The volume scenario sets current count to the previous week and the ratio to one. The rating scenario masks both rating features. The coordination scenario sets both overlap features to zero. Other inputs stay fixed, so a hypothetical scenario may not correspond to an actual review history. Differences measure model sensitivity and cannot establish causal effects.
+
+On April 10, B082W5V95W had 12 recent reviews following five the preceding week. Matching the prior week's volume changed its score from 0.03585 to 0.02126. Only the learned queue selected it that day. Its recruitment post followed five days later.
+
+Uniform random selection with the same risk sets, five daily slots and independent seven-day cooldown histories averaged 1.86 distinct captures across 500 seeded trials. Median capture was two and the middle 95% ranged from zero to five. This describes simulated selection on these particular days. The learned model's three captures fall within that range.
+
+Of the 218 missed products, 49 never entered an eligible risk set in the advance window, four achieved a best rank of 6–25, and 165 never ranked above 26th. Zero reached the top five during cooldown. Ranking among visible products accounted for the largest group of misses.
+
+To regenerate the audit from the frozen model, run:
+
+    python -m phase1.forecast_audit path/to/campaigns.zip
+
+Choose a date and watchlisted product to inspect its score sensitivity and dated review activity. The detector selector lists each method's actual daily slots. Reveal outcomes to audit those selections against documented posts.

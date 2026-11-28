@@ -52,6 +52,11 @@ def lead(day, product, posts):
     return delta if 1 <= delta <= 7 else None
 
 
+def order_products(day, products, scores):
+    ties = [hashlib.sha256(f"{day}|{p}".encode()).digest() for p in products]
+    return sorted(range(len(products)),key=lambda i:(-scores[i],ties[i]))
+
+
 def replay(model, snapshots, dates):
     past = {m:{} for m in METHODS}
     alerts = {m:[] for m in METHODS}
@@ -62,10 +67,9 @@ def replay(model, snapshots, dates):
         volumes, overlap = x[:,2], x[:,8]
         scores = dict(learned=model.predict_proba(x)[:,1], volume=volumes, overlap=overlap,
                       fusion=(rankdata(volumes)+rankdata(overlap))/2, tgat=tgat)
-        ties = [hashlib.sha256(f"{day}|{p}".encode()).digest() for p in products]
         queue = []
         for method, values in scores.items():
-            order = sorted(range(len(products)),key=lambda i:(-values[i],ties[i]))
+            order = order_products(day,products,values)
             selected = 0
             for rank, i in enumerate(order,1):
                 p = products[i]
@@ -97,8 +101,7 @@ def metrics(alerts, posts, dates):
                 median_lead=median(hits.values()) if hits else None,alerts=len(alerts))
 
 
-def run(archive):
-    events, posts = read_archive(archive)
+def make_snapshots(events):
     daily = defaultdict(list)
     for row in events:
         daily[row[0]].append(row)
@@ -115,6 +118,12 @@ def run(archive):
         tg_scores = [latest[p][1] if p in latest and latest[p][0]>day-28 else -1 for p in products]
         snapshots[day] = products,x,partners,tg_scores
 
+    return snapshots
+
+
+def run(archive):
+    events, posts = read_archive(archive)
+    snapshots = make_snapshots(events)
     x = np.concatenate([snapshots[d][1] for d in TRAIN])
     y = [bool(lead(d,p,posts)) for d in TRAIN for p in snapshots[d][0]]
     candidates = []

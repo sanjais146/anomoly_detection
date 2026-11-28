@@ -4,7 +4,7 @@ This version scores an Amazon reviewer–product link using earlier review histo
 
 ## Seven-day early warning
 
-Open the [historical watchlist](http://127.0.0.1:8000/phase1/#early-warning), select a prediction date, then reveal the next seven days. The [training and evaluation report](reports/phase1/EARLY_WARNING.md) documents the fitted model, development split and baseline results.
+Open the [historical watchlist](http://127.0.0.1:8000/phase1/#early-warning), select a prediction date, inspect model sensitivity or compare detector queues, then reveal the next seven days. The [training and evaluation report](reports/phase1/EARLY_WARNING.md) documents the fitted model, development split and baseline results.
 
 ## Campaign investigation demo
 
@@ -51,7 +51,7 @@ Preparation checks the SHA-256 of the first 20,000 raw Electronics lines and the
 ```sh
 git clone -b phase-1-baseline phase1-review.bundle review
 cd review
-git checkout v0.3.7-early-warning
+git checkout v0.3.8-forecast-audit
 ```
 
 If Git LFS attempts network access for the historical IEEE-CIS CatBoost weights, set `GIT_LFS_SKIP_SMUDGE=1` before cloning. The Phase 1 experiment and its Amazon checkpoint do not depend on those weights.

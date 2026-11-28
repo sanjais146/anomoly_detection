@@ -40,3 +40,35 @@ def test_saved_watchlist_outcomes_and_budget():
     bounds = [date.fromisoformat(s).toordinal() for s in data["test"]]
     assert metrics(alerts,posts,range(bounds[0],bounds[1]+1)) == data["results"]["learned"]
     assert len(posts) == data["results"]["learned"]["campaigns"]
+
+
+def test_forecast_audit_matches_frozen_ledgers_and_outcomes():
+    base = ROOT/"frontend/phase1"
+    audit = json.loads((base/"forecast-audit.json").read_text())
+    frozen = json.loads((base/"early-warning.json").read_text())
+    for name, days in audit["ledger"].items():
+        first = {}
+        last = {}
+        for stamp, products in sorted(days.items()):
+            day = date.fromisoformat(stamp).toordinal()
+            assert len(set(products)) == len(products) == 5
+            for p in products:
+                assert day-last.get(p,0) >= 7
+                last[p] = day
+                if p in frozen["outcomes"] and 1 <= date.fromisoformat(frozen["outcomes"][p]).toordinal()-day <= 7:
+                    first.setdefault(p,stamp)
+        assert first == audit["first_warnings"][name]
+        assert len(first) == frozen["results"][name]["captured"]
+    assert sum(audit["misses"].values()) == frozen["results"]["learned"]["missed"]
+    assert audit["misses"]["outside_risk_set"] == len(frozen["outcomes"])-frozen["eligible_campaigns"]
+    for d in frozen["days"]:
+        assert audit["ledger"]["learned"][d["day"]] == [q["product"] for q in d["queue"]]
+        for q in d["queue"]:
+            case = audit["cases"][d["day"]][q["product"]]
+            assert case["history"][-1][:3] == [d["day"],q["recent"],q["previous"]]
+            assert all(row[0] <= d["day"] for row in case["history"])
+            if not q["shared"]:
+                assert case["score"] == case["scenarios"]["coordination"]
+    distribution = audit["random"]
+    assert sum(distribution["histogram"].values()) == distribution["trials"]
+    assert sum(int(k)*v for k,v in distribution["histogram"].items())/distribution["trials"] == distribution["mean"]
