@@ -4,6 +4,7 @@ import hashlib
 import json
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import HTMLResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel,Field
 import torch
 from phase1.history import Index,EMPTY,read_events
@@ -34,8 +35,10 @@ def health():
     return {"status":"ready","cohort":"electronics","seed":13}
 
 @app.get("/results")
-def results():
-    return json.loads((ROOT/"reports/phase1/electronics.json").read_text())
+def results(cohort: str = "electronics"):
+    if cohort not in ("electronics", "february"):
+        raise HTTPException(404, "Unknown cohort")
+    return json.loads((ROOT/"reports/phase1"/(cohort+".json")).read_text())
 
 @app.get("/example")
 def example():
@@ -61,4 +64,8 @@ def predict(q:Query):
 
 @app.get("/",response_class=HTMLResponse)
 def dashboard():
-    return (ROOT/"phase1/review.html").read_text(encoding="utf8")
+    return (ROOT/"frontend/phase1/index.html").read_text(encoding="utf8")
+
+from phase1.dashboard import router as dashboard_router
+app.include_router(dashboard_router)
+app.mount("/assets", StaticFiles(directory=ROOT/"frontend"), name="dashboard_assets")

@@ -1,0 +1,57 @@
+[
+  {
+    "cohort": "electronics",
+    "known_product_test_reviews": 2809,
+    "eligible_pairs": 2431,
+    "metrics": {
+      "all": {
+        "review_pairs": 2431,
+        "tgat": 0.5217110313847734,
+        "product_only": 0.534235858673268,
+        "recency": 0.5027680793084296,
+        "masked_reviewer": 0.5215463275905177
+      },
+      "returning_reviewer": {
+        "review_pairs": 37,
+        "tgat": 0.566934727850771,
+        "product_only": 0.5969815971407997,
+        "recency": 0.5242002421527578,
+        "masked_reviewer": 0.5480774266292138
+      }
+    },
+    "tgat_minus_product_only_ap": {
+      "weeks": 30,
+      "interval": [
+        -0.01586280153368578,
+        -0.008693466541123776
+      ]
+    },
+    "candidate_sha256": "e7607979d3fac55c4469869de00eb468094565a53fb0be17ac9a78df8bec9888"
+  },
+  {
+    "cohort": "february",
+    "known_product_test_reviews": 3259,
+    "eligible_pairs": 3175,
+    "metrics": {
+      "all": {
+        "review_pairs": 3175,
+        "tgat": 0.5168960173388747,
+        "product_only": 0.5076753628623282,
+        "recency": 0.49802517713802386,
+        "masked_reviewer": 0.5040617480512806
+      },
+      "returning_reviewer": {
+        "review_pairs": 253,
+        "tgat": 0.6425493050974465,
+        "product_only": 0.5102562827477425,
+        "recency": 0.49975397284483436,
+        "masked_reviewer": 0.5077985372866543
+      }
+    },
+    "tgat_minus_product_only_ap": {
+      "weeks": 1,
+      "interval": null
+    },
+    "candidate_sha256": "03b1f3c0d7d8c506f1d49efa82e18be484d7dad4ad769ae937a6fc74d8ad863c"
+  }
+]

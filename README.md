@@ -21,6 +21,7 @@ python -m uvicorn phase1.api:app --host 127.0.0.1 --port 8000
 ```sh
 python -m src.train_amazon_tgat
 python -m phase1.experiment february
+python -m phase1.stress_test
 python -m pytest tests -q
 ```
 
@@ -42,7 +43,7 @@ Preparation checks the SHA-256 of the first 20,000 raw Electronics lines and the
 ```sh
 git clone -b phase-1-baseline phase1-review.bundle review
 cd review
-git checkout v0.3-baseline
+git checkout v0.3.1-stress
 ```
 
 If Git LFS attempts network access for the historical IEEE-CIS CatBoost weights, set `GIT_LFS_SKIP_SMUDGE=1` before cloning. The Phase 1 experiment and its Amazon checkpoint do not depend on those weights.

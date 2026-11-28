@@ -51,3 +51,23 @@ def test_combined_dashboard_and_optional_payment_model(monkeypatch):
     monkeypatch.setattr(legacy,"get_predictor",lambda: None)
     result=client.post("/predict/ieee",json={"TransactionAmt":10,"ProductCD":"W","card1":1})
     assert result.status_code==503
+def test_double_matching_requires_similar_recency_and_degree():
+    from phase1.stress_test import matched_pairs
+    history = [(1, "a", "stale", 5), (8, "b", "target", 4),
+               (8, "c", "control", 3), (8, "d", "popular", 4),
+               (8, "e", "popular", 5), (9, "new", "target", 4)]
+    pairs = list(matched_pairs(history))
+    assert pairs == [(9, "new", "target", "control")]
+    later = history + [(10, "new", "control", 5)]
+    assert [row for row in matched_pairs(later) if row[0] <= 9] == pairs
+
+
+def test_stress_report_is_served_inside_dashboard():
+    client = TestClient(app)
+    dashboard = client.get("/")
+    assert "Matched-product stress test" in dashboard.text
+    report = client.get("/assets/phase1/stress-test.json").json()
+    assert {row["cohort"] for row in report} == {"electronics", "february"}
+    for cohort in report:
+        assert cohort["metrics"]["all"]["review_pairs"] == cohort["eligible_pairs"]
+        assert cohort["eligible_pairs"] <= cohort["known_product_test_reviews"]

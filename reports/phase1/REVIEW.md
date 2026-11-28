@@ -63,3 +63,20 @@ Use the [demonstration and data reconstruction guide](../../README.md). The hist
 All 21 active tests passed on the reviewed CPU environment, including the original 16 application tests. New checks cover tied and future timestamps, sampling with an exhausted catalog, equivalence to the original attention calculation on a common graph, API/offline parity, date limits, unseen products and the optional payment model. The combined service previously attempted to load Git LFS pointer text as CatBoost weights. Its health route now tolerates missing optional weights and the payment endpoint returns HTTP 503 in that state.
 
 A live Uvicorn process served the main dashboard, an example and 100 sequential replay requests over localhost. Median request latency was 2.87 ms and p95 was 24.93 ms on this host. Peak process working set was 292.46 MiB. This profile reuses a single warm query and does not estimate concurrent production capacity. The JSON records the measured request, threshold, history counts and response. Training used one CPU thread. Google Colab execution was not tested.
+
+## Expanded Phase 1 experiment
+
+The Model Performance screen includes a frozen-checkpoint stress test. Each alternative product must be in the same base-two buckets for both prior review count and days since its last review. Exclude products reviewed by that reviewer previously or on the same day. Exclude a pair when no eligible match exists. Training data, weights and validation decisions from the previous benchmark remain fixed. A new gradient-boosted tree sees only the 16 product-side summary features and trains on the same uniform training construction. It receives no reviewer IDs or neighbor tensors. The masked condition replaces the reviewer-side input with the unseen-reviewer representation at inference. Product-side neighbors retain their historical features.
+
+| Cohort | Eligible / previous known-product test pairs | TGAT AP | Product-only AP | TGAT AP with reviewer masked |
+|---|---:|---:|---:|---:|
+| Electronics | 2,431 / 2,809 | 0.5217 | 0.5342 | 0.5215 |
+| February | 3,175 / 3,259 | 0.5169 | 0.5077 | 0.5041 |
+
+For Electronics the TGAT minus product-only difference was −0.0125 AP. A paired bootstrap over 30 anchored seven-day blocks (500 replicates, fixed seed) gave a 95% percentile interval of −0.0159 to −0.0087. This interval conditions on the observed cohort, checkpoint and sampled alternatives. The February test window spans only one such block, so a time-block interval is unavailable.
+
+Of 253 February matched pairs with returning reviewers, TGAT achieved 0.643 AP, dropping to 0.508 when the reviewer side was masked. Electronics had only 37 such pairs. These are exploratory subgroups. Masking tests dependence on inputs and does not identify a causal effect or a fraud label. The stricter matching both changes the candidate distribution and removes unmatched observations, so differences from the former benchmark cannot be assigned solely to matching difficulty.
+
+Reproduce with `python -m phase1.stress_test`. The machine-readable dashboard artifact includes candidate fingerprints, sample sizes and all comparator values. [Stress-test results](../../frontend/phase1/stress-test.json)
+
+The expanded checkpoint is v0.3.1-stress. All 23 active tests passed. A second full audit produced a byte-identical result file.
