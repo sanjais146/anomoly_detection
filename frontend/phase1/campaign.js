@@ -47,20 +47,38 @@
             label,data:budgets.map(k=>replay.workload[k][key].captured),
             borderColor:colors[i],backgroundColor:colors[i],pointRadius:4,borderWidth:2
         })));
-        replay.days.forEach(d=>select.add(new Option(d.day,d.day)));
+        const workspaceDay = $("workspace-day");
+        for (const control of [select,workspaceDay]) {
+            replay.days.forEach(d=>control.add(new Option(d.day,d.day)));
+        }
+        $("workspace-period").textContent = "Amazon campaign development replay · "+replay.start+" through "+replay.end;
+        $("workspace-campaigns").textContent = replay.results.adjusted_overlap.campaigns;
+        $("workspace-eligible").textContent = replay.diagnostics.eligible_campaigns;
+        $("workspace-budget").textContent = replay.budget;
+        $("workspace-days").textContent = replay.days.length;
+        $("workspace-horizon").textContent = "Within seven days of recruitment at "+replay.budget+" daily slots.";
+        facts("workspace-captures",Object.entries(replay.results).sort((a,b)=>b[1].captured-a[1].captured)
+            .map(([method,r])=>[names[method],r.captured]));
         select.selectedIndex = Math.max(0,replay.days.findIndex(d=>d.queue.some(q=>q.score>0)));
         function showDay() {
             const day = replay.days[select.selectedIndex];
             $("campaign-risk").textContent = day.risk_set+" active products with prior history before cooldown.";
-            table("campaign-queue",["Product","Score","Reviews today"],day.queue.map(item=>{
-                const b=element("button",item.product);
-                b.className="btn btn-outline";
-                b.onclick=()=>showCase(item);
-                return [b,item.score.toFixed(3),item.reviews_today];
-            }));
+            workspaceDay.value = day.day;
+            for (const id of ["campaign-queue","workspace-queue"]) {
+                table(id,["Product","Score","Reviews today"],day.queue.map(item=>{
+                    const b=element("button",item.product);
+                    b.className="btn btn-outline";
+                    b.onclick=()=>{
+                        if (id==="workspace-queue") navigate("campaigns");
+                        showCase(item);
+                    };
+                    return [b,item.score.toFixed(3),item.reviews_today];
+                }));
+            }
             showCase(day.queue[0]);
         }
         select.onchange = showDay;
+        workspaceDay.onchange = ()=>{select.value=workspaceDay.value;showDay();};
         $("campaign-period").textContent = replay.start+" through "+replay.end+" · "+replay.budget+" slots per day · "+replay.cooldown+" days between alerts for the same product.";
         table("campaign-results",["Detector","Captured / campaigns","Capture","Missed","Median days","Alerts"],Object.entries(replay.results).map(([key,r])=>[names[key],r.captured+" / "+r.campaigns,pct(r.capture_rate),r.missed,r.median_detected_delay ?? "—",r.alerts]));
         const comparison = replay.diagnostics;
