@@ -32,3 +32,7 @@ Start the combined application using the README. Open Campaign Investigations, s
     python -m pytest tests -q
 
 This development cohort is selected by the source release. Absent campaign labels cannot establish false positives. The current score misses most labeled campaigns and underperforms both volume and raw overlap. Detection delay is conditional on capture and cannot independently compare speed. March and April have been used for development. Later outcomes remain reserved for prospective comparison. The next research question is whether coordination adds incremental capture to volume under the same budget.
+
+## Coverage and complementarity
+
+Of 423 labeled campaigns, 275 had at least one eligible product-day during the seven-day horizon before budget and cooldown. The other 148 had no opportunity to enter any queue under the common activity and prior-history rules. Volume and adjusted overlap captured four of the same campaigns. Volume alone captured 21 and adjusted overlap alone captured eight. All 12 adjusted-overlap captures had a positive score. Combining two complete queues would change the workload, so the union is descriptive only.

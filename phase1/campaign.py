@@ -121,10 +121,18 @@ def tgat_daily(events):
     return {key:mean(values) for key,values in output.items()}
 
 
+def captured_delays(alerts, posts):
+    hits = {}
+    for day, product in alerts:
+        start = posts.get(product)
+        if start is not None and start <= day < start + 7:
+            delay = day - start
+            hits[product] = min(hits.get(product, delay), delay)
+    return hits
+
+
 def evaluate(alerts, posts):
-    delays = [min((d-post for d, p in alerts if p==product and post<=d<post+7), default=None)
-              for product,post in posts.items()]
-    hits = [d for d in delays if d is not None]
+    hits = captured_delays(alerts, posts).values()
     return dict(campaigns=len(posts), captured=len(hits), missed=len(posts)-len(hits),
                 capture_rate=len(hits)/len(posts), median_detected_delay=median(hits) if hits else None,
                 alerts=len(alerts), distinct_alerted_products=len({p for _,p in alerts}))
@@ -169,7 +177,16 @@ def run(path):
                                       first_signal=iso(first[p]) if p in first else None,
                                       evidence=window.evidence(p,details[p])))
         daily.append(dict(day=iso(day),risk_set=len(risk),queue=queue))
+    volume = captured_delays(alerts["volume_burst"], posts).keys()
+    overlap = captured_delays(alerts["adjusted_overlap"], posts).keys()
+    eligible = captured_delays(tgat.keys(), posts)
+    positive_alerts = [(date.fromisoformat(d["day"]).toordinal() - EPOCH.toordinal(), item["product"])
+                       for d in daily for item in d["queue"] if item["score"] > 0]
+    diagnostics = dict(eligible_campaigns=len(eligible), both=len(volume & overlap),
+                       volume_only=len(volume - overlap), overlap_only=len(overlap - volume),
+                       positive_overlap_captures=len(captured_delays(positive_alerts, posts)))
     return dict(start=iso(START),end=iso(STOP-1),last_eligible_post=iso(STOP-7),
+                diagnostics=diagnostics,
                 budget=BUDGET,cooldown=COOLDOWN,window=WINDOW,
                 results={m:evaluate(alerts[m],posts) for m in METHODS},days=daily)
 

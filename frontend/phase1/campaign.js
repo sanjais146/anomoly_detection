@@ -54,6 +54,8 @@
         select.onchange = showDay;
         $("campaign-period").textContent = replay.start+" through "+replay.end+" · "+replay.budget+" slots per day · "+replay.cooldown+" days between alerts for the same product.";
         table("campaign-results",["Detector","Captured / campaigns","Capture","Missed","Median days","Alerts"],Object.entries(replay.results).map(([key,r])=>[names[key],r.captured+" / "+r.campaigns,pct(r.capture_rate),r.missed,r.median_detected_delay ?? "—",r.alerts]));
+        const comparison = replay.diagnostics;
+        $("campaign-coverage").textContent = comparison.eligible_campaigns+" campaigns had an eligible product-day during the detection window. Adjusted overlap and volume both captured "+comparison.both+" campaigns. Adjusted overlap alone captured "+comparison.overlap_only+" and volume alone captured "+comparison.volume_only+".";
         showDay();
         window.addEventListener("hashchange",()=>{if(location.hash==="#campaigns") requestAnimationFrame(()=>{network?.redraw();network?.fit();});});
     } catch(error) { fail(error); }
