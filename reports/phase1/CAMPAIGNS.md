@@ -1,0 +1,34 @@
+# Amazon campaign investigations
+
+The March–April 2020 development replay makes one decision per active product after the end of each UTC day. The target is a product with a documented recruitment post in the source campaign release. The release identifies recruited products. Shared reviewers alone cannot establish reviewer intent.
+
+## Measured results
+
+Each detector allocated five slots per day over 61 days, with a seven-day product cooldown. Capture counts each product once for an alert on the post date or the following six days. All 423 products with recorded starts from March 1 through April 24 enter the denominator, including those without an eligible review in their detection window.
+
+| Detector | Captured | Missed | Capture rate | Median days among captures |
+|---|---:|---:|---:|---:|
+| Volume burst | 25 | 398 | 5.91% | 3 |
+| Raw overlap | 14 | 409 | 3.31% | 5 |
+| Adjusted overlap | 12 | 411 | 2.84% | 5 |
+| Aggregated TGAT | 5 | 418 | 1.18% | 2 |
+
+## Ranking and evidence
+
+Every method ranks the same daily risk set of products with activity that day and product history before that day. All ranking features are computed as of the alert. A SHA-256 tie break over the date index and ASIN makes ties reproducible. A full budget can include zero-signal products.
+
+* Volume burst divides today's review count by one plus the mean daily count in the preceding 27 days.
+* Raw overlap ranks the largest count of distinct shared reviewers with another product in the trailing 28 days.
+* Adjusted overlap considers pairs with at least two shared reviewers. A reviewer touching d distinct products contributes 1/(d−1). For products with degrees a and b, the approximate expected weighted overlap under random stub matching is a b M / [E(E−1)], where E is the total distinct link count and M sums reviewer degrees over reviewers with degree above one. Ranking takes the largest positive excess divided by the square root of one plus its expectation. This heuristic score has no probability interpretation.
+* TGAT averages same-day interaction anomaly scores using the frozen February seed checkpoint. Each interaction uses history strictly before its day. Daily aggregation aligns the decision time with the other detectors.
+
+The dashboard lists the dates of each contributing review link. Removing the largest-weight reviewer deletes their links across the window, recomputes graph degrees and the expectation, and reselects the best partner. The displayed graph retains the original alert for reference.
+
+## Demonstration and reproduction
+
+Start the combined application using the README. Open Campaign Investigations, select a date and product, inspect dated links, and remove the strongest reviewer. The replay works offline. To regenerate with the checksum-verified original campaign ZIP, run:
+
+    python -m phase1.campaign public_reviews_dataset_cleaned.csv_.zip
+    python -m pytest tests -q
+
+This development cohort is selected by the source release. Absent campaign labels cannot establish false positives. The current score misses most labeled campaigns and underperforms both volume and raw overlap. Detection delay is conditional on capture and cannot independently compare speed. March and April have been used for development. Later outcomes remain reserved for prospective comparison. The next research question is whether coordination adds incremental capture to volume under the same budget.

@@ -2,6 +2,10 @@
 
 This version scores an Amazon reviewer–product link using earlier review history. Use the tagged Phase 1 release for review. The upstream application and its historical metrics are preserved at `baseline/upstream-fdac653`. The Phase 1 dashboard also exposes the upstream application at `/legacy` when using the combined entry point.
 
+## Campaign investigation demo
+
+Run `python -m uvicorn app.main:app --host 127.0.0.1 --port 8000` and open [Campaign Investigations](http://127.0.0.1:8000/phase1/#campaigns). Select an alert to inspect dated reviewer links and the score after removing one reviewer. See the [campaign benchmark](reports/phase1/CAMPAIGNS.md) for measured results and regeneration instructions.
+
 ## Academic demonstration
 
 From the repository root, use a Python environment with the tested packages. The recorded environment is Windows x64, Python 3.14.7, CPU. The event streams, seed-13 checkpoint and measured results are included. No external data download or tunnel is required for local replay.
@@ -36,14 +40,14 @@ python -m phase1.prepare reviews_Electronics.json.gz --campaign public_reviews_d
 python -m phase1.campaign_census public_reviews_dataset_cleaned.csv_.zip
 ```
 
-Preparation checks the SHA-256 of the first 20,000 raw Electronics lines and the full campaign ZIP. It writes four columns per event and sorts by UTC day and IDs. The second cohort comprises all reviews dated February 2020 in the cleaned release. It starts with an empty history. Campaign evidence is used only by the separate descriptive census. The original dashboard JSON is excluded from both experiments.
+Preparation checks the SHA-256 of the first 20,000 raw Electronics lines and the full campaign ZIP. It writes four columns per event and sorts by UTC day and IDs. The second cohort comprises all reviews dated February 2020 in the cleaned release. It starts with an empty history. Campaign evidence is used by the separate descriptive census and product campaign benchmark. The original dashboard JSON is excluded from both experiments.
 
 ### Restore the Git checkpoint
 
 ```sh
 git clone -b phase-1-baseline phase1-review.bundle review
 cd review
-git checkout v0.3.1-stress
+git checkout v0.3.2-campaign
 ```
 
 If Git LFS attempts network access for the historical IEEE-CIS CatBoost weights, set `GIT_LFS_SKIP_SMUDGE=1` before cloning. The Phase 1 experiment and its Amazon checkpoint do not depend on those weights.
