@@ -27,3 +27,7 @@ For Phase 2 approval, use a product-day ranker combining within-day volume-burst
 ## Final verification
 
 All 26 repository tests passed on the release workspace. Two independent campaign replays produced SHA-256 `c3c54fd10667e5d6ebc0f7362761f31272eb76636c1fe447486ee31636bfac8d` for the published JSON. Local HTTP checks loaded the campaign dashboard and its diagnostics, and submitted the supplied example to the interaction scoring endpoint successfully.
+
+## Expanded Phase 1 checkpoint
+
+The subsequent scope expansion adds five independently replayed daily capacities and a breakdown of missed campaigns to the Campaign Investigations dashboard. Volume ranked first at each measured capacity. Of the 263 eligible campaigns missed by the five-slot adjusted overlap queue, 232 never produced a positive coordination score. See the [capacity study](CAMPAIGNS.md#investigator-capacity-and-missed-campaigns) for the complete matrix, definitions and interpretation. The expanded checkpoint is `v0.3.4-capacity`. The verification hash above refers to the earlier five-slot release.

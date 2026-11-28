@@ -56,6 +56,21 @@
         table("campaign-results",["Detector","Captured / campaigns","Capture","Missed","Median days","Alerts"],Object.entries(replay.results).map(([key,r])=>[names[key],r.captured+" / "+r.campaigns,pct(r.capture_rate),r.missed,r.median_detected_delay ?? "—",r.alerts]));
         const comparison = replay.diagnostics;
         $("campaign-coverage").textContent = comparison.eligible_campaigns+" campaigns had an eligible product-day during the detection window. Adjusted overlap and volume both captured "+comparison.both+" campaigns. Adjusted overlap alone captured "+comparison.overlap_only+" and volume alone captured "+comparison.volume_only+".";
+        const capacity = $("campaign-capacity");
+        Object.keys(replay.workload).forEach(k=>capacity.add(new Option(k,k)));
+        capacity.value = String(replay.budget);
+        function showWorkload() {
+            table("campaign-workload",["Detector","Captured","Missed","Alerts reviewed","Median delay (days)"],
+                Object.entries(replay.workload[capacity.value]).map(([key,r])=>
+                    [names[key],r.captured,r.missed,r.alerts,r.median_detected_delay ?? "—"]));
+        }
+        capacity.onchange = showWorkload;
+        showWorkload();
+        const misses = replay.miss_reasons;
+        table("campaign-misses",["Observation during detection window","Missed campaigns"],[
+            ["No review observed",misses.no_reviews],["Reviews only on a first-seen product day",misses.no_prior_product],
+            ["Eligible but no positive coordination score",misses.no_positive_overlap],
+            ["Positive coordination score but no alert within the window",misses.positive_unselected]]);
         showDay();
         window.addEventListener("hashchange",()=>{if(location.hash==="#campaigns") requestAnimationFrame(()=>{network?.redraw();network?.fit();});});
     } catch(error) { fail(error); }

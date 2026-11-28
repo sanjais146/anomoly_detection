@@ -36,3 +36,14 @@ def test_release_budget_cooldown_and_evidence_dates():
                     for stamp in (r["focal_day"],r["partner_day"]):
                         assert 0 <= day-date.fromisoformat(stamp).toordinal() < replay["window"]
     assert all(r["alerts"] == len(replay["days"])*replay["budget"] for r in replay["results"].values())
+
+
+def test_capacity_replays_and_missed_campaign_partition():
+    replay = json.loads(OUTPUT.read_text())
+    standard = replay["results"]["adjusted_overlap"]
+    assert replay["workload"][str(replay["budget"])] == replay["results"]
+    assert sum(replay["miss_reasons"].values()) == standard["missed"]
+    for slots, methods in replay["workload"].items():
+        for r in methods.values():
+            assert r["alerts"] <= int(slots) * len(replay["days"])
+            assert r["captured"] + r["missed"] == standard["campaigns"]

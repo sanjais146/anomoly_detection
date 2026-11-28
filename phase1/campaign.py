@@ -23,6 +23,7 @@ START = (date(2020, 3, 1) - EPOCH).days
 STOP = (date(2020, 5, 1) - EPOCH).days  # exclusive
 WINDOW, BUDGET, COOLDOWN = 28, 5, 7
 METHODS = ("adjusted_overlap", "raw_overlap", "volume_burst", "tgat")
+BUDGETS = (1, 3, BUDGET, 10, 20)
 OUTPUT = ROOT / "frontend/phase1/campaign-replay.json"
 
 
@@ -144,8 +145,9 @@ def run(path):
     for row in events:
         by_day[row[0]].append(row)
     tgat = tgat_daily(events)
-    past = {m:{} for m in METHODS}
-    alerts = {m:[] for m in METHODS}
+    past = {(k,m):{} for k in BUDGETS for m in METHODS}
+    selections = {(k,m):[] for k in BUDGETS for m in METHODS}
+    positive_days = []
     first, daily = {}, []
     for day in range(START,STOP):
         history = [e for d in range(day-WINDOW+1,day+1) for e in by_day[d]]
@@ -160,33 +162,43 @@ def run(path):
             adjusted = best["score"] if best else 0.
             if adjusted > 0:
                 first.setdefault(p,day)
+                positive_days.append((day,p))
             values[p] = dict(adjusted_overlap=adjusted, raw_overlap=raw,
                              volume_burst=counts[p]/(1+(totals[p]-counts[p])/(WINDOW-1)),
                              tgat=tgat[day,p])
             details[p] = best
         queue = []
         for method in METHODS:
-            allowed = [p for p in risk if day-past[method].get(p,-100000)>=COOLDOWN]
-            # Shared reproducible tie breaker, including zero-evidence budget fillers.
-            allowed.sort(key=lambda p:(-values[p][method],hashlib.sha256(f"{day}|{p}".encode()).digest()))
-            for p in allowed[:BUDGET]:
-                past[method][p]=day
-                alerts[method].append((day,p))
-                if method=="adjusted_overlap":
-                    queue.append(dict(product=p,score=values[p][method],reviews_today=counts[p],
-                                      first_signal=iso(first[p]) if p in first else None,
-                                      evidence=window.evidence(p,details[p])))
+            ranked = sorted(risk, key=lambda p:(-values[p][method],hashlib.sha256(f"{day}|{p}".encode()).digest()))
+            for capacity in BUDGETS:
+                key = capacity, method
+                allowed = [p for p in ranked if day-past[key].get(p,-100000)>=COOLDOWN]
+                for p in allowed[:capacity]:
+                    past[key][p]=day
+                    selections[key].append((day,p))
+                    if key == (BUDGET,"adjusted_overlap"):
+                        queue.append(dict(product=p,score=values[p][method],reviews_today=counts[p],
+                                          first_signal=iso(first[p]) if p in first else None,
+                                          evidence=window.evidence(p,details[p])))
         daily.append(dict(day=iso(day),risk_set=len(risk),queue=queue))
+    alerts = {m:selections[BUDGET,m] for m in METHODS}
     volume = captured_delays(alerts["volume_burst"], posts).keys()
     overlap = captured_delays(alerts["adjusted_overlap"], posts).keys()
     eligible = captured_delays(tgat.keys(), posts)
+    active = captured_delays(((day,p) for day,_,p,_ in events), posts).keys()
+    positive = captured_delays(positive_days, posts).keys()
+    missed = posts.keys() - overlap
+    miss_reasons = dict(no_reviews=len(missed-active), no_prior_product=len((missed & active)-eligible.keys()),
+                        no_positive_overlap=len((missed & eligible.keys())-positive),
+                        positive_unselected=len(missed & positive))
+    workload = {k:{m:evaluate(selections[k,m],posts) for m in METHODS} for k in BUDGETS}
     positive_alerts = [(date.fromisoformat(d["day"]).toordinal() - EPOCH.toordinal(), item["product"])
                        for d in daily for item in d["queue"] if item["score"] > 0]
     diagnostics = dict(eligible_campaigns=len(eligible), both=len(volume & overlap),
                        volume_only=len(volume - overlap), overlap_only=len(overlap - volume),
                        positive_overlap_captures=len(captured_delays(positive_alerts, posts)))
     return dict(start=iso(START),end=iso(STOP-1),last_eligible_post=iso(STOP-7),
-                diagnostics=diagnostics,
+                diagnostics=diagnostics, workload=workload, miss_reasons=miss_reasons,
                 budget=BUDGET,cooldown=COOLDOWN,window=WINDOW,
                 results={m:evaluate(alerts[m],posts) for m in METHODS},days=daily)
 

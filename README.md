@@ -15,7 +15,7 @@ python -m pip install -r requirements-phase1.txt
 python -m uvicorn phase1.api:app --host 127.0.0.1 --port 8000
 ```
 
-1. Open the standalone service at http://127.0.0.1:8000/ and select **Campaign Investigations**. Choose March 1 and product B07M6R3CPB. Inspect its shared reviewers and remove the strongest contributor. Scroll down to compare campaign capture at equal daily workload.
+1. Open the standalone service at http://127.0.0.1:8000/ and select **Campaign Investigations**. Choose March 1 and product B07M6R3CPB. Inspect its shared reviewers and remove the strongest contributor. Scroll down and change Daily alert slots to compare campaign capture across investigator capacities. Inspect the reasons the five-slot queue missed campaigns.
 2. In **Analyze Interaction**, load an example and score it. Change the product ID to an unseen value to demonstrate abstention.
 3. In **Model Performance**, switch the candidate policy and cohort. Compare the change in average precision with the product-matched stress test.
 4. Use the [final Phase 1 review](reports/phase1/COMPLETION.md) for limitations, measured results and the Phase 2 proposal.
@@ -47,7 +47,7 @@ Preparation checks the SHA-256 of the first 20,000 raw Electronics lines and the
 ```sh
 git clone -b phase-1-baseline phase1-review.bundle review
 cd review
-git checkout v0.3.3-phase1-final
+git checkout v0.3.4-capacity
 ```
 
 If Git LFS attempts network access for the historical IEEE-CIS CatBoost weights, set `GIT_LFS_SKIP_SMUDGE=1` before cloning. The Phase 1 experiment and its Amazon checkpoint do not depend on those weights.

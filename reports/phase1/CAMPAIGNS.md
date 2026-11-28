@@ -36,3 +36,19 @@ This development cohort is selected by the source release. Absent campaign label
 ## Coverage and complementarity
 
 Of 423 labeled campaigns, 275 had at least one eligible product-day during the seven-day horizon before budget and cooldown. The other 148 had no opportunity to enter any queue under the common activity and prior-history rules. Volume and adjusted overlap captured four of the same campaigns. Volume alone captured 21 and adjusted overlap alone captured eight. All 12 adjusted-overlap captures had a positive score. Combining two complete queues would change the workload, so the union is descriptive only.
+
+## Investigator capacity and missed campaigns
+
+The expanded replay varies the available slots per day. Each detector and capacity maintains its own alert history and seven-day cooldown. Changing the capacity can change tomorrow's queue. The inspected product cases on the dashboard use the original five-slot setting.
+
+| Slots/day | Adjusted overlap | Raw overlap | Volume burst | Aggregated TGAT |
+|---:|---:|---:|---:|---:|
+| 1 | 3 | 4 | 7 | 2 |
+| 3 | 9 | 8 | 15 | 3 |
+| 5 | 12 | 14 | 25 | 5 |
+| 10 | 32 | 27 | 36 | 10 |
+| 20 | 46 | 53 | 58 | 27 |
+
+Entries count captured campaigns among the same 423 development labels. The capacity sweep is descriptive. Five slots remains the reference workload for the proposed prospective comparison.
+
+At five slots, the adjusted coordination detector missed 411 campaigns. Of these, 139 had no review during the seven-day horizon and nine had reviews only on a first-seen product day. Another 232 entered the risk set but never earned a positive coordination score. The remaining 31 produced a positive score but received no alert within the horizon under ranking and cooldown. These categories partition the misses. Among eligible misses, lack of positive shared-reviewer evidence was more common than failure to select an available positive signal.
