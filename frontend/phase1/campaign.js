@@ -4,6 +4,9 @@
     const select = $("campaign-day");
     let network;
     function showCase(item) {
+        $("campaign-queue").querySelectorAll("button").forEach(button=>{
+            button.setAttribute("aria-pressed",String(button.textContent===item.product));
+        });
         const evidence = item.evidence;
         facts("campaign-details", [["Product",item.product],["Coordination score",item.score.toFixed(3)],
             ["First positive score in replay",item.first_signal || "None"],["Partner product",evidence?.partner || "None"],
@@ -38,6 +41,12 @@
     }
     try {
         const replay = await api("assets/phase1/campaign-replay.json");
+        const budgets = Object.keys(replay.workload).sort((a,b)=>Number(a)-Number(b));
+        const colors = ["#5c48b9","#a04a77","#148176","#57667c"];
+        plot("capacity-chart","line",budgets.map(k=>k+" slots"),Object.entries(names).map(([key,label],i)=>({
+            label,data:budgets.map(k=>replay.workload[k][key].captured),
+            borderColor:colors[i],backgroundColor:colors[i],pointRadius:4,borderWidth:2
+        })));
         replay.days.forEach(d=>select.add(new Option(d.day,d.day)));
         select.selectedIndex = Math.max(0,replay.days.findIndex(d=>d.queue.some(q=>q.score>0)));
         function showDay() {

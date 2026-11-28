@@ -42,6 +42,8 @@ function go(tab) {
     const link=document.querySelector('.nav-item[data-tab="'+CSS.escape(tab)+'"]');
     if (!link) return go("overview");
     document.querySelectorAll(".nav-item,.tab-content").forEach(e=>e.classList.remove("active"));
+    document.querySelector(".nav-item[aria-current]")?.removeAttribute("aria-current");
+    link.setAttribute("aria-current","page");
     link.classList.add("active");$("tab-"+tab).classList.add("active");
     $("page-title").textContent=link.innerText.replace(/[\uE000-\uF8FF]/g,"").trim();
     document.querySelector(".content-scroll").scrollTop=0;
@@ -54,11 +56,14 @@ async function analyze(){
     const q=Object.fromEntries(["reviewer","product","day"].map(k=>[k,$(k).value]));
     const response=await api("score",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(q)});
     const status=response.score===null?"Unseen product · no score":response.alert?"Above alert threshold":"Below alert threshold";
-    facts("answer",[["Decision",status],["Validation threshold",response.threshold.toFixed(4)],["Prior reviewer reviews",response.prior_reviewer_reviews],["Prior product reviews",response.prior_product_reviews],["History cutoff (exclusive)",response.as_of]]);
+    facts("answer",[["Decision",status],["Product assessed",q.product],["Validation threshold",response.threshold.toFixed(4)],["Prior reviewer reviews",response.prior_reviewer_reviews],["Prior product reviews",response.prior_product_reviews],["History cutoff (exclusive)",response.as_of]]);
     if(response.score!==null){
         const value=element("div",response.score.toFixed(4));value.className="score";
         const meter=element("div","");meter.className="meter";const bar=element("i","");bar.style.width=pct(response.score);meter.append(bar);
-        $("answer").prepend(value,meter);
+        const marker=element("b","");marker.className="threshold-marker";marker.style.left=pct(response.threshold);meter.append(marker);
+        const caption=element("p","TGAT anomaly score");caption.className="score-caption";
+        const scale=element("p","0 to 1 · Marker shows the validation threshold");scale.className="score-scale";
+        $("answer").prepend(caption,value,meter,scale);
     }
 }
 function action(q) {
