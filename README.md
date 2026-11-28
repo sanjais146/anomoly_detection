@@ -2,6 +2,10 @@
 
 This version scores an Amazon reviewer–product link using earlier review history. Use the tagged Phase 1 release for review. The upstream application and its historical metrics are preserved at `baseline/upstream-fdac653`. The Phase 1 dashboard also exposes the upstream application at `/legacy` when using the combined entry point.
 
+## Seven-day early warning
+
+Open the [historical watchlist](http://127.0.0.1:8000/phase1/#early-warning), select a prediction date, then reveal the next seven days. The [training and evaluation report](reports/phase1/EARLY_WARNING.md) documents the fitted model, development split and baseline results.
+
 ## Campaign investigation demo
 
 Run `python -m uvicorn app.main:app --host 127.0.0.1 --port 8000` and open [Investigation queue](http://127.0.0.1:8000/phase1/#campaigns). Select an alert to inspect dated reviewer links and the score after removing one reviewer. See the [campaign benchmark](reports/phase1/CAMPAIGNS.md) for measured results and regeneration instructions.
@@ -47,7 +51,7 @@ Preparation checks the SHA-256 of the first 20,000 raw Electronics lines and the
 ```sh
 git clone -b phase-1-baseline phase1-review.bundle review
 cd review
-git checkout v0.3.6-workspace
+git checkout v0.3.7-early-warning
 ```
 
 If Git LFS attempts network access for the historical IEEE-CIS CatBoost weights, set `GIT_LFS_SKIP_SMUDGE=1` before cloning. The Phase 1 experiment and its Amazon checkpoint do not depend on those weights.

@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anomaly Detect | Review intelligence</title><link rel="stylesheet" href="./assets/style.css"><link rel="stylesheet" href="./assets/phase1/dashboard.css">
-<script defer src="./assets/phase1/vendor/chart.js"></script><script defer src="./assets/phase1/vendor/vis.js"></script><script defer src="./assets/phase1/dashboard.js"></script><script defer src="./assets/phase1/campaign.js"></script></head><body>
+<script defer src="./assets/phase1/vendor/chart.js"></script><script defer src="./assets/phase1/vendor/vis.js"></script><script defer src="./assets/phase1/dashboard.js"></script><script defer src="./assets/phase1/campaign.js"></script><script defer src="./assets/phase1/early-warning.js"></script></head><body>
     <div class="app-container">
         <!-- Sidebar -->
         <aside class="sidebar">
@@ -17,6 +17,7 @@
             <nav class="sidebar-nav" aria-label="Main navigation">
 <p class="nav-group">Campaign workspace</p>
 <a class="nav-item" data-tab="overview" href="#overview"><i class="icon" aria-hidden="true">&#xf84c;</i>Overview</a>
+<a class="nav-item" data-tab="early-warning" href="#early-warning"><i class="icon" aria-hidden="true">&#xf017;</i>Seven-day watchlist</a>
 <a class="nav-item" data-tab="campaigns" href="#campaigns"><i class="icon" aria-hidden="true">&#xf542;</i>Investigation queue</a>
 <a class="nav-item" data-tab="campaign-benchmark" href="#campaign-benchmark"><i class="icon" aria-hidden="true">&#xf201;</i>Campaign benchmark</a>
 <p class="nav-group">Interaction research</p>
@@ -47,7 +48,7 @@
             <header class="topbar">
                 <button id="menu" aria-label="Open navigation" aria-expanded="false">☰</button><div class="topbar-left">
                     <h2 id="page-title"><span class="live-indicator"></span> Overview</h2>
-                    <p class="subtitle">Amazon research workspace / Phase 1</p>
+                    <p class="subtitle">Amazon review replay / Phase 1</p>
                 </div>
                 <div class="topbar-right"><a class="workspace-link" href="#dataset">Review explorer</a></div>
             </header>
@@ -58,8 +59,13 @@
 <div class="pair"><article class="card"><div class="card-header"><h3>Investigation queue</h3></div><div class="card-body"><label>Replay date<select id="campaign-day"></select></label><p id="campaign-risk" class="note"></p><div id="campaign-queue"></div></div></article>
 <article class="card"><div class="card-header"><h3>Product evidence</h3></div><div class="card-body"><div id="campaign-details" aria-live="polite"></div><button class="btn btn-outline" id="campaign-remove" hidden></button><p class="note" id="campaign-effect" aria-live="polite"></p></div></article></div>
 <article class="card"><div class="card-header"><h3>Observed reviewer links</h3></div><div class="card-body"><p class="note">The graph and dates show the original alert. Each date is the latest review on that link within the window.</p><div id="campaign-graph"></div><div id="campaign-events"></div></div></article>
-</section><section class="tab-content" id="tab-overview">
-<div class="investigation-head"><div><h2>Campaign workspace</h2><p id="workspace-period">Amazon campaign development replay</p></div></div>
+</section><section class="tab-content" id="tab-early-warning">
+<div class="investigation-head"><div><h2>Seven-day watchlist</h2><p>Choose a historical date to see the five products selected before the next week of recruitment records became available.</p></div></div>
+<article class="card"><div class="card-header"><h3>Frozen predictions</h3></div><div class="card-body">
+<div class="tools"><label>Prediction date<select id="warning-date"></select></label><button class="btn btn-primary" id="warning-reveal">Reveal next seven days</button></div>
+<p id="warning-window" class="note"></p><div id="warning-list"></div><div id="warning-outcomes" aria-live="polite"></div></div></article>
+<article class="card"><div class="card-header"><h3>Advance-warning benchmark</h3></div><div class="card-body"><p id="warning-benchmark-period" class="note"></p><div id="warning-benchmark"></div></div></article></section><section class="tab-content" id="tab-overview">
+<div class="investigation-head"><div><h2>Campaign workspace</h2><p id="workspace-period">Amazon campaign development replay</p><div class="hero-actions"><button data-go="early-warning">Open seven-day watchlist</button></div></div></div>
 <div class="kpis">
 <article class="card kpi"><span>Labeled campaigns</span><strong id="workspace-campaigns">—</strong></article>
 <article class="card kpi"><span>Eligible for detection</span><strong id="workspace-eligible">—</strong></article>

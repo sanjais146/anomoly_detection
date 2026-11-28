@@ -1,0 +1,967 @@
+{
+  "features": [
+    "seven_day_reviews",
+    "previous_week_reviews",
+    "volume_ratio",
+    "mean_stars",
+    "five_star_share",
+    "days_since_review",
+    "distinct_reviewers",
+    "raw_overlap",
+    "adjusted_overlap"
+  ],
+  "eligible_campaigns": 172,
+  "train": [
+    "2020-03-01",
+    "2020-03-16"
+  ],
+  "validation": [
+    "2020-03-24",
+    "2020-03-29"
+  ],
+  "test": [
+    "2020-04-06",
+    "2020-04-17"
+  ],
+  "training_rows": 36805,
+  "positive_rows": 271,
+  "iterations": 32,
+  "validation_captures": {
+    "32": 1,
+    "64": 1
+  },
+  "results": {
+    "learned": {
+      "campaigns": 221,
+      "captured": 3,
+      "missed": 218,
+      "median_lead": 4,
+      "alerts": 60
+    },
+    "volume": {
+      "campaigns": 221,
+      "captured": 6,
+      "missed": 215,
+      "median_lead": 4.5,
+      "alerts": 60
+    },
+    "overlap": {
+      "campaigns": 221,
+      "captured": 3,
+      "missed": 218,
+      "median_lead": 3,
+      "alerts": 60
+    },
+    "fusion": {
+      "campaigns": 221,
+      "captured": 5,
+      "missed": 216,
+      "median_lead": 2,
+      "alerts": 60
+    },
+    "tgat": {
+      "campaigns": 221,
+      "captured": 1,
+      "missed": 220,
+      "median_lead": 3,
+      "alerts": 60
+    }
+  },
+  "days": [
+    {
+      "day": "2020-04-06",
+      "as_of_plus_seven": "2020-04-13",
+      "queue": [
+        {
+          "product": "B07SNSZ1PK",
+          "rank": 1,
+          "previous_rank": null,
+          "last_review": "2020-03-29",
+          "recent": 0,
+          "previous": 7,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07C96NK8P",
+          "rank": 2,
+          "previous_rank": null,
+          "last_review": "2020-04-05",
+          "recent": 5,
+          "previous": 5,
+          "shared": 0,
+          "partner": null
+        },
+        {
+          "product": "B07Y1VRLMQ",
+          "rank": 3,
+          "previous_rank": null,
+          "last_review": "2020-04-06",
+          "recent": 12,
+          "previous": 4,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07P2HW12P",
+          "rank": 4,
+          "previous_rank": null,
+          "last_review": "2020-04-06",
+          "recent": 7,
+          "previous": 4,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07X87P5JR",
+          "rank": 5,
+          "previous_rank": null,
+          "last_review": "2020-04-05",
+          "recent": 2,
+          "previous": 4,
+          "shared": 1,
+          "partner": null
+        }
+      ]
+    },
+    {
+      "day": "2020-04-07",
+      "as_of_plus_seven": "2020-04-14",
+      "queue": [
+        {
+          "product": "B07HQ91761",
+          "rank": 2,
+          "previous_rank": 12,
+          "last_review": "2020-04-07",
+          "recent": 7,
+          "previous": 4,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B082HKPN8T",
+          "rank": 3,
+          "previous_rank": 265,
+          "last_review": "2020-04-07",
+          "recent": 7,
+          "previous": 5,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07WHGCT5Q",
+          "rank": 4,
+          "previous_rank": 1152,
+          "last_review": "2020-04-07",
+          "recent": 6,
+          "previous": 5,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07WMVCSTJ",
+          "rank": 5,
+          "previous_rank": 499,
+          "last_review": "2020-04-06",
+          "recent": 6,
+          "previous": 5,
+          "shared": 0,
+          "partner": null
+        },
+        {
+          "product": "B075GGR33H",
+          "rank": 7,
+          "previous_rank": 269,
+          "last_review": "2020-04-07",
+          "recent": 7,
+          "previous": 2,
+          "shared": 1,
+          "partner": null
+        }
+      ]
+    },
+    {
+      "day": "2020-04-08",
+      "as_of_plus_seven": "2020-04-15",
+      "queue": [
+        {
+          "product": "B07YX6WCLH",
+          "rank": 1,
+          "previous_rank": 49,
+          "last_review": "2020-04-06",
+          "recent": 11,
+          "previous": 10,
+          "shared": 0,
+          "partner": null
+        },
+        {
+          "product": "B081JWR53P",
+          "rank": 2,
+          "previous_rank": 99,
+          "last_review": "2020-04-08",
+          "recent": 15,
+          "previous": 5,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07VMRQHV5",
+          "rank": 4,
+          "previous_rank": 53,
+          "last_review": "2020-04-03",
+          "recent": 4,
+          "previous": 4,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B082TXCCV7",
+          "rank": 6,
+          "previous_rank": 15,
+          "last_review": "2020-04-06",
+          "recent": 4,
+          "previous": 5,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B081Q2FSR8",
+          "rank": 7,
+          "previous_rank": 35,
+          "last_review": "2020-04-08",
+          "recent": 7,
+          "previous": 5,
+          "shared": 1,
+          "partner": null
+        }
+      ]
+    },
+    {
+      "day": "2020-04-09",
+      "as_of_plus_seven": "2020-04-16",
+      "queue": [
+        {
+          "product": "B085G32TXW",
+          "rank": 1,
+          "previous_rank": 22,
+          "last_review": "2020-04-09",
+          "recent": 17,
+          "previous": 3,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07VD5VCJW",
+          "rank": 2,
+          "previous_rank": 52,
+          "last_review": "2020-04-02",
+          "recent": 0,
+          "previous": 7,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07VCBS6D5",
+          "rank": 3,
+          "previous_rank": 65,
+          "last_review": "2020-04-02",
+          "recent": 0,
+          "previous": 14,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B082SD8WP4",
+          "rank": 4,
+          "previous_rank": 13,
+          "last_review": "2020-04-09",
+          "recent": 13,
+          "previous": 6,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07P83NM96",
+          "rank": 8,
+          "previous_rank": 14,
+          "last_review": "2020-04-09",
+          "recent": 7,
+          "previous": 4,
+          "shared": 1,
+          "partner": null
+        }
+      ]
+    },
+    {
+      "day": "2020-04-10",
+      "as_of_plus_seven": "2020-04-17",
+      "queue": [
+        {
+          "product": "B07WK85KSW",
+          "rank": 3,
+          "previous_rank": 123,
+          "last_review": "2020-04-10",
+          "recent": 11,
+          "previous": 5,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07PPFCZCG",
+          "rank": 4,
+          "previous_rank": 14,
+          "last_review": "2020-04-10",
+          "recent": 7,
+          "previous": 11,
+          "shared": 0,
+          "partner": null
+        },
+        {
+          "product": "B07XF2RB3H",
+          "rank": 7,
+          "previous_rank": 9,
+          "last_review": "2020-04-10",
+          "recent": 6,
+          "previous": 4,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B082W5V95W",
+          "rank": 8,
+          "previous_rank": 227,
+          "last_review": "2020-04-10",
+          "recent": 12,
+          "previous": 5,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B083988KK3",
+          "rank": 9,
+          "previous_rank": 42,
+          "last_review": "2020-04-10",
+          "recent": 13,
+          "previous": 6,
+          "shared": 2,
+          "partner": "B07VWRR7CW"
+        }
+      ]
+    },
+    {
+      "day": "2020-04-11",
+      "as_of_plus_seven": "2020-04-18",
+      "queue": [
+        {
+          "product": "B07M6P845R",
+          "rank": 3,
+          "previous_rank": 61,
+          "last_review": "2020-04-07",
+          "recent": 3,
+          "previous": 10,
+          "shared": 0,
+          "partner": null
+        },
+        {
+          "product": "B07YKLSPC7",
+          "rank": 5,
+          "previous_rank": 22,
+          "last_review": "2020-04-11",
+          "recent": 7,
+          "previous": 8,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B083DGFP33",
+          "rank": 6,
+          "previous_rank": 33,
+          "last_review": "2020-04-11",
+          "recent": 6,
+          "previous": 7,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07H331J4R",
+          "rank": 11,
+          "previous_rank": 18,
+          "last_review": "2020-04-08",
+          "recent": 3,
+          "previous": 7,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B01MSZSL4I",
+          "rank": 12,
+          "previous_rank": 14,
+          "last_review": "2020-04-09",
+          "recent": 3,
+          "previous": 4,
+          "shared": 0,
+          "partner": null
+        }
+      ]
+    },
+    {
+      "day": "2020-04-12",
+      "as_of_plus_seven": "2020-04-19",
+      "queue": [
+        {
+          "product": "B07T8TRBNQ",
+          "rank": 10,
+          "previous_rank": 477,
+          "last_review": "2020-04-09",
+          "recent": 7,
+          "previous": 6,
+          "shared": 0,
+          "partner": null
+        },
+        {
+          "product": "B07PXPTL4S",
+          "rank": 11,
+          "previous_rank": 21,
+          "last_review": "2020-04-11",
+          "recent": 7,
+          "previous": 5,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B084JQ67MM",
+          "rank": 12,
+          "previous_rank": 15,
+          "last_review": "2020-04-12",
+          "recent": 5,
+          "previous": 0,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B085FZ3YV5",
+          "rank": 13,
+          "previous_rank": 85,
+          "last_review": "2020-04-12",
+          "recent": 3,
+          "previous": 0,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07VZLYY3Q",
+          "rank": 14,
+          "previous_rank": 78,
+          "last_review": "2020-04-11",
+          "recent": 4,
+          "previous": 0,
+          "shared": 1,
+          "partner": null
+        }
+      ]
+    },
+    {
+      "day": "2020-04-13",
+      "as_of_plus_seven": "2020-04-20",
+      "queue": [
+        {
+          "product": "B014SG66UO",
+          "rank": 1,
+          "previous_rank": 40,
+          "last_review": "2020-04-13",
+          "recent": 3,
+          "previous": 12,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07JN1DF1D",
+          "rank": 4,
+          "previous_rank": 164,
+          "last_review": "2020-04-13",
+          "recent": 7,
+          "previous": 11,
+          "shared": 0,
+          "partner": null
+        },
+        {
+          "product": "B07XCNXY4N",
+          "rank": 6,
+          "previous_rank": 436,
+          "last_review": "2020-04-13",
+          "recent": 7,
+          "previous": 6,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07XQD9WZ8",
+          "rank": 8,
+          "previous_rank": 465,
+          "last_review": "2020-04-13",
+          "recent": 7,
+          "previous": 4,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B08353DNT3",
+          "rank": 12,
+          "previous_rank": 20,
+          "last_review": "2020-04-13",
+          "recent": 3,
+          "previous": 9,
+          "shared": 1,
+          "partner": null
+        }
+      ]
+    },
+    {
+      "day": "2020-04-14",
+      "as_of_plus_seven": "2020-04-21",
+      "queue": [
+        {
+          "product": "B07KFLTHHZ",
+          "rank": 5,
+          "previous_rank": 14,
+          "last_review": "2020-04-14",
+          "recent": 6,
+          "previous": 4,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B083WK6L17",
+          "rank": 6,
+          "previous_rank": 13,
+          "last_review": "2020-04-13",
+          "recent": 5,
+          "previous": 5,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07TV5BCVW",
+          "rank": 7,
+          "previous_rank": 464,
+          "last_review": "2020-04-14",
+          "recent": 7,
+          "previous": 7,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07WMVCSTJ",
+          "rank": 9,
+          "previous_rank": 9,
+          "last_review": "2020-04-13",
+          "recent": 6,
+          "previous": 6,
+          "shared": 0,
+          "partner": null
+        },
+        {
+          "product": "B082X271FC",
+          "rank": 10,
+          "previous_rank": 43,
+          "last_review": "2020-04-14",
+          "recent": 9,
+          "previous": 8,
+          "shared": 1,
+          "partner": null
+        }
+      ]
+    },
+    {
+      "day": "2020-04-15",
+      "as_of_plus_seven": "2020-04-22",
+      "queue": [
+        {
+          "product": "B08454HM1Q",
+          "rank": 2,
+          "previous_rank": 35,
+          "last_review": "2020-04-15",
+          "recent": 13,
+          "previous": 3,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07VMRQHV5",
+          "rank": 5,
+          "previous_rank": 4,
+          "last_review": "2020-04-13",
+          "recent": 5,
+          "previous": 4,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07WCH8L5R",
+          "rank": 8,
+          "previous_rank": 38,
+          "last_review": "2020-04-15",
+          "recent": 5,
+          "previous": 6,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B081Q2FSR8",
+          "rank": 9,
+          "previous_rank": 26,
+          "last_review": "2020-04-14",
+          "recent": 8,
+          "previous": 7,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B084P9RXC6",
+          "rank": 10,
+          "previous_rank": 153,
+          "last_review": "2020-04-15",
+          "recent": 10,
+          "previous": 8,
+          "shared": 1,
+          "partner": null
+        }
+      ]
+    },
+    {
+      "day": "2020-04-16",
+      "as_of_plus_seven": "2020-04-23",
+      "queue": [
+        {
+          "product": "B082WXCM5W",
+          "rank": 3,
+          "previous_rank": 24,
+          "last_review": "2020-04-15",
+          "recent": 2,
+          "previous": 12,
+          "shared": 0,
+          "partner": null
+        },
+        {
+          "product": "B083L468HG",
+          "rank": 4,
+          "previous_rank": 208,
+          "last_review": "2020-04-16",
+          "recent": 11,
+          "previous": 2,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07W97LWL7",
+          "rank": 8,
+          "previous_rank": 11,
+          "last_review": "2020-04-15",
+          "recent": 6,
+          "previous": 4,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07C96NK8P",
+          "rank": 9,
+          "previous_rank": 1554,
+          "last_review": "2020-04-16",
+          "recent": 3,
+          "previous": 5,
+          "shared": 0,
+          "partner": null
+        },
+        {
+          "product": "B082H9YFD6",
+          "rank": 12,
+          "previous_rank": 308,
+          "last_review": "2020-04-16",
+          "recent": 9,
+          "previous": 4,
+          "shared": 1,
+          "partner": null
+        }
+      ]
+    },
+    {
+      "day": "2020-04-17",
+      "as_of_plus_seven": "2020-04-24",
+      "queue": [
+        {
+          "product": "B081FZ33SK",
+          "rank": 1,
+          "previous_rank": 228,
+          "last_review": "2020-04-06",
+          "recent": 0,
+          "previous": 4,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B081V29NBP",
+          "rank": 2,
+          "previous_rank": 38,
+          "last_review": "2020-04-17",
+          "recent": 12,
+          "previous": 1,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B081CFP46Z",
+          "rank": 5,
+          "previous_rank": 156,
+          "last_review": "2020-04-17",
+          "recent": 6,
+          "previous": 4,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07XF2RB3H",
+          "rank": 7,
+          "previous_rank": 7,
+          "last_review": "2020-04-17",
+          "recent": 5,
+          "previous": 6,
+          "shared": 1,
+          "partner": null
+        },
+        {
+          "product": "B07ZZYWF3P",
+          "rank": 9,
+          "previous_rank": 1101,
+          "last_review": "2020-04-17",
+          "recent": 4,
+          "previous": 4,
+          "shared": 1,
+          "partner": null
+        }
+      ]
+    }
+  ],
+  "outcomes": {
+    "B07355RRNY": "2020-04-13",
+    "B07528KCYM": "2020-04-17",
+    "B0777K1472": "2020-04-10",
+    "B07B7K7N3P": "2020-04-08",
+    "B07DKFBYL3": "2020-04-09",
+    "B07DNDTY8N": "2020-04-18",
+    "B07DNWPGX4": "2020-04-14",
+    "B07GXZTSWX": "2020-04-24",
+    "B07HH5RCHF": "2020-04-17",
+    "B07J1QHPL5": "2020-04-11",
+    "B07JR4YPLG": "2020-04-14",
+    "B07KHB3VD8": "2020-04-08",
+    "B07KXVLQK3": "2020-04-07",
+    "B07KXZ6CPT": "2020-04-14",
+    "B07L3FDDPK": "2020-04-24",
+    "B07L4L5KQH": "2020-04-09",
+    "B07L96G968": "2020-04-24",
+    "B07LGNB9C2": "2020-04-24",
+    "B07M9K1YQ2": "2020-04-15",
+    "B07M9T13S7": "2020-04-11",
+    "B07MH4YCHZ": "2020-04-11",
+    "B07N4GNGDR": "2020-04-15",
+    "B07P1G63LZ": "2020-04-11",
+    "B07P4CRR3V": "2020-04-10",
+    "B07PFBZH3B": "2020-04-17",
+    "B07PRCHS4M": "2020-04-23",
+    "B07PXRFJNT": "2020-04-11",
+    "B07PZ5PLB8": "2020-04-18",
+    "B07Q8FDXR5": "2020-04-11",
+    "B07QNHQ6Y4": "2020-04-16",
+    "B07QQ24QXY": "2020-04-08",
+    "B07R3CPJR9": "2020-04-15",
+    "B07RL1T35R": "2020-04-17",
+    "B07RLPW1GH": "2020-04-14",
+    "B07RM5JYDS": "2020-04-18",
+    "B07RMTBQJ8": "2020-04-16",
+    "B07RPDQD9Y": "2020-04-12",
+    "B07RQ44ZTX": "2020-04-23",
+    "B07RSRWVX9": "2020-04-15",
+    "B07RXK93YZ": "2020-04-23",
+    "B07RXQ8ZCB": "2020-04-23",
+    "B07RZCFCDD": "2020-04-18",
+    "B07S1W15YD": "2020-04-15",
+    "B07S9QJPPW": "2020-04-15",
+    "B07SD3L9HR": "2020-04-23",
+    "B07SFTZ5YT": "2020-04-14",
+    "B07SHBQY7Z": "2020-04-14",
+    "B07SQXTJBR": "2020-04-10",
+    "B07T7D2ZX5": "2020-04-23",
+    "B07TB1NG2Q": "2020-04-11",
+    "B07TD56DRC": "2020-04-15",
+    "B07TJVXNHX": "2020-04-11",
+    "B07TJY3TPX": "2020-04-18",
+    "B07TLST6SJ": "2020-04-18",
+    "B07TP7VC5J": "2020-04-24",
+    "B07TXFS13R": "2020-04-09",
+    "B07TYM9573": "2020-04-08",
+    "B07V1MKD8S": "2020-04-18",
+    "B07V3H62CL": "2020-04-10",
+    "B07V6FKHMX": "2020-04-11",
+    "B07VBDZKZZ": "2020-04-11",
+    "B07VBHQ8P6": "2020-04-22",
+    "B07VF89949": "2020-04-18",
+    "B07VJ5VX3S": "2020-04-11",
+    "B07VJMTTST": "2020-04-13",
+    "B07VL7GNL4": "2020-04-14",
+    "B07VT4NRVX": "2020-04-14",
+    "B07VVK2RZS": "2020-04-13",
+    "B07VW8TPSB": "2020-04-07",
+    "B07VYS278H": "2020-04-09",
+    "B07VZBBC9K": "2020-04-18",
+    "B07VZYXNWC": "2020-04-14",
+    "B07W11GTYF": "2020-04-14",
+    "B07W4KP1WN": "2020-04-07",
+    "B07W8SL65G": "2020-04-23",
+    "B07W97LWL7": "2020-04-14",
+    "B07WC8TH8T": "2020-04-07",
+    "B07WGN94RV": "2020-04-18",
+    "B07WK5DYDP": "2020-04-18",
+    "B07WTPCVH2": "2020-04-15",
+    "B07XCNXY4N": "2020-04-17",
+    "B07XD3NCKT": "2020-04-11",
+    "B07XDGVDFW": "2020-04-23",
+    "B07XJ42NRV": "2020-04-15",
+    "B07XK19GH1": "2020-04-14",
+    "B07XM7XTCM": "2020-04-18",
+    "B07XMBS2P7": "2020-04-11",
+    "B07XP1MN29": "2020-04-24",
+    "B07XQYTYCW": "2020-04-23",
+    "B07XVP23G5": "2020-04-10",
+    "B07XXSDDYL": "2020-04-21",
+    "B07XY5P8CC": "2020-04-09",
+    "B07XYNKLSJ": "2020-04-15",
+    "B07Y36JDZD": "2020-04-17",
+    "B07Y3TH1HR": "2020-04-07",
+    "B07Y5SX5DG": "2020-04-24",
+    "B07Y8G6546": "2020-04-08",
+    "B07Y9Z955F": "2020-04-11",
+    "B07YB77R2K": "2020-04-14",
+    "B07YPNG8SD": "2020-04-11",
+    "B07YTQ7ZXW": "2020-04-18",
+    "B07YV41VCZ": "2020-04-23",
+    "B07YV6Q8PQ": "2020-04-13",
+    "B07YWW93DL": "2020-04-10",
+    "B07YZHPHLD": "2020-04-24",
+    "B07Z19HFJS": "2020-04-10",
+    "B07Z3KBWRW": "2020-04-07",
+    "B07Z5ZQBTY": "2020-04-09",
+    "B07Z7DFG6Z": "2020-04-10",
+    "B07Z7WMQ59": "2020-04-10",
+    "B07ZF4KXK1": "2020-04-14",
+    "B07ZHYRN86": "2020-04-14",
+    "B07ZK5QWT6": "2020-04-24",
+    "B07ZKS153H": "2020-04-09",
+    "B07ZR9S9X6": "2020-04-09",
+    "B07ZR9XBFS": "2020-04-15",
+    "B07ZRDT4ZP": "2020-04-18",
+    "B07ZVQ2HH9": "2020-04-14",
+    "B07ZWLDF98": "2020-04-24",
+    "B07ZYJ92DM": "2020-04-12",
+    "B0814TCYZM": "2020-04-14",
+    "B081DRMK68": "2020-04-18",
+    "B081GVKXLN": "2020-04-24",
+    "B081JRD5K6": "2020-04-11",
+    "B081NGLX6G": "2020-04-23",
+    "B081PT7NMX": "2020-04-14",
+    "B081SPFH53": "2020-04-09",
+    "B081TBNXZH": "2020-04-14",
+    "B081V29NBP": "2020-04-11",
+    "B0821BYWW7": "2020-04-18",
+    "B0821NG44W": "2020-04-22",
+    "B0829YDYCR": "2020-04-08",
+    "B082D9FWQH": "2020-04-24",
+    "B082F5XNSH": "2020-04-15",
+    "B082H9YFD6": "2020-04-14",
+    "B082HQVZW2": "2020-04-18",
+    "B082J5LCFX": "2020-04-15",
+    "B082KDNSFN": "2020-04-15",
+    "B082KFVZLK": "2020-04-15",
+    "B082LVM5S8": "2020-04-10",
+    "B082MK5JVC": "2020-04-18",
+    "B082NLS4HQ": "2020-04-09",
+    "B082Q1XVZR": "2020-04-18",
+    "B082TXCCV7": "2020-04-17",
+    "B082W5V95W": "2020-04-15",
+    "B082WVFLSW": "2020-04-07",
+    "B082X8K9TN": "2020-04-09",
+    "B0833SLV4Y": "2020-04-24",
+    "B08341H284": "2020-04-13",
+    "B0835Q9Y6M": "2020-04-10",
+    "B0836QMWFM": "2020-04-14",
+    "B0837138KB": "2020-04-18",
+    "B0838GQFNP": "2020-04-18",
+    "B08393XK37": "2020-04-07",
+    "B083BC2VWW": "2020-04-14",
+    "B083CV9HGR": "2020-04-14",
+    "B083DL4N93": "2020-04-18",
+    "B083DL9WTK": "2020-04-18",
+    "B083DRY6C2": "2020-04-11",
+    "B083FLFFL9": "2020-04-24",
+    "B083FY4ZDB": "2020-04-10",
+    "B083H5Y773": "2020-04-08",
+    "B083HBMKM6": "2020-04-14",
+    "B083JT72XG": "2020-04-15",
+    "B083JXVH8S": "2020-04-18",
+    "B083K51HYD": "2020-04-17",
+    "B083L468HG": "2020-04-14",
+    "B083LM2W2W": "2020-04-17",
+    "B083NPT4CL": "2020-04-15",
+    "B083SMF3FN": "2020-04-18",
+    "B083TL8RPJ": "2020-04-22",
+    "B083TQQ4LD": "2020-04-11",
+    "B083V3H4F5": "2020-04-11",
+    "B083VWGQFJ": "2020-04-14",
+    "B083WDPP6K": "2020-04-09",
+    "B083WDVSYY": "2020-04-09",
+    "B083XMWFKZ": "2020-04-11",
+    "B083Z9H1P4": "2020-04-15",
+    "B084JQ67MM": "2020-04-11",
+    "B084MJHV34": "2020-04-18",
+    "B084NVW6BW": "2020-04-15",
+    "B084P9RXC6": "2020-04-17",
+    "B084V22XBD": "2020-04-23",
+    "B084VKG4VB": "2020-04-17",
+    "B084X19WC6": "2020-04-18",
+    "B08531KD9C": "2020-04-09",
+    "B08545TNCX": "2020-04-15",
+    "B0854GVJBQ": "2020-04-11",
+    "B0854HLBRF": "2020-04-15",
+    "B0856TTXS1": "2020-04-14",
+    "B08572LXLQ": "2020-04-10",
+    "B08575F91W": "2020-04-23",
+    "B0859WJN8L": "2020-04-15",
+    "B085B1FYDQ": "2020-04-14",
+    "B085BZ3RDM": "2020-04-15",
+    "B085BZVK9P": "2020-04-15",
+    "B085CBSCZG": "2020-04-14",
+    "B085DZDQ6F": "2020-04-18",
+    "B085FYK1YN": "2020-04-07",
+    "B085G7CC3F": "2020-04-17",
+    "B085KYX2L5": "2020-04-11",
+    "B085L37PN4": "2020-04-15",
+    "B085M5K6CZ": "2020-04-15",
+    "B085QHDXX8": "2020-04-14",
+    "B085T6ZLPR": "2020-04-14",
+    "B085WZY81C": "2020-04-15",
+    "B085Z99MDG": "2020-04-23",
+    "B085ZFM484": "2020-04-18",
+    "B085ZJS3K2": "2020-04-14",
+    "B085ZRJFQ8": "2020-04-18",
+    "B0861QJ85R": "2020-04-18",
+    "B0863NBY2V": "2020-04-10",
+    "B0863T92QR": "2020-04-11",
+    "B086BNTG18": "2020-04-24",
+    "B086D6FGMX": "2020-04-18",
+    "B086PHBYVX": "2020-04-17",
+    "B086S5K6GQ": "2020-04-22",
+    "B086Y9SMCD": "2020-04-23",
+    "B086YM6F4X": "2020-04-23",
+    "B0871D7HTW": "2020-04-14",
+    "B0876ND3QQ": "2020-04-18"
+  }
+}
