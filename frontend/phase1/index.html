@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anomaly Detect | Review intelligence</title><link rel="stylesheet" href="./assets/style.css"><link rel="stylesheet" href="./assets/phase1/dashboard.css">
-<script defer src="./assets/phase1/vendor/chart.js"></script><script defer src="./assets/phase1/vendor/vis.js"></script><script defer src="./assets/phase1/dashboard.js"></script><script defer src="./assets/phase1/campaign.js"></script><script defer src="./assets/phase1/early-warning.js"></script></head><body>
+<script defer src="./assets/phase1/vendor/chart.js"></script><script defer src="./assets/phase1/vendor/vis.js"></script><script defer src="./assets/phase1/dashboard.js"></script><script defer src="./assets/phase1/campaign.js"></script><script defer src="./assets/phase1/early-warning.js"></script><script defer src="./assets/phase1/rolling-forecast.js"></script></head><body>
     <div class="app-container">
         <!-- Sidebar -->
         <aside class="sidebar">
@@ -18,6 +18,7 @@
 <p class="nav-group">Campaign workspace</p>
 <a class="nav-item" data-tab="overview" href="#overview"><i class="icon" aria-hidden="true">&#xf84c;</i>Overview</a>
 <a class="nav-item" data-tab="early-warning" href="#early-warning"><i class="icon" aria-hidden="true">&#xf017;</i>Seven-day watchlist</a>
+<a class="nav-item" data-tab="rolling-forecast" href="#rolling-forecast"><i class="icon" aria-hidden="true">&#xf080;</i>Rolling evaluation</a>
 <a class="nav-item" data-tab="campaigns" href="#campaigns"><i class="icon" aria-hidden="true">&#xf542;</i>Investigation queue</a>
 <a class="nav-item" data-tab="campaign-benchmark" href="#campaign-benchmark"><i class="icon" aria-hidden="true">&#xf201;</i>Campaign benchmark</a>
 <p class="nav-group">Interaction research</p>
@@ -69,8 +70,20 @@
 <div class="pair"><div><h4>Model sensitivity</h4><p class="note">Each row changes one input group for this product and rescores the frozen model. Scores are used for ranking.</p><div id="warning-scenarios"></div></div>
 <div><h4>Review activity through the prediction date</h4><div class="plot"><canvas id="warning-history" aria-label="Review activity across available replay dates"></canvas></div></div></div></div></article>
 <article class="card"><div class="card-header"><h3>Advance-warning benchmark</h3></div><div class="card-body"><p id="warning-benchmark-period" class="note"></p><div id="warning-benchmark"></div><p id="warning-random" class="note"></p>
-<label>Inspect a detector's daily queue<select id="warning-comparator"></select></label><div id="warning-ledger"></div><h3>Missed campaigns by best advance rank</h3><p class="note">Best position before cooldown during the seven days before recruitment, within the replay dates.</p><div id="warning-miss-ranks"></div></div></article></section><section class="tab-content" id="tab-overview">
-<div class="investigation-head"><div><h2>Campaign workspace</h2><p id="workspace-period">Amazon campaign development replay</p><div class="hero-actions"><button data-go="early-warning">Open seven-day watchlist</button></div></div></div>
+<label>Inspect a detector's daily queue<select id="warning-comparator"></select></label><div id="warning-ledger"></div><h3>Missed campaigns by best advance rank</h3><p class="note">Best position before cooldown during the seven days before recruitment, within the replay dates.</p><div id="warning-miss-ranks"></div></div></article></section><section class="tab-content" id="tab-rolling-forecast">
+<div class="investigation-head"><div><h2>Rolling forecast evaluation</h2><p>Compare seven watchlists as the models learn from newly matured campaign records. Each day allows five investigations.</p><div class="hero-actions"><button id="rolling-demo" type="button">Replay the April 9 case</button></div></div></div>
+<article class="card"><div class="card-header"><h3>Advance campaign capture</h3></div><div class="card-body">
+<label>Evaluation period<select id="rolling-period"></select></label><p id="rolling-scope" class="note"></p><div id="rolling-results"></div><div class="tools"><a class="workspace-link" href="./forecast/ledger.csv" download>Download predictions (CSV)</a><a class="workspace-link" href="./forecast/ledger.csv?outcomes=true" download>Download evaluated alerts (CSV)</a></div></div></article>
+<article class="card"><div class="card-header"><h3>Full replay comparison with review volume</h3></div><div class="card-body"><p class="note" id="rolling-uncertainty-note"></p><div id="rolling-uncertainty"></div></div></article>
+<article class="card"><div class="card-header"><h3>Daily forecast replay</h3></div><div class="card-body"><div class="tools">
+<label>Forecast date<select id="rolling-date"></select></label><label>Detector<select id="rolling-method"></select></label><button class="btn btn-outline" id="rolling-reveal" aria-expanded="false">Reveal next seven days</button></div>
+<p id="rolling-fit" class="note"></p><div id="rolling-queue"></div></div></article>
+<article class="card"><div class="card-header"><h3>Look up any product</h3></div><div class="card-body">
+<form id="rolling-search" class="tools"><label>Amazon product ASIN<input id="rolling-asin" required maxlength="64" autocomplete="off"></label><button class="btn btn-primary">Look up rank history</button></form>
+<p class="note" id="rolling-status" aria-live="polite"></p><details><summary>Inspect model inputs and score contributions</summary><div id="rolling-inputs"></div></details><div id="rolling-trace"></div></div></article>
+<article class="card"><div class="card-header"><h3>Pairwise ranking evidence</h3></div><div class="card-body"><label>Ranked product<select id="rolling-product"></select></label><p class="note" id="rolling-margin"></p><div id="rolling-contributions"></div></div></article>
+</section><section class="tab-content" id="tab-overview">
+<div class="investigation-head"><div><h2>Campaign workspace</h2><p id="workspace-period">Amazon campaign development replay</p><div class="hero-actions"><button data-go="early-warning">Open seven-day watchlist</button><button data-go="rolling-forecast">Compare rolling forecasts</button></div></div></div>
 <div class="kpis">
 <article class="card kpi"><span>Labeled campaigns</span><strong id="workspace-campaigns">—</strong></article>
 <article class="card kpi"><span>Eligible for detection</span><strong id="workspace-eligible">—</strong></article>

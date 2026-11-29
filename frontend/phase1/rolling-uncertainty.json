@@ -1,0 +1,89 @@
+{
+  "reference": "volume",
+  "replicates": 2000,
+  "seed": 1409,
+  "block_length": 7,
+  "recruitment_days": 39,
+  "nonempty_replicates": 2000,
+  "campaigns": 390,
+  "full_window_campaigns": 312,
+  "methods": {
+    "pairwise": {
+      "both": 1,
+      "method_only": 10,
+      "volume_only": 6,
+      "difference_pp": 1.0256410256410255,
+      "interval_pp": [
+        -0.531986005233815,
+        2.6012574281510994
+      ],
+      "full_window_hits": 9
+    },
+    "pointwise": {
+      "both": 0,
+      "method_only": 12,
+      "volume_only": 7,
+      "difference_pp": 1.2820512820512822,
+      "interval_pp": [
+        -0.31753663003663,
+        2.898550724637681
+      ],
+      "full_window_hits": 10
+    },
+    "boosted": {
+      "both": 2,
+      "method_only": 10,
+      "volume_only": 5,
+      "difference_pp": 1.2820512820512822,
+      "interval_pp": [
+        -0.8000534759358289,
+        3.3564474972035754
+      ],
+      "full_window_hits": 11
+    },
+    "volume": {
+      "both": 7,
+      "method_only": 0,
+      "volume_only": 0,
+      "difference_pp": 0.0,
+      "interval_pp": [
+        0.0,
+        0.0
+      ],
+      "full_window_hits": 7
+    },
+    "overlap": {
+      "both": 0,
+      "method_only": 5,
+      "volume_only": 7,
+      "difference_pp": -0.5128205128205128,
+      "interval_pp": [
+        -2.112713277551142,
+        1.000125628140703
+      ],
+      "full_window_hits": 5
+    },
+    "fusion": {
+      "both": 0,
+      "method_only": 10,
+      "volume_only": 7,
+      "difference_pp": 0.7692307692307693,
+      "interval_pp": [
+        -0.29673590504451036,
+        2.0050304845207574
+      ],
+      "full_window_hits": 10
+    },
+    "tgat": {
+      "both": 0,
+      "method_only": 4,
+      "volume_only": 7,
+      "difference_pp": -0.7692307692307693,
+      "interval_pp": [
+        -2.515802480870681,
+        1.666806020066889
+      ],
+      "full_window_hits": 4
+    }
+  }
+}

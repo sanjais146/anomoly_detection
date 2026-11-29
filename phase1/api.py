@@ -69,3 +69,6 @@ def dashboard():
 from phase1.dashboard import router as dashboard_router
 app.include_router(dashboard_router)
 app.mount("/assets", StaticFiles(directory=ROOT/"frontend"), name="dashboard_assets")
+
+from phase1.forecast_api import router as forecast_router
+app.include_router(forecast_router)

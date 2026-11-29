@@ -101,17 +101,21 @@ def metrics(alerts, posts, dates):
                 median_lead=median(hits.values()) if hits else None,alerts=len(alerts))
 
 
-def make_snapshots(events):
+def make_snapshots(events, dates=None):
+    if dates is None:
+        dates = (*TRAIN, *VALID, *TEST)
+    requested = set(dates)
+    last_day = max(requested)
     daily = defaultdict(list)
     for row in events:
         daily[row[0]].append(row)
-    tgat = tgat_daily([e for e in events if e[0]<=TEST[-1]])
+    tgat = tgat_daily([e for e in events if e[0]<=last_day])
     latest, snapshots = {}, {}
-    for day in range(START,TEST[-1]+1):
+    for day in range(START,last_day+1):
         for p in {r[2] for r in daily[day]}:
             if (day,p) in tgat:
                 latest[p] = (day,tgat[day,p])
-        if day not in TRAIN and day not in VALID and day not in TEST:
+        if day not in requested:
             continue
         rows = [e for d in range(day-27, day+1) for e in daily[d]]
         products,x,partners = snapshot(day,rows)
