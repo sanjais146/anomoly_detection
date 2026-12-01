@@ -16,6 +16,8 @@ Between March 16 and April 17, 2020, each method issued five alerts per day. A c
 | Adjusted overlap | 5 | 385 | 1.28% | 6 days |
 | Latest TGAT score | 4 | 386 | 1.03% | 2.5 days |
 
+The pointwise model and TGAT captured one product in common. Eleven products had an advance warning only from the pointwise model, three only from TGAT, and 375 from neither. In **Rolling evaluation**, open **Which campaigns did the upgrade catch?** to inspect the products and replay each detector's first qualifying daily queue. This comparison covers the full 33-day stream. It uses the same archived predictions as the table above.
+
 The new pairwise objective minimizes logistic loss on the difference between two standardized product feature vectors observed on the same day. Each positive product-day is compared with up to 32 background products. Products without a recorded recruitment post are unverified. A linear score has a per-feature explanation: multiplying each standardized input by its fitted coefficient gives its exact signed contribution to the margin. Neither the margin nor those contributions estimate fraud probability or reviewer intent.
 
 ## Chronological evaluation

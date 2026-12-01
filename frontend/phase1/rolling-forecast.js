@@ -53,6 +53,52 @@
         period.add(new Option("April comparison with cooldown reset","reset"));
         data.days.forEach(d=>date.add(new Option(d.day,d.day)));
         Object.entries(methodNames).forEach(([k,name])=>method.add(new Option(name,k)));
+        const challenger = $("rolling-challenger");
+        for(const key of ["pointwise","boosted","pairwise","volume","overlap","fusion"]) {
+            challenger.add(new Option(methodNames[key],key));
+        }
+        function firstWarnings(key) {
+            const warnings = new Map();
+            for(const day of data.days) {
+                for(const asin of day.queues[key]) {
+                    const lead = (Date.parse(data.outcomes[asin])-Date.parse(day.day))/dayMs;
+                    if(lead>=1 && lead<=7 && !warnings.has(asin)) warnings.set(asin,day.day);
+                }
+            }
+            return warnings;
+        }
+        function replayButton(day,key,asin) {
+            if(!day) return "—";
+            const button = document.createElement("button");
+            button.type = "button";
+            button.className = "btn btn-outline";
+            button.textContent = day;
+            button.setAttribute("aria-label","Replay "+methodNames[key]+" queue for "+asin+" on "+day);
+            button.onclick = ()=>{
+                date.value = day;
+                method.value = key;
+                $("rolling-asin").value = asin;
+                showDay();
+                reveal.focus();
+            };
+            return button;
+        }
+        function compareWithTgat() {
+            const key = challenger.value;
+            const model = firstWarnings(key), baseline = firstWarnings("tgat");
+            const products = [...new Set([...model.keys(),...baseline.keys()])].sort(
+                (a,b)=>data.outcomes[a].localeCompare(data.outcomes[b]) || a.localeCompare(b));
+            const shared = model.size+baseline.size-products.length;
+            $("rolling-paired-summary").textContent = "Across all "+data.days.length+" days: "+
+                (model.size-shared)+" campaigns caught only by "+methodNames[key]+", "+
+                (baseline.size-shared)+" only by TGAT, "+shared+" by both, and "+
+                (data.results.tgat.campaigns-products.length)+" by neither. Each detector issued "+
+                data.results[key].alerts+" alerts.";
+            table("rolling-paired-cases",["Product","Documented recruitment","First warning · "+methodNames[key],"First warning · TGAT"],
+                products.map(p=>[p,data.outcomes[p],replayButton(model.get(p),key,p),replayButton(baseline.get(p),"tgat",p)]));
+        }
+        challenger.onchange = compareWithTgat;
+        compareWithTgat();
         function benchmark() {
             let sample = data;
             let message = "Cooldown carries across all four refits.";

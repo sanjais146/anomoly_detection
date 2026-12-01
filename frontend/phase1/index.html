@@ -74,6 +74,11 @@
 <div class="investigation-head"><div><h2>Rolling forecast evaluation</h2><p>Compare seven watchlists as the models learn from newly matured campaign records. Each day allows five investigations.</p><div class="hero-actions"><button id="rolling-demo" type="button">Replay the April 9 case</button></div></div></div>
 <article class="card"><div class="card-header"><h3>Advance campaign capture</h3></div><div class="card-body">
 <label>Evaluation period<select id="rolling-period"></select></label><p id="rolling-scope" class="note"></p><div id="rolling-results"></div><div class="tools"><a class="workspace-link" href="./forecast/ledger.csv" download>Download predictions (CSV)</a><a class="workspace-link" href="./forecast/ledger.csv?outcomes=true" download>Download evaluated alerts (CSV)</a></div></div></article>
+<article class="card"><div class="card-header"><h3>Which campaigns did the upgrade catch?</h3></div><div class="card-body">
+<label>Compare with the TGAT watchlist<select id="rolling-challenger"></select></label>
+<p class="note" id="rolling-paired-summary" aria-live="polite"></p>
+<details><summary>Inspect first warnings and replay their queues</summary><div id="rolling-paired-cases"></div></details>
+</div></article>
 <article class="card"><div class="card-header"><h3>Full replay comparison with review volume</h3></div><div class="card-body"><p class="note" id="rolling-uncertainty-note"></p><div id="rolling-uncertainty"></div></div></article>
 <article class="card"><div class="card-header"><h3>Daily forecast replay</h3></div><div class="card-body"><div class="tools">
 <label>Forecast date<select id="rolling-date"></select></label><label>Detector<select id="rolling-method"></select></label><button class="btn btn-outline" id="rolling-reveal" aria-expanded="false">Reveal next seven days</button></div>
