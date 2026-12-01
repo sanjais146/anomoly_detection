@@ -20,7 +20,10 @@
             const asin = $("rolling-asin").value.trim();
             $("rolling-trace").replaceChildren();
             $("rolling-inputs").replaceChildren();
-            if(!asin) return;
+            if(!asin) {
+                $("rolling-status").textContent = "Enter a product ASIN.";
+                return;
+            }
             $("rolling-status").textContent = "Looking up product…";
             try {
                 const query = new URLSearchParams({day:date.value,product:asin});
@@ -118,8 +121,11 @@
         function showQueue() {
             const d = data.days[date.selectedIndex];
             const fold = data.folds.find(f=>f.start<=d.day && d.day<=f.end);
-            $("rolling-fit").textContent = d.risk_set+" eligible products. Model training ended "+fold.train_end+
-                ". This queue uses the continuous cooldown history.";
+            const modelInfo = ["pointwise","pairwise","boosted"].includes(method.value)
+                ? "Last training decision date "+fold.train_end+". Labels matured through "+fold.matured_through+"."
+                : method.value==="tgat" ? "Uses the frozen February TGAT checkpoint." : "Uses a fixed ranking rule.";
+            $("rolling-fit").textContent = d.risk_set+" eligible products. "+modelInfo+
+                " This queue uses the continuous cooldown history.";
             const exposed = reveal.getAttribute("aria-expanded")==="true";
             const headers = ["Investigation slot","Product"];
             if(exposed) headers.push("Recruitment within seven days");

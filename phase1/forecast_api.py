@@ -57,7 +57,10 @@ def product_history(product, as_of):
 
 @router.get("/forecast/product")
 def forecast_product(day:date,product:str=Query(min_length=1,max_length=64)):
-    return product_history(product.strip().upper(),day.isoformat())
+    asin = product.strip().upper()
+    if not asin:
+        raise HTTPException(422,"Enter a product ASIN.")
+    return product_history(asin,day.isoformat())
 
 
 @router.get("/forecast/ledger.csv",response_class=Response)
@@ -74,7 +77,8 @@ def forecast_ledger(outcomes:bool=False):
         as_of = date.fromisoformat(day["day"])
         for method,queue in day["queues"].items():
             for slot,product in enumerate(queue,1):
-                row = [day["day"],cutoff,method,slot,product]
+                trained_through = cutoff if method in ("pairwise","pointwise","boosted") else ""
+                row = [day["day"],trained_through,method,slot,product]
                 if outcomes:
                     stamp = report["outcomes"].get(product)
                     lead = (date.fromisoformat(stamp)-as_of).days if stamp else 0

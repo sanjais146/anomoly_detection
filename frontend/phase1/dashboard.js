@@ -6,12 +6,25 @@ const iso = d => new Date(d*86400000).toISOString().slice(0,10);
 const charts = new Map();
 let summary, report, page=1, graph, reviewRequest=0, modelRequest=0;
 async function api(path,options) {
-    const response=await fetch("./"+path,options);
-    const data=await response.json();
-    if (!response.ok) throw Error(typeof data.detail==="string"?data.detail:"Check the request fields.");
-    return data;
+    let response;
+    const route = path.split("?")[0];
+    try {
+        response=await fetch("./"+path,options);
+    } catch {
+        throw Error("Could not reach the local server for "+route+". Check that the server is running.");
+    }
+    if (!response.ok) {
+        const error = await response.json().catch(()=>null);
+        throw Error(typeof error?.detail==="string" ? error.detail : route+" returned HTTP "+response.status+".");
+    }
+    return response.json();
 }
-function fail(e) { $("error").textContent=e.message; }
+function fail(e) {
+    const retry = element("button","Reload dashboard");
+    retry.type = "button";
+    retry.onclick = ()=>location.reload();
+    $("error").replaceChildren(e.message+" ",retry);
+}
 function element(tag,text) { const e=document.createElement(tag); e.textContent=text; return e; }
 function facts(id,items) {
     $(id).replaceChildren(...items.map(([name,value])=>{

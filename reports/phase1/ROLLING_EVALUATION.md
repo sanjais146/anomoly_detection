@@ -31,6 +31,8 @@ The new pairwise objective minimizes logistic loss on the difference between two
 
 Training labels mature through the day before the next block starts. Imputation and scaling are fitted only on each block's training examples. The TGAT checkpoint remains frozen from February. The three weekly blocks have 35 slots each and the final twelve-day block has 60. Full-stream counts deduplicate outcomes across overlapping block horizons.
 
+In both CSV exports, `trained_through` gives the last training **decision date** for the pointwise, pairwise and boosted models. The labels for those decisions mature seven days later. The field is empty for the three fixed ranking rules and the frozen TGAT comparator, since they receive no rolling refit. The product lookup always reports the pairwise model’s rank and contributions, regardless of the detector selected in the daily queue.
+
 **Comparison with the archived April replay.** With the cooldown reset on April 6, refitted boosted trees and pointwise logistic each captured eight campaigns, pairwise logistic seven, volume six, fusion five, overlap three and TGAT one. The four fixed comparators reproduce the archived results exactly. The original boosted checkpoint caught three. The training period differs, so this comparison alone cannot identify which feature or training decision produced the gain.
 
 ## Paired uncertainty and completeness of follow-up

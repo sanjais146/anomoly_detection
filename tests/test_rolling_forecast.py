@@ -67,6 +67,7 @@ def test_rank_lookup_returns_history_only_through_request_day():
             assert abs(sum(body["evidence"]["contributions"].values())-exp["margin"])<1e-10
     missing = client.get("/forecast/product",params={"day":report["start"],"product":"UNKNOWN"}).json()
     assert missing["trace"]==[] and missing["evidence"] is None
+    assert client.get("/forecast/product",params={"day":report["start"],"product":"  "}).status_code==422
     assert client.get("/forecast/product",params={"day":"2020-05-01","product":"UNKNOWN"}).status_code==422
 
 
@@ -104,8 +105,11 @@ def test_csv_download_keeps_outcomes_opt_in():
     assert "lead_days" not in reader.fieldnames
     evaluated = list(csv.DictReader(io.StringIO(scored.text)))
     assert len(predictions)==len(evaluated)==33*7*5
+    folds = json.loads(OUTPUT.read_text())["folds"]
     for forecast,review in zip(predictions,evaluated):
         assert all(review[k]==v for k,v in forecast.items())
+        cutoff = next(f["train_end"] for f in folds if f["start"]<=forecast["forecast_day"]<=f["end"])
+        assert forecast["trained_through"] == (cutoff if forecast["detector"] in ("pointwise","pairwise","boosted") else "")
         if review["lead_days"]:
             assert 1<=int(review["lead_days"])<=7 and review["recorded_post_within_horizon"]>review["forecast_day"]
         else:
