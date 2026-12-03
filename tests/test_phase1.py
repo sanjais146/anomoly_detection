@@ -6,6 +6,21 @@ from datetime import date
 from phase1.history import Index,pairs
 from phase1.model import IndexedTGAT,score
 
+def test_neighborhood_cutoff_excludes_same_day_and_future_from_both_hops(monkeypatch):
+    from phase1 import dashboard
+    events = [(1,"alice","target",5),(2,"alice","earlier",5),
+              (3,"alice","tied",5),(3,"bob","target",5),(4,"alice","later",5)]
+    monkeypatch.setattr(dashboard,"load",lambda:(events,Index(events),None,None))
+    client=TestClient(app)
+    def ids(before):
+        args={"product":"target"}
+        if before:
+            args["before"]=before
+        return {n["id"] for n in client.get("/neighborhood",params=args).json()["nodes"]}
+    assert ids("1970-01-04")=={"p:target","u:alice","p:earlier"}
+    assert ids("1970-01-02")==set()
+    assert ids(None)=={"p:target","u:alice","p:earlier","p:tied","p:later","u:bob"}
+
 def test_future_and_tied_rows_cannot_change_prior_features():
     hist=[(1,"a","p",5),(1,"b","q",4),(2,"b","p",3)]
     base=Index(hist).tensor(3,"a","p")

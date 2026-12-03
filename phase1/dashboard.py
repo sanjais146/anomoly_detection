@@ -1,6 +1,6 @@
 """Read-only dashboard views derived from the verified Phase 1 replay."""
 from collections import Counter
-from datetime import timedelta
+from datetime import date, timedelta
 from functools import lru_cache
 
 import numpy as np
@@ -61,7 +61,7 @@ def summary():
     return dict(events=len(events), users=len(index.users), products=len(index.products),
                 timeline=sorted(timeline.items()), ratings=[ratings[i] for i in range(1,6)],
                 bins=bins, decisions=decisions, held_out=len(rows), threshold=pt["threshold"],
-                start=iso(pt["first_test_day"]), end=iso(events[-1][0]))
+                archive_start=iso(events[0][0]), start=iso(pt["first_test_day"]), end=iso(events[-1][0]))
 
 
 @router.get("/reviews")
@@ -74,18 +74,23 @@ def reviews(search: str="", decision: str="", page: int=Query(1, ge=1)):
 
 
 @router.get("/neighborhood")
-def neighborhood(product: str):
+def neighborhood(product: str, before: date | None = None):
     events, index, _, _=load()
     history=index.products.get(product)
-    if history is None:
-        return {"nodes":[], "edges":[]}
+    cutoff = (before-EPOCH).days if before else events[-1][0]+1
+    end = history.prefix(cutoff) if history else 0
+    as_of = iso(min(cutoff-1,events[-1][0])) if cutoff > (date.min-EPOCH).days else None
+    if not end:
+        return {"nodes":[], "edges":[], "as_of":as_of}
     nodes={"p:"+product:dict(id="p:"+product,label=product,group="product")}
     edges={}
-    for reviewer,_ in history.rows[-20:]:
+    for reviewer,_ in history.rows[max(0,end-20):end]:
         uid="u:"+reviewer
         nodes[uid]=dict(id=uid,label=reviewer,group="reviewer")
-        for other,_ in index.users[reviewer].rows[-4:]+[(product,0)]:
+        reviewer_history = index.users[reviewer]
+        n = reviewer_history.prefix(cutoff)
+        for other,_ in reviewer_history.rows[max(0,n-4):n]+[(product,0)]:
             pid="p:"+other
             nodes[pid]=dict(id=pid,label=other,group="product")
             edges[(uid,pid)]={"from":uid,"to":pid}
-    return dict(nodes=list(nodes.values()),edges=list(edges.values()),as_of=iso(events[-1][0]))
+    return dict(nodes=list(nodes.values()),edges=list(edges.values()),as_of=as_of)

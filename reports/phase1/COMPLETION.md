@@ -53,3 +53,9 @@ Checkpoint `v0.3.7-early-warning` adds a trained product-day watchlist, a fixed-
 Checkpoint `v0.3.9-phase1-review` passed all 37 tests on the Windows CPU environment. The rolling study was run twice from the checksum-verified source ZIP. The trained model file, full prediction ledger JSON, candidate index and uncertainty summary all matched byte for byte on this host. The offline verifier checked the 74,620 candidate rows, four refits, daily cooldown flags, score decompositions and queue membership. Google Colab execution and cross-platform byte reproducibility remain unverified.
 
 For a review without training, open **Rolling evaluation**, select **Replay the April 9 case**, and reveal the following week's records. To inspect the evaluation externally, download the forecast-only CSV or the separate evaluated CSV. Both contain the same 1,155 issued slots across seven detectors. Outcomes appear only in the evaluated file. The full experiment and regeneration commands are in the [rolling report](ROLLING_EVALUATION.md).
+
+## Historical graph and local review checkpoint
+
+Checkpoint `v0.3.10-phase1-review` fixes historical graph inspection from a scored interaction. Both graph hops use only review days strictly earlier than the selected day. Clear the date to inspect the full archive. The dashboard also discards superseded score and graph responses. Windows users can start the review service with `start-phase1.cmd` from the checkout.
+
+All 38 tests passed on the Windows CPU environment. The offline rolling forecast verifier checked 74,620 candidates across 33 forecast days. Live HTTP checks loaded the dashboard, health, results, review search and example interaction. For product `B00000J1UQ` scored on 2013-12-27, the historical graph returned 21 nodes and 20 edges with a cutoff through 2013-12-26. These changes affect inspection and serving. They do not establish a gain in model accuracy.

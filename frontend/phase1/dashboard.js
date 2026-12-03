@@ -4,6 +4,7 @@ const fmt = n => n.toLocaleString("en-US");
 const pct = n => (100*n).toFixed(1)+"%";
 const iso = d => new Date(d*86400000).toISOString().slice(0,10);
 const charts = new Map();
+const pendingRequests = new Map();
 let summary, report, page=1, graph, reviewRequest=0, modelRequest=0;
 async function api(path,options) {
     let response;
@@ -24,6 +25,20 @@ function fail(e) {
     retry.type = "button";
     retry.onclick = ()=>location.reload();
     $("error").replaceChildren(e.message+" ",retry);
+}
+async function latest(panel,path,options) {
+    pendingRequests.get(panel)?.abort();
+    const controller = new AbortController();
+    pendingRequests.set(panel,controller);
+    try {
+        const data = await api(path,{...options,signal:controller.signal});
+        return controller.signal.aborted ? null : data;
+    } catch(error) {
+        if (!controller.signal.aborted) throw error;
+        return null;
+    } finally {
+        if (pendingRequests.get(panel)===controller) pendingRequests.delete(panel);
+    }
 }
 function element(tag,text) { const e=document.createElement(tag); e.textContent=text; return e; }
 function facts(id,items) {
@@ -67,9 +82,20 @@ function navigate(t){location.hash=t;go(t);}
 function fill(q){["reviewer","product","day"].forEach(k=>$(k).value=q[k]);}
 async function analyze(){
     const q=Object.fromEntries(["reviewer","product","day"].map(k=>[k,$(k).value]));
-    const response=await api("score",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(q)});
+    const response=await latest("assessment","score",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(q)});
+    if (!response) return;
     const status=response.score===null?"Unseen product · no score":response.alert?"Above alert threshold":"Below alert threshold";
     facts("answer",[["Decision",status],["Product assessed",q.product],["Validation threshold",response.threshold.toFixed(4)],["Prior reviewer reviews",response.prior_reviewer_reviews],["Prior product reviews",response.prior_product_reviews],["History cutoff (exclusive)",response.as_of]]);
+    const inspect=element("button","Inspect graph before this review");
+    inspect.type="button";
+    inspect.className="btn btn-outline";
+    inspect.onclick=()=>{
+        $("graph-id").value=q.product;
+        $("graph-before").value=q.day;
+        navigate("graph-analytics");
+        neighborhood().catch(fail);
+    };
+    $("answer").append(inspect);
     if(response.score!==null){
         const value=element("div",response.score.toFixed(4));value.className="score";
         const meter=element("div","");meter.className="meter";const bar=element("i","");bar.style.width=pct(response.score);meter.append(bar);
@@ -96,9 +122,12 @@ async function browse(){
     $("prev").disabled=page<=1;$("next").disabled=page*15>=data.total;
 }
 async function neighborhood(){
-    const data=await api("neighborhood?"+new URLSearchParams({product:$("graph-id").value.trim()}));
+    const query=new URLSearchParams({product:$("graph-id").value.trim()});
+    if ($("graph-before").value) query.set("before",$("graph-before").value);
+    const data=await latest("graph","neighborhood?"+query);
+    if (!data) return;
     graph?.destroy();graph=null;
-    $("graph-meta").textContent=data.nodes.length?data.nodes.length+" nodes · "+data.edges.length+" links · archive through "+data.as_of+" · green products, blue reviewers":"No product found in this archive.";
+    $("graph-meta").textContent=data.nodes.length?data.nodes.length+" nodes · "+data.edges.length+" links · archive through "+data.as_of+" · green products, blue reviewers":"No earlier review history for this product in the selected period.";
     if(!data.nodes.length)return;
     graph=new vis.Network($("network"),data,{nodes:{shape:"dot",size:10,font:{size:11}},groups:{reviewer:{color:"#81b1cf"},product:{color:"#21a989",size:16}},edges:{color:"#adc4c7"},physics:{stabilization:{iterations:110}},interaction:{hover:true}});
     graph.once("stabilizationIterationsDone",()=>{if(graph){graph.setOptions({physics:false});graph.fit();}});
@@ -126,7 +155,7 @@ function render(){
     plot("compare","bar",["Popularity","Recency","TGAT · 13"],["uniform","degree_matched"].map((p,i)=>({label:i?"Popularity matched":"Uniform",data:names.map(n=>report.results[p][n].ap),backgroundColor:i?"#9ab6c8":"#148976",borderRadius:3})));
     charts.get("compare").options.scales.y.title={display:true,text:"Average precision"};charts.get("compare").update();
     $("threshold").textContent="Validation threshold "+s.threshold.toFixed(4)+". Higher scores resemble the sampled alternative links.";
-    table("splits",["Split","First UTC day","Recorded reviews","Eligible pairs"],Object.entries(report.counts).map(([n,v],i)=>[n,i?iso(report.day_boundaries[i-1]):s.timeline[0][0]+" (month)",fmt(v.events),fmt(v.eligible_pairs)]));
+    table("splits",["Split","First UTC day","Recorded reviews","Eligible pairs"],Object.entries(report.counts).map(([n,v],i)=>[n,i?iso(report.day_boundaries[i-1]):s.archive_start,fmt(v.events),fmt(v.eligible_pairs)]));
     $("day").min=s.start;$("day").max=s.end;
 }
 document.querySelectorAll("[data-tab],[data-go]").forEach(e=>e.onclick=event=>{event.preventDefault();navigate(e.dataset.tab||e.dataset.go);});
@@ -144,9 +173,8 @@ async function init(){
     go(location.hash.slice(1)||"overview");
     const [s,r,q,h]=await Promise.all(["summary","results","example","health"].map(path=>api(path)));
     summary=s;report=r;fill(q);$("graph-id").value=q.product;render();
-    $("sidebar-status-text").textContent="Service ready";$("sidebar-status-dot").classList.add("ready");
     facts("service",[["Checkpoint","Electronics · seed "+h.seed],["Status",h.status],["Held-out replay",s.start+" to "+s.end],["History policy","Strictly earlier UTC days"]]);
     await Promise.all([analyze(),benchmarks(),browse(),neighborhood(),api("reviews?decision=Flagged").then(d=>reviewTable("alerts",d.rows.slice(0,8)))]);
-    go(location.hash.slice(1)||"overview");
+    $("sidebar-status-text").textContent="Service ready";$("sidebar-status-dot").classList.add("ready");
 }
-init().catch(fail);
+init().catch(error=>{$("sidebar-status-text").textContent="Dashboard initialization failed";fail(error);});

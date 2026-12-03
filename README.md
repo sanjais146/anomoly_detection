@@ -4,6 +4,8 @@ This version scores an Amazon reviewer–product link using earlier review histo
 
 ## Phase 1 review
 
+On Windows, run `start-phase1.cmd` from this checkout and keep its terminal open during the demo. The launcher sets its own working directory and looks for an environment that can import the app. On other platforms use the Uvicorn command below.
+
 Start the combined app from this checkout with `python -m uvicorn app.main:app --host 127.0.0.1 --port 8000`. Open [Rolling evaluation](http://127.0.0.1:8000/phase1/#rolling-forecast). Select April 9 and product B083BC2VWW to inspect the fitted rank margin and reveal the April 14 recruitment post. Compare models over all 33 forecast dates or inspect an individual weekly refit. For an offline consistency check, run `python -m phase1.verify_rolling`.
 
 The [Phase 1 completion record](reports/phase1/COMPLETION.md) links the original audit, literature survey, results and next-phase proposal. The [rolling forecast report](reports/phase1/ROLLING_EVALUATION.md) covers new training, comparative results, uncertainty, limitations and reproduction.
@@ -57,7 +59,7 @@ Preparation checks the SHA-256 of the first 20,000 raw Electronics lines and the
 ```sh
 git clone -b phase-1-baseline phase1-review.bundle review
 cd review
-git checkout v0.3.9-phase1-review
+git checkout v0.3.10-phase1-review
 ```
 
 If Git LFS attempts network access for the historical IEEE-CIS CatBoost weights, set `GIT_LFS_SKIP_SMUDGE=1` before cloning. The Phase 1 experiment and its Amazon checkpoint do not depend on those weights.
