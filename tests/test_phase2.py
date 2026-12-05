@@ -34,4 +34,3 @@ def test_saved_checkpoint_and_queue_have_expected_schema_and_contributions():
     for row in day["contributions"]:
         assert abs(row["margin"] - row["activity"] - row["graph"]) < 1e-5
     assert checkpoint["trained_through"] == report["folds"][-1]["trained_through"]
-
