@@ -2,7 +2,6 @@
 const $ = id => document.getElementById(id);
 const fmt = n => n.toLocaleString("en-US");
 const pct = n => (100*n).toFixed(1)+"%";
-const iso = d => new Date(d*86400000).toISOString().slice(0,10);
 const charts = new Map();
 const pendingRequests = new Map();
 let summary, report, page=1, graph, reviewRequest=0, modelRequest=0;
@@ -155,7 +154,6 @@ function render(){
     plot("compare","bar",["Popularity","Recency","TGAT · 13"],["uniform","degree_matched"].map((p,i)=>({label:i?"Popularity matched":"Uniform",data:names.map(n=>report.results[p][n].ap),backgroundColor:i?"#9ab6c8":"#148976",borderRadius:3})));
     charts.get("compare").options.scales.y.title={display:true,text:"Average precision"};charts.get("compare").update();
     $("threshold").textContent="Validation threshold "+s.threshold.toFixed(4)+". Higher scores resemble the sampled alternative links.";
-    table("splits",["Split","First UTC day","Recorded reviews","Eligible pairs"],Object.entries(report.counts).map(([n,v],i)=>[n,i?iso(report.day_boundaries[i-1]):s.archive_start,fmt(v.events),fmt(v.eligible_pairs)]));
     $("day").min=s.start;$("day").max=s.end;
 }
 document.querySelectorAll("[data-tab],[data-go]").forEach(e=>e.onclick=event=>{event.preventDefault();navigate(e.dataset.tab||e.dataset.go);});
