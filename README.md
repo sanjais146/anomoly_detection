@@ -1,5 +1,7 @@
 # E-commerce anomaly detection · Phase 1
 
+Phase 2: open the [campaign forecast demonstration](reports/phase2/review.html) locally or read the [experiment and reproduction guide](reports/phase2/README.md).
+
 This version scores an Amazon reviewer–product link using earlier review history. Use the tagged Phase 1 release for review. The upstream application and its historical metrics are preserved at `baseline/upstream-fdac653`. The Phase 1 dashboard also exposes the upstream application at `/legacy` when using the combined entry point.
 
 ## Phase 1 review

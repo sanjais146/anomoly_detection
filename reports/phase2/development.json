@@ -1,0 +1,4320 @@
+{
+ "start": "2020-03-16",
+ "end": "2020-04-17",
+ "outcomes": {
+  "B07355RRNY": "2020-04-13",
+  "B07528KCYM": "2020-04-17",
+  "B0777K1472": "2020-04-10",
+  "B078GPS6KV": "2020-03-21",
+  "B07B7K7N3P": "2020-04-08",
+  "B07CWK93RY": "2020-03-19",
+  "B07D6M5Y31": "2020-03-26",
+  "B07DKFBYL3": "2020-04-09",
+  "B07DNDTY8N": "2020-04-18",
+  "B07DNWPGX4": "2020-04-14",
+  "B07GXZTSWX": "2020-04-24",
+  "B07HG456JN": "2020-04-02",
+  "B07HH5RCHF": "2020-04-17",
+  "B07HMM6SFD": "2020-04-02",
+  "B07HQ91761": "2020-04-01",
+  "B07J1QHPL5": "2020-04-11",
+  "B07JLZ193V": "2020-04-03",
+  "B07JR4YPLG": "2020-04-14",
+  "B07K2PWN19": "2020-03-19",
+  "B07KHB3VD8": "2020-04-08",
+  "B07KWKJNF4": "2020-03-27",
+  "B07KXVLQK3": "2020-04-07",
+  "B07KXZ6CPT": "2020-04-14",
+  "B07L3FDDPK": "2020-04-24",
+  "B07L4L5KQH": "2020-04-09",
+  "B07L96G968": "2020-04-24",
+  "B07LGNB9C2": "2020-04-24",
+  "B07M9K1YQ2": "2020-04-15",
+  "B07M9T13S7": "2020-04-11",
+  "B07MH4YCHZ": "2020-04-11",
+  "B07MNJCMQ6": "2020-04-02",
+  "B07MVTCW4B": "2020-03-20",
+  "B07MYWQJZG": "2020-03-21",
+  "B07N4GNGDR": "2020-04-15",
+  "B07N65JK77": "2020-03-20",
+  "B07NDY12QY": "2020-03-26",
+  "B07P17XB12": "2020-03-24",
+  "B07P1G63LZ": "2020-04-11",
+  "B07P4CRR3V": "2020-04-10",
+  "B07P83NM96": "2020-04-02",
+  "B07PFBZH3B": "2020-04-17",
+  "B07PLK7WCP": "2020-03-26",
+  "B07PRCHS4M": "2020-04-23",
+  "B07PS9JDNX": "2020-04-04",
+  "B07PXRFJNT": "2020-04-11",
+  "B07PZ5PLB8": "2020-04-18",
+  "B07Q8FDXR5": "2020-04-11",
+  "B07QHZK8GD": "2020-03-21",
+  "B07QNHQ6Y4": "2020-04-16",
+  "B07QQ24QXY": "2020-04-08",
+  "B07R3CPJR9": "2020-04-15",
+  "B07R6W31BT": "2020-03-17",
+  "B07R7KKWVH": "2020-04-03",
+  "B07RL1T35R": "2020-04-17",
+  "B07RLPW1GH": "2020-04-14",
+  "B07RM5JYDS": "2020-04-18",
+  "B07RMTBQJ8": "2020-04-16",
+  "B07RPDQD9Y": "2020-04-12",
+  "B07RQ44ZTX": "2020-04-23",
+  "B07RQXQNGN": "2020-04-04",
+  "B07RSRWVX9": "2020-04-15",
+  "B07RXJGHML": "2020-03-26",
+  "B07RXK93YZ": "2020-04-23",
+  "B07RXQ8ZCB": "2020-04-23",
+  "B07RYQ2DD7": "2020-04-02",
+  "B07RZ44W7X": "2020-03-19",
+  "B07RZCFCDD": "2020-04-18",
+  "B07S1W15YD": "2020-04-15",
+  "B07S62B96W": "2020-03-21",
+  "B07S9QJPPW": "2020-04-15",
+  "B07SD3L9HR": "2020-04-23",
+  "B07SFTZ5YT": "2020-04-14",
+  "B07SHBQY7Z": "2020-04-14",
+  "B07SQXTJBR": "2020-04-10",
+  "B07T1QGR72": "2020-03-18",
+  "B07T7D2ZX5": "2020-04-23",
+  "B07T82MYZY": "2020-04-02",
+  "B07T946DLT": "2020-03-27",
+  "B07TB1NG2Q": "2020-04-11",
+  "B07TD56DRC": "2020-04-15",
+  "B07TJVXNHX": "2020-04-11",
+  "B07TJY3TPX": "2020-04-18",
+  "B07TLST6SJ": "2020-04-18",
+  "B07TNZ3X8C": "2020-04-02",
+  "B07TP7VC5J": "2020-04-24",
+  "B07TWQPN7W": "2020-03-28",
+  "B07TXFS13R": "2020-04-09",
+  "B07TYM9573": "2020-04-08",
+  "B07TYZRGHF": "2020-03-19",
+  "B07V1MKD8S": "2020-04-18",
+  "B07V32P2S2": "2020-03-27",
+  "B07V3H62CL": "2020-04-10",
+  "B07V3K49CT": "2020-03-29",
+  "B07V4BVL99": "2020-04-03",
+  "B07V6FKHMX": "2020-04-11",
+  "B07V8GSY9X": "2020-03-27",
+  "B07VBDZKZZ": "2020-04-11",
+  "B07VBHQ8P6": "2020-04-22",
+  "B07VCN7234": "2020-04-03",
+  "B07VF89949": "2020-04-18",
+  "B07VFLM1N8": "2020-03-20",
+  "B07VJ5VX3S": "2020-04-11",
+  "B07VJMTTST": "2020-04-13",
+  "B07VL15R8Z": "2020-03-25",
+  "B07VL7GNL4": "2020-04-14",
+  "B07VSYL8TB": "2020-03-31",
+  "B07VT4NRVX": "2020-04-14",
+  "B07VVK2RZS": "2020-04-13",
+  "B07VW62TLT": "2020-03-27",
+  "B07VW8TPSB": "2020-04-07",
+  "B07VWK5W96": "2020-03-17",
+  "B07VWNRLRX": "2020-03-20",
+  "B07VWRR7CW": "2020-04-02",
+  "B07VYS278H": "2020-04-09",
+  "B07VZBBC9K": "2020-04-18",
+  "B07VZLYY3Q": "2020-03-31",
+  "B07VZYXNWC": "2020-04-14",
+  "B07W11GTYF": "2020-04-14",
+  "B07W4KP1WN": "2020-04-07",
+  "B07W8FH6X6": "2020-03-27",
+  "B07W8SL65G": "2020-04-23",
+  "B07W97LWL7": "2020-04-14",
+  "B07WC4PQJ5": "2020-03-29",
+  "B07WC8TH8T": "2020-04-07",
+  "B07WCVG4D6": "2020-03-31",
+  "B07WF7TVRZ": "2020-03-31",
+  "B07WGN94RV": "2020-04-18",
+  "B07WK5DYDP": "2020-04-18",
+  "B07WTPCVH2": "2020-04-15",
+  "B07XCNXY4N": "2020-04-17",
+  "B07XCV8K1C": "2020-03-17",
+  "B07XD3NCKT": "2020-04-11",
+  "B07XDGVDFW": "2020-04-23",
+  "B07XG6HQT3": "2020-03-30",
+  "B07XGJNTYC": "2020-04-05",
+  "B07XJ42NRV": "2020-04-15",
+  "B07XK19GH1": "2020-04-14",
+  "B07XM7XTCM": "2020-04-18",
+  "B07XMBS2P7": "2020-04-11",
+  "B07XP1MN29": "2020-04-24",
+  "B07XQD9WZ8": "2020-03-21",
+  "B07XQYTYCW": "2020-04-23",
+  "B07XVP23G5": "2020-04-10",
+  "B07XXSDDYL": "2020-04-21",
+  "B07XY5P8CC": "2020-04-09",
+  "B07XYNKLSJ": "2020-04-15",
+  "B07Y26BQDC": "2020-04-03",
+  "B07Y36JDZD": "2020-04-17",
+  "B07Y3TH1HR": "2020-04-07",
+  "B07Y3YR4TT": "2020-03-31",
+  "B07Y5SX5DG": "2020-04-24",
+  "B07Y7XJP4F": "2020-04-04",
+  "B07Y81P6GL": "2020-04-05",
+  "B07Y8G6546": "2020-04-08",
+  "B07Y9XJHDL": "2020-03-26",
+  "B07Y9Z955F": "2020-04-11",
+  "B07YB77R2K": "2020-04-14",
+  "B07YBRLKPX": "2020-03-19",
+  "B07YC6CGXG": "2020-04-05",
+  "B07YDH4PHL": "2020-04-03",
+  "B07YFSLSBX": "2020-03-29",
+  "B07YM2TP1T": "2020-04-01",
+  "B07YPNG8SD": "2020-04-11",
+  "B07YTQ7ZXW": "2020-04-18",
+  "B07YV41VCZ": "2020-04-23",
+  "B07YV6Q8PQ": "2020-04-13",
+  "B07YVDDV9J": "2020-03-24",
+  "B07YWBMBDS": "2020-03-18",
+  "B07YWW93DL": "2020-04-10",
+  "B07YXV69KV": "2020-03-26",
+  "B07YYKSFBT": "2020-03-24",
+  "B07YZHPHLD": "2020-04-24",
+  "B07Z19HFJS": "2020-04-10",
+  "B07Z3KBWRW": "2020-04-07",
+  "B07Z5ZQBTY": "2020-04-09",
+  "B07Z78XL9H": "2020-04-02",
+  "B07Z7DFG6Z": "2020-04-10",
+  "B07Z7NRQPL": "2020-04-02",
+  "B07Z7WMQ59": "2020-04-10",
+  "B07ZB8779X": "2020-03-22",
+  "B07ZCVMPK8": "2020-03-24",
+  "B07ZF4KXK1": "2020-04-14",
+  "B07ZGD6SQ9": "2020-03-24",
+  "B07ZGP12GV": "2020-03-18",
+  "B07ZH4PT1G": "2020-04-03",
+  "B07ZHYRN86": "2020-04-14",
+  "B07ZK5QWT6": "2020-04-24",
+  "B07ZKS153H": "2020-04-09",
+  "B07ZR9S9X6": "2020-04-09",
+  "B07ZR9XBFS": "2020-04-15",
+  "B07ZRDT4ZP": "2020-04-18",
+  "B07ZRGT8LR": "2020-03-21",
+  "B07ZVFHHJY": "2020-03-18",
+  "B07ZVN72BV": "2020-03-24",
+  "B07ZVQ2HH9": "2020-04-14",
+  "B07ZWLDF98": "2020-04-24",
+  "B07ZX22KJS": "2020-03-27",
+  "B07ZYJ92DM": "2020-04-12",
+  "B07ZYRK97W": "2020-03-31",
+  "B08118BZT2": "2020-03-23",
+  "B08121CC2G": "2020-03-29",
+  "B0814TCYZM": "2020-04-14",
+  "B081C5VX35": "2020-03-29",
+  "B081CM6B5F": "2020-04-01",
+  "B081DRMK68": "2020-04-18",
+  "B081DYHJ1J": "2020-04-02",
+  "B081F1BHCQ": "2020-03-19",
+  "B081GVKXLN": "2020-04-24",
+  "B081J1MB4Z": "2020-04-05",
+  "B081JRD5K6": "2020-04-11",
+  "B081JS5XWL": "2020-03-28",
+  "B081JWR53P": "2020-04-02",
+  "B081LTLK3F": "2020-04-03",
+  "B081NGLX6G": "2020-04-23",
+  "B081NGYJQQ": "2020-04-02",
+  "B081PT7NMX": "2020-04-14",
+  "B081SPFH53": "2020-04-09",
+  "B081SZTDN2": "2020-03-31",
+  "B081TBNXZH": "2020-04-14",
+  "B081V29NBP": "2020-04-11",
+  "B08214KJFL": "2020-04-04",
+  "B0821BYWW7": "2020-04-18",
+  "B0821NG44W": "2020-04-22",
+  "B0823VR4HR": "2020-03-19",
+  "B0827LDCBN": "2020-03-28",
+  "B0827WJYDQ": "2020-03-17",
+  "B0829YDYCR": "2020-04-08",
+  "B082BCYXKT": "2020-03-17",
+  "B082D9FWQH": "2020-04-24",
+  "B082DZFM3T": "2020-04-02",
+  "B082DZSF5W": "2020-03-25",
+  "B082F5XNSH": "2020-04-15",
+  "B082FVPBSQ": "2020-04-03",
+  "B082G656BK": "2020-04-01",
+  "B082H9YFD6": "2020-04-14",
+  "B082HKPN8T": "2020-03-30",
+  "B082HQVZW2": "2020-04-18",
+  "B082J5LCFX": "2020-04-15",
+  "B082KBBF9Q": "2020-03-27",
+  "B082KDNSFN": "2020-04-15",
+  "B082KFVZLK": "2020-04-15",
+  "B082LVM5S8": "2020-04-10",
+  "B082M2JFWQ": "2020-03-19",
+  "B082MK5JVC": "2020-04-18",
+  "B082NLS4HQ": "2020-04-09",
+  "B082NPV512": "2020-03-18",
+  "B082NXWCMW": "2020-04-03",
+  "B082Q1XVZR": "2020-04-18",
+  "B082S8NVSJ": "2020-03-27",
+  "B082SD8WP4": "2020-04-05",
+  "B082TXCCV7": "2020-04-17",
+  "B082W5V95W": "2020-04-15",
+  "B082WVFLSW": "2020-04-07",
+  "B082X1R8RT": "2020-04-01",
+  "B082X271FC": "2020-03-29",
+  "B082X8K9TN": "2020-04-09",
+  "B082YD2CYZ": "2020-03-21",
+  "B082ZH7PDV": "2020-03-26",
+  "B083195SBV": "2020-04-02",
+  "B0833SLV4Y": "2020-04-24",
+  "B08341H284": "2020-04-13",
+  "B0834C14VP": "2020-03-30",
+  "B0834K92SQ": "2020-03-19",
+  "B0834KGYGX": "2020-03-20",
+  "B0834L5HKV": "2020-03-30",
+  "B0834P488Q": "2020-04-01",
+  "B0835Q9Y6M": "2020-04-10",
+  "B0836QMWFM": "2020-04-14",
+  "B0837138KB": "2020-04-18",
+  "B0838GQFNP": "2020-04-18",
+  "B08393XK37": "2020-04-07",
+  "B083988KK3": "2020-04-01",
+  "B083BBNH87": "2020-03-29",
+  "B083BC2VWW": "2020-04-14",
+  "B083BDDY85": "2020-04-03",
+  "B083BKQXBC": "2020-04-02",
+  "B083CV9HGR": "2020-04-14",
+  "B083DGFP33": "2020-03-29",
+  "B083DL4N93": "2020-04-18",
+  "B083DL9WTK": "2020-04-18",
+  "B083DRY6C2": "2020-04-11",
+  "B083FLFFL9": "2020-04-24",
+  "B083FMNP5F": "2020-04-03",
+  "B083FX8XRJ": "2020-04-04",
+  "B083FXWBZF": "2020-04-04",
+  "B083FY4ZDB": "2020-04-10",
+  "B083GL9H6S": "2020-04-02",
+  "B083H5Y773": "2020-04-08",
+  "B083HBMKM6": "2020-04-14",
+  "B083HHLQQY": "2020-04-04",
+  "B083HXSFBD": "2020-03-21",
+  "B083J36134": "2020-03-20",
+  "B083J75P7F": "2020-04-04",
+  "B083J75TVT": "2020-03-27",
+  "B083JT72XG": "2020-04-15",
+  "B083JXVH8S": "2020-04-18",
+  "B083K51HYD": "2020-04-17",
+  "B083L468HG": "2020-04-14",
+  "B083LM2W2W": "2020-04-17",
+  "B083M589WQ": "2020-03-27",
+  "B083NPT4CL": "2020-04-15",
+  "B083NVDKNZ": "2020-04-05",
+  "B083NZP8WP": "2020-03-29",
+  "B083P2TTDL": "2020-03-31",
+  "B083P68GRW": "2020-03-24",
+  "B083Q2P9KH": "2020-03-21",
+  "B083QF3YR4": "2020-03-31",
+  "B083QX1CF5": "2020-03-27",
+  "B083SMF3FN": "2020-04-18",
+  "B083TL8RPJ": "2020-04-22",
+  "B083TQQ4LD": "2020-04-11",
+  "B083V2XVX2": "2020-03-23",
+  "B083V3FVHP": "2020-03-23",
+  "B083V3H4F5": "2020-04-11",
+  "B083V3YNW8": "2020-03-23",
+  "B083VWGQFJ": "2020-04-14",
+  "B083WDPP6K": "2020-04-09",
+  "B083WDVSYY": "2020-04-09",
+  "B083WK6L17": "2020-03-27",
+  "B083XG2KGZ": "2020-03-26",
+  "B083XMWFKZ": "2020-04-11",
+  "B083Z9H1P4": "2020-04-15",
+  "B0841GZ2D6": "2020-04-01",
+  "B08454HM1Q": "2020-04-04",
+  "B084FDPJG6": "2020-03-24",
+  "B084JQ67MM": "2020-04-11",
+  "B084MJHV34": "2020-04-18",
+  "B084NVW6BW": "2020-04-15",
+  "B084P9RXC6": "2020-04-17",
+  "B084RRCXDB": "2020-03-20",
+  "B084TGMTCQ": "2020-04-03",
+  "B084V22XBD": "2020-04-23",
+  "B084VGKDNV": "2020-04-01",
+  "B084VGN1CQ": "2020-04-01",
+  "B084VH2J54": "2020-04-01",
+  "B084VKG4VB": "2020-04-17",
+  "B084X19WC6": "2020-04-18",
+  "B08531KD9C": "2020-04-09",
+  "B08545TNCX": "2020-04-15",
+  "B0854GVJBQ": "2020-04-11",
+  "B0854HLBRF": "2020-04-15",
+  "B0855HLTCW": "2020-03-19",
+  "B0856TTXS1": "2020-04-14",
+  "B0856Y98MS": "2020-04-04",
+  "B08572LXLQ": "2020-04-10",
+  "B08575F91W": "2020-04-23",
+  "B0859WJN8L": "2020-04-15",
+  "B0859Y883G": "2020-03-31",
+  "B085B1FYDQ": "2020-04-14",
+  "B085BZ3RDM": "2020-04-15",
+  "B085BZVK9P": "2020-04-15",
+  "B085CBSCZG": "2020-04-14",
+  "B085DZDQ6F": "2020-04-18",
+  "B085FS84CX": "2020-03-21",
+  "B085FYK1YN": "2020-04-07",
+  "B085FZ3YV5": "2020-04-01",
+  "B085G32TXW": "2020-04-01",
+  "B085G7CC3F": "2020-04-17",
+  "B085KTK571": "2020-04-04",
+  "B085KYX2L5": "2020-04-11",
+  "B085L37PN4": "2020-04-15",
+  "B085M5K6CZ": "2020-04-15",
+  "B085NMW7SF": "2020-03-19",
+  "B085PYNY1Z": "2020-03-30",
+  "B085QB74F6": "2020-03-31",
+  "B085QHDXX8": "2020-04-14",
+  "B085RL4SYK": "2020-03-19",
+  "B085SXRTP8": "2020-04-02",
+  "B085T6ZLPR": "2020-04-14",
+  "B085VVXHQD": "2020-03-22",
+  "B085VWWQV3": "2020-03-17",
+  "B085WZY81C": "2020-04-15",
+  "B085Z99MDG": "2020-04-23",
+  "B085ZFK416": "2020-03-27",
+  "B085ZFM484": "2020-04-18",
+  "B085ZJS3K2": "2020-04-14",
+  "B085ZRJFQ8": "2020-04-18",
+  "B085ZXJTWC": "2020-03-31",
+  "B0861QJ85R": "2020-04-18",
+  "B0863NBY2V": "2020-04-10",
+  "B0863T92QR": "2020-04-11",
+  "B086BNTG18": "2020-04-24",
+  "B086D6FGMX": "2020-04-18",
+  "B086KWS8FY": "2020-03-27",
+  "B086PHBYVX": "2020-04-17",
+  "B086S5K6GQ": "2020-04-22",
+  "B086Y9SMCD": "2020-04-23",
+  "B086YM6F4X": "2020-04-23",
+  "B0871D7HTW": "2020-04-14",
+  "B0876ND3QQ": "2020-04-18"
+ },
+ "days": [
+  {
+   "day": "2020-03-16",
+   "queues": {
+    "pairwise": [
+     "B07VWRR7CW",
+     "B01LSUQSB0",
+     "B084ZDPNTT",
+     "B07XKRMTCM",
+     "B07YWBMBDS"
+    ],
+    "pointwise": [
+     "B07VWRR7CW",
+     "B01LSUQSB0",
+     "B084ZDPNTT",
+     "B07XKRMTCM",
+     "B07YWBMBDS"
+    ],
+    "boosted": [
+     "B07XXYQ9Y3",
+     "B00R03WJ1I",
+     "B07JMWNWB7",
+     "B07L6CX4S2",
+     "B07TT98B1J"
+    ],
+    "volume": [
+     "B07WMVCSTJ",
+     "B07XRGNGPF",
+     "B07994GT2W",
+     "B083FY4ZDB",
+     "B07ZM1VS5M"
+    ],
+    "overlap": [
+     "B07NSW2H7Z",
+     "B07JG4F5FN",
+     "B083PRCZDM",
+     "B07VB2C8N9",
+     "B07WHY5DBT"
+    ],
+    "fusion": [
+     "B083FY4ZDB",
+     "B07S37LLPJ",
+     "B07JG4F5FN",
+     "B07XKJ3L59",
+     "B0836BHNWJ"
+    ],
+    "tgat": [
+     "B07H7GW4QL",
+     "B07WLQ7DYC",
+     "B0725K1MHH",
+     "B07ZLW8ST3",
+     "B07QKCH86F"
+    ],
+    "two_branch": [
+     "B07BRQ15GW",
+     "B081J1MB4Z",
+     "B016L9K7J2",
+     "B07HG456JN",
+     "B08353DNT3"
+    ],
+    "activity_only": [
+     "B082YYTJXW",
+     "B07VRLMVY2",
+     "B081J1MB4Z",
+     "B07QKCH86F",
+     "B07TC3JFJB"
+    ],
+    "graph_only": [
+     "B082F61C35",
+     "B082K7FJNP",
+     "B07Y3YR4TT",
+     "B07XD3NCKT",
+     "B07VDSF1X3"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07BRQ15GW",
+     "rank": 1,
+     "margin": 1.2324988842010498,
+     "activity": 0.8850278258323669,
+     "graph": 0.3474710285663605
+    },
+    {
+     "product": "B081J1MB4Z",
+     "rank": 2,
+     "margin": 1.206711769104004,
+     "activity": 0.8299576044082642,
+     "graph": 0.37675419449806213
+    },
+    {
+     "product": "B016L9K7J2",
+     "rank": 3,
+     "margin": 1.1705405712127686,
+     "activity": 0.8723535537719727,
+     "graph": 0.2981869578361511
+    },
+    {
+     "product": "B07HG456JN",
+     "rank": 4,
+     "margin": 1.1517438888549805,
+     "activity": 0.8042728304862976,
+     "graph": 0.3474710285663605
+    },
+    {
+     "product": "B08353DNT3",
+     "rank": 5,
+     "margin": 1.1199201345443726,
+     "activity": 0.5310695171356201,
+     "graph": 0.5888506174087524
+    }
+   ]
+  },
+  {
+   "day": "2020-03-17",
+   "queues": {
+    "pairwise": [
+     "B081PT7NMX",
+     "B07YG6MDZ9",
+     "B07XRGNGPF",
+     "B07WWG151L",
+     "B07NY9H3GP"
+    ],
+    "pointwise": [
+     "B081PT7NMX",
+     "B07YG6MDZ9",
+     "B07XRGNGPF",
+     "B07WWG151L",
+     "B07NY9H3GP"
+    ],
+    "boosted": [
+     "B07DDDLSRL",
+     "B07Y2F8DP1",
+     "B07MXJ93K8",
+     "B08353DNT3",
+     "B07Z7P96LS"
+    ],
+    "volume": [
+     "B083DSYS1W",
+     "B081J1MB4Z",
+     "B07V32P2S2",
+     "B082YYTJXW",
+     "B085WZY81C"
+    ],
+    "overlap": [
+     "B07VTPJRGS",
+     "B07K42BR9Z",
+     "B083DL9WTK",
+     "B07XF2RB3H",
+     "B082X6L813"
+    ],
+    "fusion": [
+     "B07MFD73GW",
+     "B08353DNT3",
+     "B07DNDTY8N",
+     "B07V513K4V",
+     "B07VBJP5MJ"
+    ],
+    "tgat": [
+     "B07YXV69KV",
+     "B00I38UG4Q",
+     "B07YVDDV9J",
+     "B07W3LZK7Y",
+     "B000WHYB1A"
+    ],
+    "two_branch": [
+     "B07RQXQNGN",
+     "B084ZDPNTT",
+     "B084FDPJG6",
+     "B082YYTJXW",
+     "B083DR7XFB"
+    ],
+    "activity_only": [
+     "B07RQXQNGN",
+     "B0836T7F6Y",
+     "B07HG456JN",
+     "B083P2TTDL",
+     "B07WVWFJFM"
+    ],
+    "graph_only": [
+     "B07V7CRTTR",
+     "B07XPW42L4",
+     "B07DB5GH6H",
+     "B07ZZ4QWQV",
+     "B074NZY3SQ"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07RQXQNGN",
+     "rank": 1,
+     "margin": 1.2273049354553223,
+     "activity": 0.9813718795776367,
+     "graph": 0.24593299627304077
+    },
+    {
+     "product": "B084ZDPNTT",
+     "rank": 3,
+     "margin": 1.1918714046478271,
+     "activity": 0.5868064761161804,
+     "graph": 0.6050649881362915
+    },
+    {
+     "product": "B084FDPJG6",
+     "rank": 4,
+     "margin": 1.1591891050338745,
+     "activity": 0.8117180466651917,
+     "graph": 0.3474710285663605
+    },
+    {
+     "product": "B082YYTJXW",
+     "rank": 5,
+     "margin": 1.089554786682129,
+     "activity": 0.9502520561218262,
+     "graph": 0.13930277526378632
+    },
+    {
+     "product": "B083DR7XFB",
+     "rank": 6,
+     "margin": 1.072029709815979,
+     "activity": 0.8523088693618774,
+     "graph": 0.21972087025642395
+    }
+   ]
+  },
+  {
+   "day": "2020-03-18",
+   "queues": {
+    "pairwise": [
+     "B084L86VTX",
+     "B07BDMGMLY",
+     "B07Y81P6GL",
+     "B07VD5VCJW",
+     "B082YYTJXW"
+    ],
+    "pointwise": [
+     "B084L86VTX",
+     "B082YYTJXW",
+     "B07VD5VCJW",
+     "B07Y81P6GL",
+     "B07BDMGMLY"
+    ],
+    "boosted": [
+     "B07KXVLQK3",
+     "B07HT3SLV2",
+     "B07DJ19HMK",
+     "B086VZT21K",
+     "B083KB1WSP"
+    ],
+    "volume": [
+     "B07VRLMVY2",
+     "B00SGF5N1M",
+     "B07MFD73GW",
+     "B07SQYCQL4",
+     "B07DG279MB"
+    ],
+    "overlap": [
+     "B07XCZCZPY",
+     "B07Q3471S2",
+     "B082WSQXDM",
+     "B083FLFFL9",
+     "B07XKJ3L59"
+    ],
+    "fusion": [
+     "B084ZDPNTT",
+     "B082WSQXDM",
+     "B07QLQDWCH",
+     "B08293P67Z",
+     "B07PQHLFFM"
+    ],
+    "tgat": [
+     "B07N16FXN8",
+     "B07SFTZ5YT",
+     "B01C8GNRU8",
+     "B07KF9X6PJ",
+     "B00XUKP124"
+    ],
+    "two_branch": [
+     "B07VRLMVY2",
+     "B07SLR4SKQ",
+     "B07XXXRMKX",
+     "B07SQYCQL4",
+     "B083TL8RPJ"
+    ],
+    "activity_only": [
+     "B083JT72XG",
+     "B083KB1WSP",
+     "B082X185SF",
+     "B083J36134",
+     "B07TS4NZT7"
+    ],
+    "graph_only": [
+     "B081V8788F",
+     "B081379YWT",
+     "B07WRQZD3C",
+     "B07F6S45L1",
+     "B07YWRR2S5"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07VRLMVY2",
+     "rank": 3,
+     "margin": 1.1428722143173218,
+     "activity": 0.8238537311553955,
+     "graph": 0.31901851296424866
+    },
+    {
+     "product": "B07SLR4SKQ",
+     "rank": 5,
+     "margin": 1.0202205181121826,
+     "activity": 0.604845404624939,
+     "graph": 0.41537508368492126
+    },
+    {
+     "product": "B07XXXRMKX",
+     "rank": 6,
+     "margin": 1.0146735906600952,
+     "activity": 0.7401425838470459,
+     "graph": 0.27453097701072693
+    },
+    {
+     "product": "B07SQYCQL4",
+     "rank": 7,
+     "margin": 1.009257435798645,
+     "activity": 0.4883212149143219,
+     "graph": 0.5209362506866455
+    },
+    {
+     "product": "B083TL8RPJ",
+     "rank": 8,
+     "margin": 0.9935231804847717,
+     "activity": 0.6417809128761292,
+     "graph": 0.3517422676086426
+    }
+   ]
+  },
+  {
+   "day": "2020-03-19",
+   "queues": {
+    "pairwise": [
+     "B07SZKDK9X",
+     "B081J1MB4Z",
+     "B083J36134",
+     "B07M6R3CPB",
+     "B07ZQ3QQYJ"
+    ],
+    "pointwise": [
+     "B07SZKDK9X",
+     "B083J36134",
+     "B07ZQ3QQYJ",
+     "B07M6R3CPB",
+     "B081J1MB4Z"
+    ],
+    "boosted": [
+     "B07TTCSP86",
+     "B07WW339NR",
+     "B07RZSBSHJ",
+     "B07YC9PRJW",
+     "B083J36134"
+    ],
+    "volume": [
+     "B01E9TJMAQ",
+     "B082X185SF",
+     "B0817XB869",
+     "B082MK5JVC",
+     "B07Q8K1TLH"
+    ],
+    "overlap": [
+     "B081NGYJQQ",
+     "B07PQHLFFM",
+     "B07ZPMX62N",
+     "B0832Y71J5",
+     "B07VBJP5MJ"
+    ],
+    "fusion": [
+     "B082X185SF",
+     "B082HKPN8T",
+     "B07WCW92Y6",
+     "B07VWRR7CW",
+     "B082DBC2X1"
+    ],
+    "tgat": [
+     "B083HBMKM6",
+     "B07FP1ZQ39",
+     "B07YLDYHDB",
+     "B07Z3KBWRW",
+     "B07D9J137D"
+    ],
+    "two_branch": [
+     "B07RJT3TK1",
+     "B083FQR6B8",
+     "B07TS4NZT7",
+     "B07NQPZN7F",
+     "B0828Q2J4B"
+    ],
+    "activity_only": [
+     "B07SJWB7SF",
+     "B07WW339NR",
+     "B01FWTBX4U",
+     "B082WSQXDM",
+     "B07SLR4SKQ"
+    ],
+    "graph_only": [
+     "B07T8TRBNQ",
+     "B07ZRDT4ZP",
+     "B083FMNP5F",
+     "B07QKCH86F",
+     "B083TL8RPJ"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07RJT3TK1",
+     "rank": 5,
+     "margin": 0.9905234575271606,
+     "activity": 0.8057597875595093,
+     "graph": 0.18476369976997375
+    },
+    {
+     "product": "B083FQR6B8",
+     "rank": 6,
+     "margin": 0.9812827110290527,
+     "activity": 0.7965190410614014,
+     "graph": 0.18476369976997375
+    },
+    {
+     "product": "B07TS4NZT7",
+     "rank": 7,
+     "margin": 0.9730785489082336,
+     "activity": 0.8749517202377319,
+     "graph": 0.0981268510222435
+    },
+    {
+     "product": "B07NQPZN7F",
+     "rank": 10,
+     "margin": 0.9399981498718262,
+     "activity": 0.75523442029953,
+     "graph": 0.18476369976997375
+    },
+    {
+     "product": "B0828Q2J4B",
+     "rank": 11,
+     "margin": 0.9238961935043335,
+     "activity": 0.8057597875595093,
+     "graph": 0.11813642829656601
+    }
+   ]
+  },
+  {
+   "day": "2020-03-20",
+   "queues": {
+    "pairwise": [
+     "B082DBC2X1",
+     "B07TNZ3X8C",
+     "B07W4G88Q2",
+     "B07MY715MQ",
+     "B07VRLMVY2"
+    ],
+    "pointwise": [
+     "B082DBC2X1",
+     "B07W4G88Q2",
+     "B07TNZ3X8C",
+     "B07VRLMVY2",
+     "B07MY715MQ"
+    ],
+    "boosted": [
+     "B01GNVF8S8",
+     "B08353LT1K",
+     "B07ZQ665KW",
+     "B081C2SS98",
+     "B083JXVH8S"
+    ],
+    "volume": [
+     "B07RDLMTWP",
+     "B0852XKR41",
+     "B07SDQD21N",
+     "B082HKPN8T",
+     "B07KCVTVGH"
+    ],
+    "overlap": [
+     "B07TF4H2XH",
+     "B081T898X9",
+     "B07P5R84YP",
+     "B083Q2L4VZ",
+     "B081C72QG4"
+    ],
+    "fusion": [
+     "B07SDQD21N",
+     "B07SZKDK9X",
+     "B07YWZ8TB9",
+     "B07YFZ5W49",
+     "B07WT7C65V"
+    ],
+    "tgat": [
+     "B0001EM8I2",
+     "B079CMKYSF",
+     "B07V5XKC2M",
+     "B07W6SPBGK",
+     "B07WNLB96L"
+    ],
+    "two_branch": [
+     "B07ZH4PT1G",
+     "B083J75P7F",
+     "B07S62B96W",
+     "B019HZDY4M",
+     "B07PNG986F"
+    ],
+    "activity_only": [
+     "B085KYX2L5",
+     "B085VWWQV3",
+     "B07L3TSB2L",
+     "B083JXVH8S",
+     "B084MJHV34"
+    ],
+    "graph_only": [
+     "B083PY842Y",
+     "B0828S1GFK",
+     "B07XKJ3L59",
+     "B07S62B96W",
+     "B083HW6RT3"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07ZH4PT1G",
+     "rank": 1,
+     "margin": 1.05021333694458,
+     "activity": 0.5730190277099609,
+     "graph": 0.47719427943229675
+    },
+    {
+     "product": "B083J75P7F",
+     "rank": 5,
+     "margin": 1.0076158046722412,
+     "activity": 0.7404376268386841,
+     "graph": 0.26717814803123474
+    },
+    {
+     "product": "B07S62B96W",
+     "rank": 6,
+     "margin": 0.9995875358581543,
+     "activity": 0.4588813781738281,
+     "graph": 0.5407061576843262
+    },
+    {
+     "product": "B019HZDY4M",
+     "rank": 9,
+     "margin": 0.9698967933654785,
+     "activity": 0.6040420532226562,
+     "graph": 0.36585476994514465
+    },
+    {
+     "product": "B07PNG986F",
+     "rank": 12,
+     "margin": 0.9249227046966553,
+     "activity": 0.5980445146560669,
+     "graph": 0.326878160238266
+    }
+   ]
+  },
+  {
+   "day": "2020-03-21",
+   "queues": {
+    "pairwise": [
+     "B08353DNT3",
+     "B076F5P28T",
+     "B081YFMLGQ",
+     "B07B7K7N3P",
+     "B085WZY81C"
+    ],
+    "pointwise": [
+     "B08353DNT3",
+     "B081YFMLGQ",
+     "B076F5P28T",
+     "B085WZY81C",
+     "B07XXSV7XP"
+    ],
+    "boosted": [
+     "B083W7RSS6",
+     "B07S2D5VTQ",
+     "B083TL8RPJ",
+     "B07Z7V6DYV",
+     "B07GZ8HQZD"
+    ],
+    "volume": [
+     "B077TZZ8NJ",
+     "B079V7VQ98",
+     "B07D1J88CF",
+     "B084SSWJ4Q",
+     "B07PSDJL6N"
+    ],
+    "overlap": [
+     "B07SDQD21N",
+     "B0828RP39M",
+     "B07ZT5BNCR",
+     "B07VRNF72J",
+     "B084ZDPNTT"
+    ],
+    "fusion": [
+     "B07XCZCZPY",
+     "B07WDWCTGW",
+     "B082J52VXY",
+     "B07QXT717K",
+     "B07J4KG29H"
+    ],
+    "tgat": [
+     "B083GCR9MW",
+     "B07NBS5NQX",
+     "B00LEKA2XU",
+     "B07Q2159LQ",
+     "B07X2XGVKB"
+    ],
+    "two_branch": [
+     "B07JVH4CQ2",
+     "B085ZXJTWC",
+     "B07ZP1Z5LW",
+     "B083NT36M2",
+     "B07Y1VYMHH"
+    ],
+    "activity_only": [
+     "B083TL8RPJ",
+     "B07YZ6MNRZ",
+     "B07RJT3TK1",
+     "B07Y26BQDC",
+     "B07TJY3TPX"
+    ],
+    "graph_only": [
+     "B081V29NBP",
+     "B07Z218KGM",
+     "B083QX1CF5",
+     "B07Z8MS3GG",
+     "B07XNW2NR4"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07JVH4CQ2",
+     "rank": 10,
+     "margin": 1.0080795288085938,
+     "activity": 0.626405656337738,
+     "graph": 0.3816739022731781
+    },
+    {
+     "product": "B085ZXJTWC",
+     "rank": 11,
+     "margin": 0.9766789674758911,
+     "activity": 0.33340445160865784,
+     "graph": 0.6432745456695557
+    },
+    {
+     "product": "B07ZP1Z5LW",
+     "rank": 13,
+     "margin": 0.9623357057571411,
+     "activity": 0.7068997025489807,
+     "graph": 0.2554360330104828
+    },
+    {
+     "product": "B083NT36M2",
+     "rank": 17,
+     "margin": 0.8879313468933105,
+     "activity": 0.510640025138855,
+     "graph": 0.37729135155677795
+    },
+    {
+     "product": "B07Y1VYMHH",
+     "rank": 18,
+     "margin": 0.8775889873504639,
+     "activity": 0.5869574546813965,
+     "graph": 0.2906315326690674
+    }
+   ]
+  },
+  {
+   "day": "2020-03-22",
+   "queues": {
+    "pairwise": [
+     "B07NNWRX76",
+     "B083F493DK",
+     "B07XXSV7XP",
+     "B07YB77R2K",
+     "B07JR4YPLG"
+    ],
+    "pointwise": [
+     "B07B7K7N3P",
+     "B07NNWRX76",
+     "B07YB77R2K",
+     "B083F493DK",
+     "B083JXVH8S"
+    ],
+    "boosted": [
+     "B07QLTYKDW",
+     "B083C11G1K",
+     "B073XS3CHV",
+     "B07SJWB7SF",
+     "B081SZTDN2"
+    ],
+    "volume": [
+     "B07XK19GH1",
+     "B07Y3DLQ7K",
+     "B01ARAH6O0",
+     "B06WWPKB9K",
+     "B01N1UWJAW"
+    ],
+    "overlap": [
+     "B088FTKVRS",
+     "B07X87P5JR",
+     "B07TWQPN7W",
+     "B07Y9VMPQG",
+     "B07TH3NCT9"
+    ],
+    "fusion": [
+     "B0822PDBX3",
+     "B07YPP7HLK",
+     "B07ZYJ92DM",
+     "B07Q5TYPFQ",
+     "B07Z64CSTJ"
+    ],
+    "tgat": [
+     "B07DNWPGX4",
+     "B00MYRXIIS",
+     "B0167T5ATS",
+     "B000K6C91M",
+     "B07STT927R"
+    ],
+    "two_branch": [
+     "B00CXAEX5I",
+     "B083FMNP5F",
+     "B083F493DK",
+     "B07P17XB12",
+     "B07FCNYND8"
+    ],
+    "activity_only": [
+     "B07JVH4CQ2",
+     "B00CXAEX5I",
+     "B084FDPJG6",
+     "B07RQ44ZTX",
+     "B084TGMTCQ"
+    ],
+    "graph_only": [
+     "B07T97HC2R",
+     "B07Y1VRLMQ",
+     "B07WNH8267",
+     "B07W11GTYF",
+     "B00XUZH4LK"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B00CXAEX5I",
+     "rank": 2,
+     "margin": 1.1247223615646362,
+     "activity": 0.869286298751831,
+     "graph": 0.2554360330104828
+    },
+    {
+     "product": "B083FMNP5F",
+     "rank": 10,
+     "margin": 0.9583780765533447,
+     "activity": 0.8402416706085205,
+     "graph": 0.11813642829656601
+    },
+    {
+     "product": "B083F493DK",
+     "rank": 13,
+     "margin": 0.9420784115791321,
+     "activity": 0.3693268895149231,
+     "graph": 0.572751522064209
+    },
+    {
+     "product": "B07P17XB12",
+     "rank": 15,
+     "margin": 0.9199449419975281,
+     "activity": 0.4901778995990753,
+     "graph": 0.42976704239845276
+    },
+    {
+     "product": "B07FCNYND8",
+     "rank": 16,
+     "margin": 0.9017577171325684,
+     "activity": 0.32616838812828064,
+     "graph": 0.5755892992019653
+    }
+   ]
+  },
+  {
+   "day": "2020-03-23",
+   "queues": {
+    "pairwise": [
+     "B01LSUQSB0",
+     "B07WV6LT2X",
+     "B0812GK8NB",
+     "B083NJ1XS3",
+     "B081Q5GWPM"
+    ],
+    "pointwise": [
+     "B01LSUQSB0",
+     "B07WV6LT2X",
+     "B0812GK8NB",
+     "B081Q5GWPM",
+     "B083NJ1XS3"
+    ],
+    "boosted": [
+     "B07XRGNGPF",
+     "B083QGY914",
+     "B07W6MHFFV",
+     "B01HWY12BM",
+     "B07SNSZ1PK"
+    ],
+    "volume": [
+     "B0822PDBX3",
+     "B07SZKDK9X",
+     "B07Q2NWZFC",
+     "B002IVTEJ2",
+     "B01IZ59MTQ"
+    ],
+    "overlap": [
+     "B07NSW2H7Z",
+     "B07JG4F5FN",
+     "B07VB2C8N9",
+     "B083PRCZDM",
+     "B081PT7NMX"
+    ],
+    "fusion": [
+     "B0832Y71J5",
+     "B07ZRFWPHL",
+     "B07YHKYMJJ",
+     "B07ZX22KJS",
+     "B07QRZXFT1"
+    ],
+    "tgat": [
+     "B07H7GW4QL",
+     "B07WLQ7DYC",
+     "B07ZLW8ST3",
+     "B07L6WDVB5",
+     "B07QKCH86F"
+    ],
+    "two_branch": [
+     "B083TFPP2M",
+     "B07VW62TLT",
+     "B083JXVH8S",
+     "B07W4YMVQJ",
+     "B083WK6L17"
+    ],
+    "activity_only": [
+     "B083TFPP2M",
+     "B083HXSFBD",
+     "B07ZRFWPHL",
+     "B07YWRR2S5",
+     "B0832Y71J5"
+    ],
+    "graph_only": [
+     "B07MYWQJZG",
+     "B07Q34ZKLF",
+     "B07KZ7MVS2",
+     "B07WDWCTGW",
+     "B07Y7SPHLB"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B083TFPP2M",
+     "rank": 1,
+     "margin": 1.3983179330825806,
+     "activity": 1.3306175470352173,
+     "graph": 0.06770037114620209
+    },
+    {
+     "product": "B07VW62TLT",
+     "rank": 3,
+     "margin": 1.3811203241348267,
+     "activity": 1.1416466236114502,
+     "graph": 0.23947371542453766
+    },
+    {
+     "product": "B083JXVH8S",
+     "rank": 5,
+     "margin": 1.3570170402526855,
+     "activity": 1.2196953296661377,
+     "graph": 0.13732172548770905
+    },
+    {
+     "product": "B07W4YMVQJ",
+     "rank": 7,
+     "margin": 1.2879317998886108,
+     "activity": 1.055397868156433,
+     "graph": 0.23253391683101654
+    },
+    {
+     "product": "B083WK6L17",
+     "rank": 8,
+     "margin": 1.275585412979126,
+     "activity": 0.9925822019577026,
+     "graph": 0.2830032408237457
+    }
+   ]
+  },
+  {
+   "day": "2020-03-24",
+   "queues": {
+    "pairwise": [
+     "B07RK1RW15",
+     "B083XSTK7H",
+     "B07P17XB12",
+     "B07YFZ5W49",
+     "B083471WYM"
+    ],
+    "pointwise": [
+     "B07RK1RW15",
+     "B083XSTK7H",
+     "B07YG6MDZ9",
+     "B07YFZ5W49",
+     "B07P17XB12"
+    ],
+    "boosted": [
+     "B07XHKN8QL",
+     "B07TLST6SJ",
+     "B07HTCFWHH",
+     "B07VK5J944",
+     "B083CWHYQJ"
+    ],
+    "volume": [
+     "B07VCRJ9ZM",
+     "B083L468HG",
+     "B07XF5489G",
+     "B004HJ1ZB8",
+     "B07XHKWDJM"
+    ],
+    "overlap": [
+     "B07VTPJRGS",
+     "B07XF2RB3H",
+     "B07ZYJ92DM",
+     "B07NY9H3GP",
+     "B081SPFH53"
+    ],
+    "fusion": [
+     "B07ZZYWF3P",
+     "B07MYWQJZG",
+     "B07VJMTTST",
+     "B081SPFH53",
+     "B07V2YBQN1"
+    ],
+    "tgat": [
+     "B07QGSR9CY",
+     "B07SYLNLSB",
+     "B07YXV69KV",
+     "B00I38UG4Q",
+     "B07YVDDV9J"
+    ],
+    "two_branch": [
+     "B07QVXT98X",
+     "B07C25P924",
+     "B07HT3SLV2",
+     "B073HBKS4W",
+     "B07WHGCT5Q"
+    ],
+    "activity_only": [
+     "B07QVXT98X",
+     "B07C25P924",
+     "B07ZP1Z5LW",
+     "B07QPS3WY9",
+     "B07VW62TLT"
+    ],
+    "graph_only": [
+     "B07YY2NXDM",
+     "B07YTJHPTL",
+     "B07YG6MDZ9",
+     "B083XSTK7H",
+     "B07XCNXY4N"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07QVXT98X",
+     "rank": 2,
+     "margin": 1.4891293048858643,
+     "activity": 1.4043254852294922,
+     "graph": 0.08480387181043625
+    },
+    {
+     "product": "B07C25P924",
+     "rank": 3,
+     "margin": 1.4807549715042114,
+     "activity": 1.3910335302352905,
+     "graph": 0.08972149342298508
+    },
+    {
+     "product": "B07HT3SLV2",
+     "rank": 4,
+     "margin": 1.3472167253494263,
+     "activity": 1.3108458518981934,
+     "graph": 0.03637085109949112
+    },
+    {
+     "product": "B073HBKS4W",
+     "rank": 5,
+     "margin": 1.3365505933761597,
+     "activity": 1.245442271232605,
+     "graph": 0.09110832959413528
+    },
+    {
+     "product": "B07WHGCT5Q",
+     "rank": 6,
+     "margin": 1.3323320150375366,
+     "activity": 1.070242166519165,
+     "graph": 0.26208987832069397
+    }
+   ]
+  },
+  {
+   "day": "2020-03-25",
+   "queues": {
+    "pairwise": [
+     "B07VD5VCJW",
+     "B07MVTCW4B",
+     "B07WHGCT5Q",
+     "B07VBJP5MJ",
+     "B07YKGBZ11"
+    ],
+    "pointwise": [
+     "B07VD5VCJW",
+     "B07VBJP5MJ",
+     "B07MVTCW4B",
+     "B07WHGCT5Q",
+     "B07YKGBZ11"
+    ],
+    "boosted": [
+     "B07ZCVYB82",
+     "B082S9PBHK",
+     "B07N65JK77",
+     "B07D11946L",
+     "B07LGX9764"
+    ],
+    "volume": [
+     "B01LZSA84J",
+     "B078TFP8D5",
+     "B07F3FTCXB",
+     "B07SLQX19Z",
+     "B07121VL4D"
+    ],
+    "overlap": [
+     "B07XCZCZPY",
+     "B07YWZ8TB9",
+     "B07Q3471S2",
+     "B083FLFFL9",
+     "B082WSQXDM"
+    ],
+    "fusion": [
+     "B07ZKS153H",
+     "B07SHLS639",
+     "B07V513K4V",
+     "B07W5SL5KS",
+     "B083JZ9PJL"
+    ],
+    "tgat": [
+     "B081ZN27R7",
+     "B07V9L6FBC",
+     "B07N16FXN8",
+     "B07W3LZK7Y",
+     "B07NVFWZ6L"
+    ],
+    "two_branch": [
+     "B08351RD5W",
+     "B084FDPJG6",
+     "B07ZGDX4LS",
+     "B07DKVZD3H",
+     "B07MVTCW4B"
+    ],
+    "activity_only": [
+     "B07ZNDCF8W",
+     "B07V8GSY9X",
+     "B015TJ56EG",
+     "B07ZKS153H",
+     "B07HMPV2J7"
+    ],
+    "graph_only": [
+     "B07Z64CSTJ",
+     "B083471WYM",
+     "B07V6FKHMX",
+     "B082W5V95W",
+     "B07ZRQGW66"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B08351RD5W",
+     "rank": 3,
+     "margin": 1.3268271684646606,
+     "activity": 1.2325023412704468,
+     "graph": 0.09432480484247208
+    },
+    {
+     "product": "B084FDPJG6",
+     "rank": 6,
+     "margin": 1.3198206424713135,
+     "activity": 1.0415246486663818,
+     "graph": 0.27829596400260925
+    },
+    {
+     "product": "B07ZGDX4LS",
+     "rank": 8,
+     "margin": 1.3032156229019165,
+     "activity": 1.2839053869247437,
+     "graph": 0.019310230389237404
+    },
+    {
+     "product": "B07DKVZD3H",
+     "rank": 9,
+     "margin": 1.290492057800293,
+     "activity": 1.0765570402145386,
+     "graph": 0.2139349728822708
+    },
+    {
+     "product": "B07MVTCW4B",
+     "rank": 10,
+     "margin": 1.2708320617675781,
+     "activity": 1.2961219549179077,
+     "graph": -0.025289854034781456
+    }
+   ]
+  },
+  {
+   "day": "2020-03-26",
+   "queues": {
+    "pairwise": [
+     "B07RM5JYDS",
+     "B081J1MB4Z",
+     "B07RZW8B2F",
+     "B07SZKDK9X",
+     "B081CFP46Z"
+    ],
+    "pointwise": [
+     "B081J1MB4Z",
+     "B07RM5JYDS",
+     "B07SZKDK9X",
+     "B07RZW8B2F",
+     "B084L86VTX"
+    ],
+    "boosted": [
+     "B01HXVUT7C",
+     "B07YC9PRJW",
+     "B081FZ33SK",
+     "B07ZVQ2HH9",
+     "B07VMRQHV5"
+    ],
+    "volume": [
+     "B06XRG9QDV",
+     "B07W4JGNBS",
+     "B01MSZSL4I",
+     "B07MGRDDR2",
+     "B07Z85382Y"
+    ],
+    "overlap": [
+     "B07SHLS639",
+     "B07SD3L9HR",
+     "B07PQHLFFM",
+     "B07ZPMX62N",
+     "B07WC57LJ2"
+    ],
+    "fusion": [
+     "B082NXWCMW",
+     "B081C72QG4",
+     "B07SD3L9HR",
+     "B07VTPJRGS",
+     "B082DZSF5W"
+    ],
+    "tgat": [
+     "B07W4Q9SZX",
+     "B005IG2FTU",
+     "B07JVHLQ3C",
+     "B083HBMKM6",
+     "B07RXL4ZPS"
+    ],
+    "two_branch": [
+     "B082NLS4HQ",
+     "B07YBRLKPX",
+     "B07RYF665N",
+     "B07RZ44W7X",
+     "B07YXPJ42S"
+    ],
+    "activity_only": [
+     "B07DKVZD3H",
+     "B082Y5JYQQ",
+     "B07S7YKNG8",
+     "B07WPBD5PQ",
+     "B07Z8MS3GG"
+    ],
+    "graph_only": [
+     "B07J4KG29H",
+     "B083F493DK",
+     "B07XQ67WBS",
+     "B0832Y71J5",
+     "B07RM5JYDS"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B082NLS4HQ",
+     "rank": 6,
+     "margin": 1.3291914463043213,
+     "activity": 0.9009127616882324,
+     "graph": 0.42827871441841125
+    },
+    {
+     "product": "B07YBRLKPX",
+     "rank": 8,
+     "margin": 1.320003867149353,
+     "activity": 1.235200047492981,
+     "graph": 0.08480387181043625
+    },
+    {
+     "product": "B07RYF665N",
+     "rank": 11,
+     "margin": 1.244357943534851,
+     "activity": 1.159554123878479,
+     "graph": 0.08480387181043625
+    },
+    {
+     "product": "B07RZ44W7X",
+     "rank": 12,
+     "margin": 1.2376689910888672,
+     "activity": 0.8309493660926819,
+     "graph": 0.4067196547985077
+    },
+    {
+     "product": "B07YXPJ42S",
+     "rank": 13,
+     "margin": 1.227569818496704,
+     "activity": 1.2082595825195312,
+     "graph": 0.019310230389237404
+    }
+   ]
+  },
+  {
+   "day": "2020-03-27",
+   "queues": {
+    "pairwise": [
+     "B07YDPJK7F",
+     "B07F6T9KHW",
+     "B07Q34ZKLF",
+     "B084L86VTX",
+     "B0852XKR41"
+    ],
+    "pointwise": [
+     "B07YDPJK7F",
+     "B07F6T9KHW",
+     "B07Q34ZKLF",
+     "B0852XKR41",
+     "B083J36134"
+    ],
+    "boosted": [
+     "B07RK1RW15",
+     "B07DS7PD41",
+     "B07R9RY2WT",
+     "B085WZY81C",
+     "B081F1BHCQ"
+    ],
+    "volume": [
+     "B07Z9VF6Y6",
+     "B07TLQFTHT",
+     "B07DQQDMLH",
+     "B01B1D12B0",
+     "B07YTS17VM"
+    ],
+    "overlap": [
+     "B081T898X9",
+     "B07TF4H2XH",
+     "B07VWRR7CW",
+     "B07W5SL5KS",
+     "B082F3D7MT"
+    ],
+    "fusion": [
+     "B082F3D7MT",
+     "B07X87P5JR",
+     "B07R7LC8DJ",
+     "B0822DCSWF",
+     "B0834P488Q"
+    ],
+    "tgat": [
+     "B0819JXL7X",
+     "B07WJY5P1V",
+     "B0001EM8I2",
+     "B000WHYB1A",
+     "B079CMKYSF"
+    ],
+    "two_branch": [
+     "B07QNHQ6Y4",
+     "B07WC8TH8T",
+     "B07ZVFHHJY",
+     "B0854GVJBQ",
+     "B07YKLSPC7"
+    ],
+    "activity_only": [
+     "B07WYYWDTW",
+     "B0836QMWFM",
+     "B07QNHQ6Y4",
+     "B08395B6RB",
+     "B08546GWF4"
+    ],
+    "graph_only": [
+     "B07YDPJK7F",
+     "B07ZD2CCC5",
+     "B07F59HQRC",
+     "B07XDQX7P3",
+     "B07NQDWQXS"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07QNHQ6Y4",
+     "rank": 2,
+     "margin": 1.571419358253479,
+     "activity": 1.396755337715149,
+     "graph": 0.17466406524181366
+    },
+    {
+     "product": "B07WC8TH8T",
+     "rank": 3,
+     "margin": 1.4068500995635986,
+     "activity": 1.3598048686981201,
+     "graph": 0.0470452681183815
+    },
+    {
+     "product": "B07ZVFHHJY",
+     "rank": 5,
+     "margin": 1.335188865661621,
+     "activity": 1.2223037481307983,
+     "graph": 0.11288512498140335
+    },
+    {
+     "product": "B0854GVJBQ",
+     "rank": 8,
+     "margin": 1.3160631656646729,
+     "activity": 1.0377671718597412,
+     "graph": 0.27829596400260925
+    },
+    {
+     "product": "B07YKLSPC7",
+     "rank": 9,
+     "margin": 1.3140536546707153,
+     "activity": 1.2588125467300415,
+     "graph": 0.05524114519357681
+    }
+   ]
+  },
+  {
+   "day": "2020-03-28",
+   "queues": {
+    "pairwise": [
+     "B07YG6MDZ9",
+     "B083JXVH8S",
+     "B082YZLNVD",
+     "B081YFMLGQ",
+     "B081R65FHH"
+    ],
+    "pointwise": [
+     "B081YFMLGQ",
+     "B07BDMGMLY",
+     "B07VMRQHV5",
+     "B081R65FHH",
+     "B07KZ7MVS2"
+    ],
+    "boosted": [
+     "B07G55FSPX",
+     "B08353DNT3",
+     "B07RYQ2DD7",
+     "B083QX1CF5",
+     "B07BFCVJZC"
+    ],
+    "volume": [
+     "B079V6NZ57",
+     "B01MU6QH6M",
+     "B082YZLNVD",
+     "B07ZNDCF8W",
+     "B00292BRTU"
+    ],
+    "overlap": [
+     "B07ZKS153H",
+     "B07SDQD21N",
+     "B081C72QG4",
+     "B07VRNF72J",
+     "B07ZT5BNCR"
+    ],
+    "fusion": [
+     "B0838WY6VP",
+     "B082HDMBFT",
+     "B07WHY5DBT",
+     "B083M589WQ",
+     "B083195SBV"
+    ],
+    "tgat": [
+     "B083GCR9MW",
+     "B07Y18V991",
+     "B07PMKK5H4",
+     "B01LWO7M8E",
+     "B07YY99K91"
+    ],
+    "two_branch": [
+     "B08572LXLQ",
+     "B07VGJS45M",
+     "B07ZNDCF8W",
+     "B07WYYWDTW",
+     "B081SK57DP"
+    ],
+    "activity_only": [
+     "B082YZLNVD",
+     "B08111WW8Z",
+     "B08572LXLQ",
+     "B07XP1MN29",
+     "B073HBKS4W"
+    ],
+    "graph_only": [
+     "B081R65FHH",
+     "B081YFMLGQ",
+     "B07XYNKLSJ",
+     "B07SNSZ1PK",
+     "B07SHBQY7Z"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B08572LXLQ",
+     "rank": 3,
+     "margin": 1.43508780002594,
+     "activity": 1.3358887434005737,
+     "graph": 0.09919910877943039
+    },
+    {
+     "product": "B07VGJS45M",
+     "rank": 4,
+     "margin": 1.4200022220611572,
+     "activity": 1.3351984024047852,
+     "graph": 0.08480387181043625
+    },
+    {
+     "product": "B07ZNDCF8W",
+     "rank": 5,
+     "margin": 1.4173228740692139,
+     "activity": 1.1981843709945679,
+     "graph": 0.21913845837116241
+    },
+    {
+     "product": "B07WYYWDTW",
+     "rank": 6,
+     "margin": 1.357314944267273,
+     "activity": 1.4676512479782104,
+     "graph": -0.1103362962603569
+    },
+    {
+     "product": "B081SK57DP",
+     "rank": 7,
+     "margin": 1.3501462936401367,
+     "activity": 1.0582226514816284,
+     "graph": 0.2919236421585083
+    }
+   ]
+  },
+  {
+   "day": "2020-03-29",
+   "queues": {
+    "pairwise": [
+     "B083QX1CF5",
+     "B07QTWKT8Q",
+     "B07Z64CSTJ",
+     "B07WDKBM9P",
+     "B083F493DK"
+    ],
+    "pointwise": [
+     "B083QX1CF5",
+     "B07QTWKT8Q",
+     "B07Z64CSTJ",
+     "B083F493DK",
+     "B07WDKBM9P"
+    ],
+    "boosted": [
+     "B083PYTTMV",
+     "B07SGD72PX",
+     "B01I76ELYO",
+     "B07VD5VCJW",
+     "B07W4G88Q2"
+    ],
+    "volume": [
+     "B07R4NND99",
+     "B07Z7V6DYV",
+     "B075L7V6NZ",
+     "B085KW8Z1S",
+     "B082G62FQ7"
+    ],
+    "overlap": [
+     "B07TH3NCT9",
+     "B083NT36M2",
+     "B088FTKVRS",
+     "B07TWQPN7W",
+     "B07X87P5JR"
+    ],
+    "fusion": [
+     "B082YYTJXW",
+     "B08111WW8Z",
+     "B07YKLSPC7",
+     "B07XPW42L4",
+     "B07XCCCFRF"
+    ],
+    "tgat": [
+     "B07XG6HQT3",
+     "B00LEKA2XU",
+     "B07V5XKC2M",
+     "B01I58G0OS",
+     "B07SFTZ5YT"
+    ],
+    "two_branch": [
+     "B07R7KKWVH",
+     "B07GVFV31X",
+     "B07TF8N6GH",
+     "B07XCNXY4N",
+     "B07Z6BGJS5"
+    ],
+    "activity_only": [
+     "B082YYTJXW",
+     "B07R7KKWVH",
+     "B081SZTDN2",
+     "B082PPNWZN",
+     "B083PYLWKZ"
+    ],
+    "graph_only": [
+     "B07YHKYMJJ",
+     "B07G7TNJH7",
+     "B07SZKDK9X",
+     "B082DBC2X1",
+     "B07YFZ5W49"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07R7KKWVH",
+     "rank": 2,
+     "margin": 1.4878636598587036,
+     "activity": 1.396755337715149,
+     "graph": 0.09110832959413528
+    },
+    {
+     "product": "B07GVFV31X",
+     "rank": 6,
+     "margin": 1.4067133665084839,
+     "activity": 0.9876581430435181,
+     "graph": 0.41905519366264343
+    },
+    {
+     "product": "B07TF8N6GH",
+     "rank": 9,
+     "margin": 1.3792386054992676,
+     "activity": 1.2525097131729126,
+     "graph": 0.12672895193099976
+    },
+    {
+     "product": "B07XCNXY4N",
+     "rank": 10,
+     "margin": 1.3750181198120117,
+     "activity": 0.9207618236541748,
+     "graph": 0.4542562961578369
+    },
+    {
+     "product": "B07Z6BGJS5",
+     "rank": 11,
+     "margin": 1.3609943389892578,
+     "activity": 1.212684988975525,
+     "graph": 0.14830940961837769
+    }
+   ]
+  },
+  {
+   "day": "2020-03-30",
+   "queues": {
+    "pairwise": [
+     "B07ZNDCF8W",
+     "B083J36134",
+     "B085WZY81C",
+     "B083Q2P9KH",
+     "B082KF92WD"
+    ],
+    "pointwise": [
+     "B082KF92WD",
+     "B083471WYM",
+     "B083DR7XFB",
+     "B083Q2P9KH",
+     "B07RYQ2DD7"
+    ],
+    "boosted": [
+     "B07WK85KSW",
+     "B081JWR53P",
+     "B082PPNWZN",
+     "B0859Y883G",
+     "B08393XK37"
+    ],
+    "volume": [
+     "B07Z5Z3NXN",
+     "B07K42BR9Z",
+     "B083JZVL7H",
+     "B000L8EEPS",
+     "B00D5PXSRE"
+    ],
+    "overlap": [
+     "B07JG4F5FN",
+     "B07NSW2H7Z",
+     "B07VB2C8N9",
+     "B083PRCZDM",
+     "B07VJMTTST"
+    ],
+    "fusion": [
+     "B07ZZ4Z88L",
+     "B07YDTL13Y",
+     "B082G62FQ7",
+     "B082WSQXDM",
+     "B07ZRQGW66"
+    ],
+    "tgat": [
+     "B07WLQ7DYC",
+     "B07ZLW8ST3",
+     "B07SLQ4DM5",
+     "B07L6WDVB5",
+     "B07MFSNRGR"
+    ],
+    "two_branch": [
+     "B07SX8JJF5",
+     "B07CFWQ5SC",
+     "B0859Y883G",
+     "B084P9RXC6",
+     "B07ZQ1YY7P"
+    ],
+    "activity_only": [
+     "B081JWR53P",
+     "B0859Y883G",
+     "B07Z7WMQ59",
+     "B07XVHZ78H",
+     "B07VGDXW81"
+    ],
+    "graph_only": [
+     "B07ZF4KXK1",
+     "B084P9RXC6",
+     "B082YD2CYZ",
+     "B082YX9523",
+     "B0859Y883G"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07SX8JJF5",
+     "rank": 1,
+     "margin": 2.611776351928711,
+     "activity": 1.664069652557373,
+     "graph": 0.9477066397666931
+    },
+    {
+     "product": "B07CFWQ5SC",
+     "rank": 2,
+     "margin": 2.5670149326324463,
+     "activity": 1.6196668148040771,
+     "graph": 0.9473481178283691
+    },
+    {
+     "product": "B0859Y883G",
+     "rank": 3,
+     "margin": 2.194855213165283,
+     "activity": 1.6022181510925293,
+     "graph": 0.5926370620727539
+    },
+    {
+     "product": "B084P9RXC6",
+     "rank": 4,
+     "margin": 2.16805362701416,
+     "activity": 1.7567825317382812,
+     "graph": 0.41127097606658936
+    },
+    {
+     "product": "B07ZQ1YY7P",
+     "rank": 5,
+     "margin": 2.044501304626465,
+     "activity": 1.664069652557373,
+     "graph": 0.38043153285980225
+    }
+   ]
+  },
+  {
+   "day": "2020-03-31",
+   "queues": {
+    "pairwise": [
+     "B07V513K4V",
+     "B081JWR53P",
+     "B0859Y883G",
+     "B07YHKYMJJ",
+     "B07P17XB12"
+    ],
+    "pointwise": [
+     "B083JXVH8S",
+     "B07P17XB12",
+     "B07V513K4V",
+     "B07ZB8779X",
+     "B07S62B96W"
+    ],
+    "boosted": [
+     "B084MJHV34",
+     "B0834W7XKV",
+     "B083PYLWKZ",
+     "B07NTRN8WG",
+     "B078YMPPDV"
+    ],
+    "volume": [
+     "B07ZH6TPT9",
+     "B07ZVFHHJY",
+     "B07CWK93RY",
+     "B07ZGP12GV",
+     "B07XP1MN29"
+    ],
+    "overlap": [
+     "B07VTPJRGS",
+     "B07V2YBQN1",
+     "B081SPFH53",
+     "B07NY9H3GP",
+     "B07Y9VMPQG"
+    ],
+    "fusion": [
+     "B081Q5GWPM",
+     "B07WC57LJ2",
+     "B088FTKVRS",
+     "B0836MYP5Y",
+     "B07DNDTY8N"
+    ],
+    "tgat": [
+     "B07MZHKSHS",
+     "B07RJCXT56",
+     "B07QGSR9CY",
+     "B07RYK4SJT",
+     "B07SYLNLSB"
+    ],
+    "two_branch": [
+     "B082G62FQ7",
+     "B083HY668N",
+     "B07TJY3TPX",
+     "B07YZHPHLD",
+     "B07MH4YCHZ"
+    ],
+    "activity_only": [
+     "B07Y18V991",
+     "B083H5Y773",
+     "B07YDTL13Y",
+     "B07TYZRGHF",
+     "B084X19WC6"
+    ],
+    "graph_only": [
+     "B07SX8JJF5",
+     "B07YZHPHLD",
+     "B0811YRCHJ",
+     "B081C2SS98",
+     "B082NWCDHY"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B082G62FQ7",
+     "rank": 3,
+     "margin": 2.230264186859131,
+     "activity": 1.3678560256958008,
+     "graph": 0.8624080419540405
+    },
+    {
+     "product": "B083HY668N",
+     "rank": 6,
+     "margin": 2.060969829559326,
+     "activity": 1.4665266275405884,
+     "graph": 0.5944432020187378
+    },
+    {
+     "product": "B07TJY3TPX",
+     "rank": 7,
+     "margin": 2.036863327026367,
+     "activity": 1.6244038343429565,
+     "graph": 0.4124595522880554
+    },
+    {
+     "product": "B07YZHPHLD",
+     "rank": 8,
+     "margin": 2.015644073486328,
+     "activity": 1.2702739238739014,
+     "graph": 0.7453700304031372
+    },
+    {
+     "product": "B07MH4YCHZ",
+     "rank": 10,
+     "margin": 1.9453167915344238,
+     "activity": 1.3491220474243164,
+     "graph": 0.5961947441101074
+    }
+   ]
+  },
+  {
+   "day": "2020-04-01",
+   "queues": {
+    "pairwise": [
+     "B083JZ9PJL",
+     "B082DZSF5W",
+     "B0834W7XKV",
+     "B083471WYM",
+     "B083DR7XFB"
+    ],
+    "pointwise": [
+     "B083JZ9PJL",
+     "B082DZSF5W",
+     "B07Q2NWZFC",
+     "B083Q2L4VZ",
+     "B07MVTCW4B"
+    ],
+    "boosted": [
+     "B07RPDQD9Y",
+     "B082X1R8RT",
+     "B083NZP8WP",
+     "B07TYZRGHF",
+     "B085NG77D6"
+    ],
+    "volume": [
+     "B081JWR53P",
+     "B083QGY914",
+     "B07T2MF9ZJ",
+     "B082NLS4HQ",
+     "B083HY668N"
+    ],
+    "overlap": [
+     "B07XCZCZPY",
+     "B07Q3471S2",
+     "B07WT7C65V",
+     "B07FNXJC8G",
+     "B083M589WQ"
+    ],
+    "fusion": [
+     "B082YZLNVD",
+     "B07XQD9WZ8",
+     "B07TJY3TPX",
+     "B07WT7C65V",
+     "B07YTJHPTL"
+    ],
+    "tgat": [
+     "B081ZN27R7",
+     "B07V9L6FBC",
+     "B07YXV69KV",
+     "B07N16FXN8",
+     "B07YVDDV9J"
+    ],
+    "two_branch": [
+     "B07RTWKQ7P",
+     "B083FQR6B8",
+     "B082YD2CYZ",
+     "B07YW3NSW8",
+     "B082DZSF5W"
+    ],
+    "activity_only": [
+     "B07XG6HQT3",
+     "B08139F9HH",
+     "B07G4RJVGD",
+     "B07MH4YCHZ",
+     "B082X1R8RT"
+    ],
+    "graph_only": [
+     "B083471WYM",
+     "B07PBSM9C8",
+     "B07TS4NZT7",
+     "B085ZFK416",
+     "B082G656BK"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07RTWKQ7P",
+     "rank": 8,
+     "margin": 2.0319132804870605,
+     "activity": 1.6514817476272583,
+     "graph": 0.38043153285980225
+    },
+    {
+     "product": "B083FQR6B8",
+     "rank": 9,
+     "margin": 1.9873768091201782,
+     "activity": 1.606945276260376,
+     "graph": 0.38043153285980225
+    },
+    {
+     "product": "B082YD2CYZ",
+     "rank": 10,
+     "margin": 1.9787023067474365,
+     "activity": 1.3385337591171265,
+     "graph": 0.6401684880256653
+    },
+    {
+     "product": "B07YW3NSW8",
+     "rank": 13,
+     "margin": 1.9215291738510132,
+     "activity": 1.549515962600708,
+     "graph": 0.3720132112503052
+    },
+    {
+     "product": "B082DZSF5W",
+     "rank": 14,
+     "margin": 1.919262170791626,
+     "activity": 1.373075008392334,
+     "graph": 0.546187162399292
+    }
+   ]
+  },
+  {
+   "day": "2020-04-02",
+   "queues": {
+    "pairwise": [
+     "B07VD5VCJW",
+     "B07Q2NWZFC",
+     "B07ZB8779X",
+     "B082H9YFD6",
+     "B07TNZ3X8C"
+    ],
+    "pointwise": [
+     "B07TZ4FL9Z",
+     "B07VD5VCJW",
+     "B07Y1VYMHH",
+     "B082H9YFD6",
+     "B081JWR53P"
+    ],
+    "boosted": [
+     "B08545TNCX",
+     "B085G32TXW",
+     "B083M7HJTR",
+     "B07ZPYS51Z",
+     "B07PYTGL23"
+    ],
+    "volume": [
+     "B083P68GRW",
+     "B07H8215J4",
+     "B0836XG125",
+     "B078NTG1V5",
+     "B084P9RXC6"
+    ],
+    "overlap": [
+     "B07SHLS639",
+     "B07SD3L9HR",
+     "B0822PDBX3",
+     "B07VWNRLRX",
+     "B07WC57LJ2"
+    ],
+    "fusion": [
+     "B07ZRFWPHL",
+     "B083NJ1XS3",
+     "B07XYNKLSJ",
+     "B083NT36M2",
+     "B083JZ9PJL"
+    ],
+    "tgat": [
+     "B07W4Q9SZX",
+     "B0834TBVQH",
+     "B005IG2FTU",
+     "B07LGQJ6MZ",
+     "B07FKMXTYN"
+    ],
+    "two_branch": [
+     "B085G32TXW",
+     "B085SV9B13",
+     "B07ZLW8ST3",
+     "B07TXFS13R",
+     "B083Q2P9KH"
+    ],
+    "activity_only": [
+     "B006RQ8UNA",
+     "B083FQR6B8",
+     "B085PYNY1Z",
+     "B07ZRFWPHL",
+     "B08545TNCX"
+    ],
+    "graph_only": [
+     "B085SV9B13",
+     "B085G32TXW",
+     "B07TJY3TPX",
+     "B082G62FQ7",
+     "B07CFWQ5SC"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B085G32TXW",
+     "rank": 3,
+     "margin": 2.5013113021850586,
+     "activity": 1.5258533954620361,
+     "graph": 0.9754577875137329
+    },
+    {
+     "product": "B085SV9B13",
+     "rank": 5,
+     "margin": 2.1634976863861084,
+     "activity": 1.7567825317382812,
+     "graph": 0.4067152142524719
+    },
+    {
+     "product": "B07ZLW8ST3",
+     "rank": 7,
+     "margin": 2.1113829612731934,
+     "activity": 1.6514817476272583,
+     "graph": 0.45990127325057983
+    },
+    {
+     "product": "B07TXFS13R",
+     "rank": 9,
+     "margin": 2.0369772911071777,
+     "activity": 1.5610709190368652,
+     "graph": 0.4759063720703125
+    },
+    {
+     "product": "B083Q2P9KH",
+     "rank": 12,
+     "margin": 1.9298001527786255,
+     "activity": 1.2947165966033936,
+     "graph": 0.6350835561752319
+    }
+   ]
+  },
+  {
+   "day": "2020-04-03",
+   "queues": {
+    "pairwise": [
+     "B0852XKR41",
+     "B07WC57LJ2",
+     "B083M7HJTR",
+     "B083DGFP33",
+     "B07Z9VF6Y6"
+    ],
+    "pointwise": [
+     "B0852XKR41",
+     "B083J36134",
+     "B07Z9VF6Y6",
+     "B083DGFP33",
+     "B07WF7TVRZ"
+    ],
+    "boosted": [
+     "B075GGR33H",
+     "B085PYNY1Z",
+     "B084L86VTX",
+     "B07TV5BCVW",
+     "B07X46Z944"
+    ],
+    "volume": [
+     "B083M7HJTR",
+     "B07W97LWL7",
+     "B07RXJGHML",
+     "B00H3QRW6E",
+     "B07VGVZ8NH"
+    ],
+    "overlap": [
+     "B07VWRR7CW",
+     "B07NBS5NQX",
+     "B07PCHV4NY",
+     "B07W5SL5KS",
+     "B082F3D7MT"
+    ],
+    "fusion": [
+     "B07ZVQ2HH9",
+     "B07PCHV4NY",
+     "B07VLG7LRV",
+     "B0834P488Q",
+     "B07ZQ3QQYJ"
+    ],
+    "tgat": [
+     "B0819JXL7X",
+     "B07ZF8X26C",
+     "B07YW8SCZ9",
+     "B07JVHLQ3C",
+     "B07RXL4ZPS"
+    ],
+    "two_branch": [
+     "B082G656BK",
+     "B081J1MB4Z",
+     "B082F5XNSH",
+     "B07QVXT98X",
+     "B006RQ8UNA"
+    ],
+    "activity_only": [
+     "B081V8788F",
+     "B085TKWZR6",
+     "B07YHZJ72K",
+     "B082Q1N3ZG",
+     "B07HGTG6L5"
+    ],
+    "graph_only": [
+     "B082H9YFD6",
+     "B07XQ67WBS",
+     "B07TXFS13R",
+     "B0834KGYGX",
+     "B083M7HJTR"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B082G656BK",
+     "rank": 12,
+     "margin": 1.9471187591552734,
+     "activity": 1.6380705833435059,
+     "graph": 0.30904823541641235
+    },
+    {
+     "product": "B081J1MB4Z",
+     "rank": 13,
+     "margin": 1.9016048908233643,
+     "activity": 1.463320016860962,
+     "graph": 0.43828481435775757
+    },
+    {
+     "product": "B082F5XNSH",
+     "rank": 14,
+     "margin": 1.8968851566314697,
+     "activity": 1.6514817476272583,
+     "graph": 0.24540339410305023
+    },
+    {
+     "product": "B07QVXT98X",
+     "rank": 16,
+     "margin": 1.8715720176696777,
+     "activity": 1.1000653505325317,
+     "graph": 0.771506667137146
+    },
+    {
+     "product": "B006RQ8UNA",
+     "rank": 18,
+     "margin": 1.8485751152038574,
+     "activity": 1.719853401184082,
+     "graph": 0.128721684217453
+    }
+   ]
+  },
+  {
+   "day": "2020-04-04",
+   "queues": {
+    "pairwise": [
+     "B07Z78XL9H",
+     "B082G62FQ7",
+     "B082X1R8RT",
+     "B07ZVFHHJY",
+     "B07Z5Z3NXN"
+    ],
+    "pointwise": [
+     "B07Z78XL9H",
+     "B07Z5Z3NXN",
+     "B082G62FQ7",
+     "B07TNZ3X8C",
+     "B085WZY81C"
+    ],
+    "boosted": [
+     "B07V4BVL99",
+     "B07YHZJ72K",
+     "B085TKWZR6",
+     "B07S5HSJRG",
+     "B07SNSZ1PK"
+    ],
+    "volume": [
+     "B07WCVG4D6",
+     "B083NJ1XS3",
+     "B085G32TXW",
+     "B0024S00VA",
+     "B083NZP8WP"
+    ],
+    "overlap": [
+     "B07ZKS153H",
+     "B07VMRQHV5",
+     "B07VLG7LRV",
+     "B0834P488Q",
+     "B081Q2FSR8"
+    ],
+    "fusion": [
+     "B083PRCZDM",
+     "B07ZT5BNCR",
+     "B07Z66HQBH",
+     "B083LM2W2W",
+     "B07W4KP1WN"
+    ],
+    "tgat": [
+     "B083GCR9MW",
+     "B00PH1MQV8",
+     "B07W6F48QX",
+     "B01LWO7M8E",
+     "B07YY99K91"
+    ],
+    "two_branch": [
+     "B07PXGL587",
+     "B00PH1MQV8",
+     "B083P2TTDL",
+     "B081SPFH53",
+     "B08225G6FB"
+    ],
+    "activity_only": [
+     "B07PG6X3C4",
+     "B08225G6FB",
+     "B07ZT5BNCR",
+     "B07SL4NSS1",
+     "B082YD2CYZ"
+    ],
+    "graph_only": [
+     "B07PXGL587",
+     "B00PH1MQV8",
+     "B083P2TTDL",
+     "B082HDMBFT",
+     "B082CZZ1TM"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07PXGL587",
+     "rank": 1,
+     "margin": 2.4887776374816895,
+     "activity": 1.7567825317382812,
+     "graph": 0.7319949865341187
+    },
+    {
+     "product": "B00PH1MQV8",
+     "rank": 4,
+     "margin": 2.2996280193328857,
+     "activity": 1.2954953908920288,
+     "graph": 1.004132628440857
+    },
+    {
+     "product": "B083P2TTDL",
+     "rank": 12,
+     "margin": 1.8486266136169434,
+     "activity": 1.3589016199111938,
+     "graph": 0.4897250533103943
+    },
+    {
+     "product": "B081SPFH53",
+     "rank": 16,
+     "margin": 1.842354416847229,
+     "activity": 1.1862438917160034,
+     "graph": 0.6561105251312256
+    },
+    {
+     "product": "B08225G6FB",
+     "rank": 18,
+     "margin": 1.8326492309570312,
+     "activity": 1.6239317655563354,
+     "graph": 0.20871742069721222
+    }
+   ]
+  },
+  {
+   "day": "2020-04-05",
+   "queues": {
+    "pairwise": [
+     "B081SPFH53",
+     "B0836XG125",
+     "B082HQVZW2",
+     "B07CWK93RY",
+     "B085G32TXW"
+    ],
+    "pointwise": [
+     "B081SPFH53",
+     "B0836XG125",
+     "B07WC57LJ2",
+     "B083QX1CF5",
+     "B07Z7WMQ59"
+    ],
+    "boosted": [
+     "B07P4CRR3V",
+     "B085ZJS3K2",
+     "B07W11GTYF",
+     "B07QNHQ6Y4",
+     "B082CZZ1TM"
+    ],
+    "volume": [
+     "B07PNG986F",
+     "B0829SHMZW",
+     "B07WP4Z3KX",
+     "B081V8788F",
+     "B082X1R8RT"
+    ],
+    "overlap": [
+     "B081T898X9",
+     "B07TF4H2XH",
+     "B07TH3NCT9",
+     "B082X6L813",
+     "B083JZ9PJL"
+    ],
+    "fusion": [
+     "B07ZVFHHJY",
+     "B07VWNRLRX",
+     "B081CGZGYQ",
+     "B07TLST6SJ",
+     "B07YKLSPC7"
+    ],
+    "tgat": [
+     "B07THJ5FQS",
+     "B01N29I5RN",
+     "B07RXH5BC7",
+     "B00LEKA2XU",
+     "B000WHYB1A"
+    ],
+    "two_branch": [
+     "B07WXH2VSQ",
+     "B07ZVQ2HH9",
+     "B085ZJS3K2",
+     "B07WD9RG5D",
+     "B0834TBVQH"
+    ],
+    "activity_only": [
+     "B07DDDLSRL",
+     "B07KXFBTSM",
+     "B07P4CRR3V",
+     "B085ZJS3K2",
+     "B07WQX47YJ"
+    ],
+    "graph_only": [
+     "B081SPFH53",
+     "B082NLS4HQ",
+     "B08111WW8Z",
+     "B07KXFBTSM",
+     "B084X19WC6"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07WXH2VSQ",
+     "rank": 9,
+     "margin": 1.9543824195861816,
+     "activity": 1.4367753267288208,
+     "graph": 0.5176070928573608
+    },
+    {
+     "product": "B07ZVQ2HH9",
+     "rank": 12,
+     "margin": 1.8747804164886475,
+     "activity": 1.0574568510055542,
+     "graph": 0.8173235058784485
+    },
+    {
+     "product": "B085ZJS3K2",
+     "rank": 13,
+     "margin": 1.8720669746398926,
+     "activity": 1.5258533954620361,
+     "graph": 0.3462136387825012
+    },
+    {
+     "product": "B07WD9RG5D",
+     "rank": 15,
+     "margin": 1.8304253816604614,
+     "activity": 1.5966136455535889,
+     "graph": 0.23381175100803375
+    },
+    {
+     "product": "B0834TBVQH",
+     "rank": 19,
+     "margin": 1.8135435581207275,
+     "activity": 1.7108194828033447,
+     "graph": 0.1027241200208664
+    }
+   ]
+  },
+  {
+   "day": "2020-04-06",
+   "queues": {
+    "pairwise": [
+     "B085ZFK416",
+     "B07ZVQ2HH9",
+     "B081V8788F",
+     "B07P4CRR3V",
+     "B085ZJS3K2"
+    ],
+    "pointwise": [
+     "B085ZFK416",
+     "B07ZVQ2HH9",
+     "B085G32TXW",
+     "B082X1R8RT",
+     "B085SV9B13"
+    ],
+    "boosted": [
+     "B07Q2NWZFC",
+     "B07W4KP1WN",
+     "B07SQXTJBR",
+     "B07ZVFHHJY",
+     "B07YKGBZ11"
+    ],
+    "volume": [
+     "B07Y2F8DP1",
+     "B07ZYJ92DM",
+     "B075QZ2NCV",
+     "B07TS4NZT7",
+     "B082NWCDHY"
+    ],
+    "overlap": [
+     "B07JG4F5FN",
+     "B07NSW2H7Z",
+     "B082NXWCMW",
+     "B081CGZGYQ",
+     "B083M7HJTR"
+    ],
+    "fusion": [
+     "B083M7HJTR",
+     "B083988KK3",
+     "B07TH3NCT9",
+     "B07CWK93RY",
+     "B07VWRR7CW"
+    ],
+    "tgat": [
+     "B07VR45Y4N",
+     "B07L6WDVB5",
+     "B06WLJH9TB",
+     "B07MFSNRGR",
+     "B079CMKYSF"
+    ],
+    "two_branch": [
+     "B07RXQ8ZCB",
+     "B0856Y98MS",
+     "B085FS84CX",
+     "B07QK4ZPS6",
+     "B083DFWPBY"
+    ],
+    "activity_only": [
+     "B083M7HJTR",
+     "B07W47RDJS",
+     "B082X185SF",
+     "B085SV9B13",
+     "B07RXQ8ZCB"
+    ],
+    "graph_only": [
+     "B0859Y883G",
+     "B082YD2CYZ",
+     "B082YX9523",
+     "B07ZVQ2HH9",
+     "B082J52VXY"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07RXQ8ZCB",
+     "rank": 3,
+     "margin": 2.3356242179870605,
+     "activity": 1.7381196022033691,
+     "graph": 0.597504734992981
+    },
+    {
+     "product": "B0856Y98MS",
+     "rank": 4,
+     "margin": 2.3356242179870605,
+     "activity": 1.7381196022033691,
+     "graph": 0.597504734992981
+    },
+    {
+     "product": "B085FS84CX",
+     "rank": 6,
+     "margin": 2.061379909515381,
+     "activity": 1.789575457572937,
+     "graph": 0.2718043923377991
+    },
+    {
+     "product": "B07QK4ZPS6",
+     "rank": 12,
+     "margin": 1.8769785165786743,
+     "activity": 1.5897693634033203,
+     "graph": 0.2872091829776764
+    },
+    {
+     "product": "B083DFWPBY",
+     "rank": 13,
+     "margin": 1.865107774734497,
+     "activity": 1.5933034420013428,
+     "graph": 0.2718043923377991
+    }
+   ]
+  },
+  {
+   "day": "2020-04-07",
+   "queues": {
+    "pairwise": [
+     "B0856Y98MS",
+     "B07MVTCW4B",
+     "B083GL9H6S",
+     "B081JWR53P",
+     "B08545TNCX"
+    ],
+    "pointwise": [
+     "B0856Y98MS",
+     "B083GL9H6S",
+     "B082HQVZW2",
+     "B08545TNCX",
+     "B07Y3YR4TT"
+    ],
+    "boosted": [
+     "B07RZ44W7X",
+     "B083HXSFBD",
+     "B083P2TTDL",
+     "B07Q8FDXR5",
+     "B07WXH2VSQ"
+    ],
+    "volume": [
+     "B07W4KP1WN",
+     "B00ECDM78E",
+     "B08139F9HH",
+     "B07HJ762WL",
+     "B07YG3G924"
+    ],
+    "overlap": [
+     "B07V2YBQN1",
+     "B07VTPJRGS",
+     "B07Z78XL9H",
+     "B082KF92WD",
+     "B07VJMTTST"
+    ],
+    "fusion": [
+     "B07Q2NWZFC",
+     "B07Y81P6GL",
+     "B07QTWKT8Q",
+     "B07V2YBQN1",
+     "B082KF92WD"
+    ],
+    "tgat": [
+     "B07MZHKSHS",
+     "B07RJCXT56",
+     "B07QGSR9CY",
+     "B07SYLNLSB",
+     "B00HXJRR7A"
+    ],
+    "two_branch": [
+     "B07JMNFM2J",
+     "B07V7CRTTR",
+     "B07CFWQ5SC",
+     "B082CZZ1TM",
+     "B07T8424W6"
+    ],
+    "activity_only": [
+     "B07JR4YPLG",
+     "B07MVTCW4B",
+     "B07YG3G924",
+     "B07ZCVMPK8",
+     "B083GL9H6S"
+    ],
+    "graph_only": [
+     "B0811YRCHJ",
+     "B07Y81P6GL",
+     "B07YZHPHLD",
+     "B07JMNFM2J",
+     "B07YXV69KV"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07JMNFM2J",
+     "rank": 5,
+     "margin": 2.159580945968628,
+     "activity": 1.789575457572937,
+     "graph": 0.3700055480003357
+    },
+    {
+     "product": "B07V7CRTTR",
+     "rank": 10,
+     "margin": 1.9575347900390625,
+     "activity": 1.789575457572937,
+     "graph": 0.16795939207077026
+    },
+    {
+     "product": "B07CFWQ5SC",
+     "rank": 11,
+     "margin": 1.9150009155273438,
+     "activity": 1.06107497215271,
+     "graph": 0.853925883769989
+    },
+    {
+     "product": "B082CZZ1TM",
+     "rank": 12,
+     "margin": 1.8951315879821777,
+     "activity": 1.3508799076080322,
+     "graph": 0.5442517399787903
+    },
+    {
+     "product": "B07T8424W6",
+     "rank": 13,
+     "margin": 1.8871042728424072,
+     "activity": 1.6624481678009033,
+     "graph": 0.2246561348438263
+    }
+   ]
+  },
+  {
+   "day": "2020-04-08",
+   "queues": {
+    "pairwise": [
+     "B07XG6HQT3",
+     "B082SD8WP4",
+     "B083DFWPBY",
+     "B083V2XVX2",
+     "B083NZP8WP"
+    ],
+    "pointwise": [
+     "B07XG6HQT3",
+     "B083DFWPBY",
+     "B083V2XVX2",
+     "B07CWK93RY",
+     "B083NZP8WP"
+    ],
+    "boosted": [
+     "B07Z2VQSBR",
+     "B07QS6DDFC",
+     "B082X185SF",
+     "B083NZP8WP",
+     "B07YG3G924"
+    ],
+    "volume": [
+     "B0855HLTCW",
+     "B07JFVM28K",
+     "B07R5YH7YN",
+     "B07GD8SFVB",
+     "B0814TCYZM"
+    ],
+    "overlap": [
+     "B07Q3471S2",
+     "B07R7LC8DJ",
+     "B07FNXJC8G",
+     "B07XCZCZPY",
+     "B07RYQ2DD7"
+    ],
+    "fusion": [
+     "B07RYQ2DD7",
+     "B0836WQLWR",
+     "B07WC57LJ2",
+     "B083M589WQ",
+     "B07SQXTJBR"
+    ],
+    "tgat": [
+     "B081ZN27R7",
+     "B008CCE7HK",
+     "B07YXV69KV",
+     "B07PDQSKM4",
+     "B01I58G0OS"
+    ],
+    "two_branch": [
+     "B083V2XVX2",
+     "B07V9L6FBC",
+     "B08546GWF4",
+     "B07T59SVVS",
+     "B08121CC2G"
+    ],
+    "activity_only": [
+     "B07RYQ2DD7",
+     "B0856Y98MS",
+     "B081JWR53P",
+     "B083DFWPBY",
+     "B083V2XVX2"
+    ],
+    "graph_only": [
+     "B085ZFK416",
+     "B083471WYM",
+     "B07PBSM9C8",
+     "B07PFGDDTG",
+     "B083GL9H6S"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B083V2XVX2",
+     "rank": 7,
+     "margin": 2.0253288745880127,
+     "activity": 1.7381196022033691,
+     "graph": 0.2872091829776764
+    },
+    {
+     "product": "B07V9L6FBC",
+     "rank": 9,
+     "margin": 1.9737987518310547,
+     "activity": 1.6865895986557007,
+     "graph": 0.2872091829776764
+    },
+    {
+     "product": "B08546GWF4",
+     "rank": 10,
+     "margin": 1.9652702808380127,
+     "activity": 1.610938310623169,
+     "graph": 0.35433197021484375
+    },
+    {
+     "product": "B07T59SVVS",
+     "rank": 11,
+     "margin": 1.959606647491455,
+     "activity": 1.6865895986557007,
+     "graph": 0.27301710844039917
+    },
+    {
+     "product": "B08121CC2G",
+     "rank": 14,
+     "margin": 1.8887641429901123,
+     "activity": 1.2574851512908936,
+     "graph": 0.6312789916992188
+    }
+   ]
+  },
+  {
+   "day": "2020-04-09",
+   "queues": {
+    "pairwise": [
+     "B07PXGL587",
+     "B084JQ67MM",
+     "B083BC2VWW",
+     "B084M9W9GJ",
+     "B08395B6RB"
+    ],
+    "pointwise": [
+     "B082SD8WP4",
+     "B07PXGL587",
+     "B084JQ67MM",
+     "B083BC2VWW",
+     "B084M9W9GJ"
+    ],
+    "boosted": [
+     "B07ZKS153H",
+     "B07ZPSXT5L",
+     "B07QVWZ1HM",
+     "B07PG6X3C4",
+     "B081V8788F"
+    ],
+    "volume": [
+     "B07ZPYS51Z",
+     "B07H4NSHS4",
+     "B0009FHJRS",
+     "B07SHLS639",
+     "B07G8VXR4G"
+    ],
+    "overlap": [
+     "B07KKCP3ZB",
+     "B07YWBMBDS",
+     "B07VWNRLRX",
+     "B0822PDBX3",
+     "B07WHGZLK8"
+    ],
+    "fusion": [
+     "B081JWR53P",
+     "B07KXFBTSM",
+     "B07JFVM28K",
+     "B07ZKS153H",
+     "B07RZ44W7X"
+    ],
+    "tgat": [
+     "B0834TBVQH",
+     "B005IG2FTU",
+     "B07FKMXTYN",
+     "B07WJY5P1V",
+     "B07Y66P5FD"
+    ],
+    "two_branch": [
+     "B07RS2NV9J",
+     "B07TJY3TPX",
+     "B085FZ3YV5",
+     "B081C2SS98",
+     "B07XX3R1ZF"
+    ],
+    "activity_only": [
+     "B08395B6RB",
+     "B083BC2VWW",
+     "B07PXGL587",
+     "B085T5NH38",
+     "B084M9W9GJ"
+    ],
+    "graph_only": [
+     "B081LTLK3F",
+     "B082G62FQ7",
+     "B07TJY3TPX",
+     "B085SV9B13",
+     "B083DL9WTK"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07RS2NV9J",
+     "rank": 2,
+     "margin": 2.178640365600586,
+     "activity": 1.5063050985336304,
+     "graph": 0.6723352074623108
+    },
+    {
+     "product": "B07TJY3TPX",
+     "rank": 5,
+     "margin": 2.1543784141540527,
+     "activity": 1.4554383754730225,
+     "graph": 0.698940098285675
+    },
+    {
+     "product": "B085FZ3YV5",
+     "rank": 6,
+     "margin": 2.1103150844573975,
+     "activity": 1.603752851486206,
+     "graph": 0.5065621733665466
+    },
+    {
+     "product": "B081C2SS98",
+     "rank": 9,
+     "margin": 1.9575347900390625,
+     "activity": 1.789575457572937,
+     "graph": 0.16795939207077026
+    },
+    {
+     "product": "B07XX3R1ZF",
+     "rank": 16,
+     "margin": 1.8461904525756836,
+     "activity": 1.603752851486206,
+     "graph": 0.24243766069412231
+    }
+   ]
+  },
+  {
+   "day": "2020-04-10",
+   "queues": {
+    "pairwise": [
+     "B07KXFBTSM",
+     "B0836QMWFM",
+     "B0851XGQ9F",
+     "B07YG3G924",
+     "B081Q2FSR8"
+    ],
+    "pointwise": [
+     "B07KXFBTSM",
+     "B085ZJS3K2",
+     "B0836QMWFM",
+     "B083DL9WTK",
+     "B0851XGQ9F"
+    ],
+    "boosted": [
+     "B07MH4YCHZ",
+     "B07XPW42L4",
+     "B07RXQ8ZCB",
+     "B07YZHPHLD",
+     "B07ZT5BNCR"
+    ],
+    "volume": [
+     "B082X8K9TN",
+     "B07Y36JDZD",
+     "B0831B3S28",
+     "B07GKPR452",
+     "B07JNX8ZT9"
+    ],
+    "overlap": [
+     "B082F3D7MT",
+     "B07W5SL5KS",
+     "B07KXFBTSM",
+     "B081JWR53P",
+     "B07ZRQGW66"
+    ],
+    "fusion": [
+     "B081LTLK3F",
+     "B083BKJF5P",
+     "B083XSTK7H",
+     "B07RM5JYDS",
+     "B07KKCP3ZB"
+    ],
+    "tgat": [
+     "B07MPVWCSP",
+     "B07ZF8X26C",
+     "B07YW8SCZ9",
+     "B07JVHLQ3C",
+     "B07RXL4ZPS"
+    ],
+    "two_branch": [
+     "B081LTLK3F",
+     "B082MK5JVC",
+     "B07YDH4PHL",
+     "B084MH41S6",
+     "B07PMZV12M"
+    ],
+    "activity_only": [
+     "B082SD8WP4",
+     "B07SKNGJR7",
+     "B084JQ67MM",
+     "B07RQ44ZTX",
+     "B0851XGQ9F"
+    ],
+    "graph_only": [
+     "B07XQ67WBS",
+     "B07YDTL13Y",
+     "B0834W7XKV",
+     "B082G656BK",
+     "B07NSW2H7Z"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B081LTLK3F",
+     "rank": 2,
+     "margin": 2.184678077697754,
+     "activity": 1.443620204925537,
+     "graph": 0.7410578727722168
+    },
+    {
+     "product": "B082MK5JVC",
+     "rank": 7,
+     "margin": 2.021007776260376,
+     "activity": 1.5043137073516846,
+     "graph": 0.5166940689086914
+    },
+    {
+     "product": "B07YDH4PHL",
+     "rank": 9,
+     "margin": 1.9575347900390625,
+     "activity": 1.789575457572937,
+     "graph": 0.16795939207077026
+    },
+    {
+     "product": "B084MH41S6",
+     "rank": 10,
+     "margin": 1.942682147026062,
+     "activity": 1.5436631441116333,
+     "graph": 0.3990189731121063
+    },
+    {
+     "product": "B07PMZV12M",
+     "rank": 13,
+     "margin": 1.9051439762115479,
+     "activity": 1.603752851486206,
+     "graph": 0.3013911545276642
+    }
+   ]
+  },
+  {
+   "day": "2020-04-11",
+   "queues": {
+    "pairwise": [
+     "B07WQX47YJ",
+     "B082H9YFD6",
+     "B07ZLW1KGD",
+     "B07RXQ8ZCB",
+     "B07WK85KSW"
+    ],
+    "pointwise": [
+     "B07WQX47YJ",
+     "B07ZLW1KGD",
+     "B07P4CRR3V",
+     "B081Q2FSR8",
+     "B082H9YFD6"
+    ],
+    "boosted": [
+     "B07HG456JN",
+     "B07WF779F6",
+     "B07WQX47YJ",
+     "B07S9QJPPW",
+     "B01LOM4ISM"
+    ],
+    "volume": [
+     "B07HMM6SFD",
+     "B07B4XGY1Z",
+     "B07KXFBTSM",
+     "B081Q2FSR8",
+     "B07Z6BGJS5"
+    ],
+    "overlap": [
+     "B07Z5Z3NXN",
+     "B082SD8WP4",
+     "B07WHGCT5Q",
+     "B07JFVM28K",
+     "B082DZSF5W"
+    ],
+    "fusion": [
+     "B082SD8WP4",
+     "B07Y7SPHLB",
+     "B07HG456JN",
+     "B083F493DK",
+     "B07NY9H3GP"
+    ],
+    "tgat": [
+     "B083GCR9MW",
+     "B07R6LLCP1",
+     "B07W6F48QX",
+     "B01LWO7M8E",
+     "B07YY99K91"
+    ],
+    "two_branch": [
+     "B07YW3NSW8",
+     "B07PXGL587",
+     "B0863NBY2V",
+     "B082NXWCMW",
+     "B07KXFBTSM"
+    ],
+    "activity_only": [
+     "B0836QMWFM",
+     "B081Q2FSR8",
+     "B085G32TXW",
+     "B07ZLW1KGD",
+     "B0863T92QR"
+    ],
+    "graph_only": [
+     "B07PXGL587",
+     "B00PH1MQV8",
+     "B07ZLW8ST3",
+     "B07VRLMVY2",
+     "B0836WQLWR"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07YW3NSW8",
+     "rank": 2,
+     "margin": 2.080648183822632,
+     "activity": 1.610938310623169,
+     "graph": 0.4697098433971405
+    },
+    {
+     "product": "B07PXGL587",
+     "rank": 6,
+     "margin": 1.999436378479004,
+     "activity": 1.0573220252990723,
+     "graph": 0.9421143531799316
+    },
+    {
+     "product": "B0863NBY2V",
+     "rank": 8,
+     "margin": 1.9575347900390625,
+     "activity": 1.789575457572937,
+     "graph": 0.16795939207077026
+    },
+    {
+     "product": "B082NXWCMW",
+     "rank": 9,
+     "margin": 1.951277494430542,
+     "activity": 1.5522584915161133,
+     "graph": 0.3990189731121063
+    },
+    {
+     "product": "B07KXFBTSM",
+     "rank": 12,
+     "margin": 1.898903489112854,
+     "activity": 1.2422233819961548,
+     "graph": 0.6566801071166992
+    }
+   ]
+  },
+  {
+   "day": "2020-04-12",
+   "queues": {
+    "pairwise": [
+     "B085G32TXW",
+     "B083J36134",
+     "B07YDH4PHL",
+     "B085FZ3YV5",
+     "B07Y85ZDH2"
+    ],
+    "pointwise": [
+     "B07YDH4PHL",
+     "B07Y85ZDH2",
+     "B083J36134",
+     "B085FZ3YV5",
+     "B07YHKYMJJ"
+    ],
+    "boosted": [
+     "B07XQY66JM",
+     "B084JQ67MM",
+     "B07V26RPFV",
+     "B07Y85ZDH2",
+     "B0833ZCKPQ"
+    ],
+    "volume": [
+     "B07ZKS153H",
+     "B07TJX7Z44",
+     "B084JQ67MM",
+     "B07TZ4FL9Z",
+     "B07ZR9XBFS"
+    ],
+    "overlap": [
+     "B07Q34ZKLF",
+     "B083F493DK",
+     "B07R9YVRH5",
+     "B07WC57LJ2",
+     "B07Q5TYPFQ"
+    ],
+    "fusion": [
+     "B07TLST6SJ",
+     "B07VJMTTST",
+     "B07SHBQY7Z",
+     "B07V6FKHMX",
+     "B0822PDBX3"
+    ],
+    "tgat": [
+     "B082KFVZLK",
+     "B07THJ5FQS",
+     "B07QR5YKW4",
+     "B079CVF1SD",
+     "B01LWLE8QJ"
+    ],
+    "two_branch": [
+     "B07Z5ZQBTY",
+     "B084X19WC6",
+     "B083QF3YR4",
+     "B07ZK5QWT6",
+     "B07PB98CZ8"
+    ],
+    "activity_only": [
+     "B0833ZCKPQ",
+     "B085FZ3YV5",
+     "B07KXFBTSM",
+     "B083J36134",
+     "B07YDH4PHL"
+    ],
+    "graph_only": [
+     "B08111WW8Z",
+     "B082YCTHK1",
+     "B07KXFBTSM",
+     "B081SPFH53",
+     "B082NLS4HQ"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07Z5ZQBTY",
+     "rank": 1,
+     "margin": 2.1847503185272217,
+     "activity": 1.6865895986557007,
+     "graph": 0.49816077947616577
+    },
+    {
+     "product": "B084X19WC6",
+     "rank": 5,
+     "margin": 1.9757521152496338,
+     "activity": 1.5043137073516846,
+     "graph": 0.471438467502594
+    },
+    {
+     "product": "B083QF3YR4",
+     "rank": 6,
+     "margin": 1.9737987518310547,
+     "activity": 1.6865895986557007,
+     "graph": 0.2872091829776764
+    },
+    {
+     "product": "B07ZK5QWT6",
+     "rank": 11,
+     "margin": 1.8871042728424072,
+     "activity": 1.6624481678009033,
+     "graph": 0.2246561348438263
+    },
+    {
+     "product": "B07PB98CZ8",
+     "rank": 17,
+     "margin": 1.8152658939361572,
+     "activity": 1.5280567407608032,
+     "graph": 0.2872091829776764
+    }
+   ]
+  },
+  {
+   "day": "2020-04-13",
+   "queues": {
+    "pairwise": [
+     "B07WTPCVH2",
+     "B082HKPN8T",
+     "B081C2SS98",
+     "B083WDPP6K",
+     "B084P98MT9"
+    ],
+    "pointwise": [
+     "B07WTPCVH2",
+     "B085G32TXW",
+     "B081C2SS98",
+     "B083WDPP6K",
+     "B084P98MT9"
+    ],
+    "boosted": [
+     "B08393XK37",
+     "B082KFVZLK",
+     "B083XG2KGZ",
+     "B07XP1MN29",
+     "B0814TCYZM"
+    ],
+    "volume": [
+     "B083XSTK7H",
+     "B07HXK5J58",
+     "B07HG456JN",
+     "B07T2H8K6R",
+     "B07RLPW1GH"
+    ],
+    "overlap": [
+     "B083M589WQ",
+     "B07YWZ8TB9",
+     "B07NSW2H7Z",
+     "B07XCCCFRF",
+     "B083M7HJTR"
+    ],
+    "fusion": [
+     "B07R9YVRH5",
+     "B082KFVZLK",
+     "B07YY2NXDM",
+     "B07ZT5BNCR",
+     "B08393XK37"
+    ],
+    "tgat": [
+     "B07VR45Y4N",
+     "B07L6WDVB5",
+     "B0038227QM",
+     "B07V6M2M2Z",
+     "B00LEKA2XU"
+    ],
+    "two_branch": [
+     "B083WDPP6K",
+     "B07XJ42NRV",
+     "B082G656BK",
+     "B07VLG7LRV",
+     "B082KFVZLK"
+    ],
+    "activity_only": [
+     "B07NTRN8WG",
+     "B07WTPCVH2",
+     "B07V26RPFV",
+     "B07R9YVRH5",
+     "B081C2SS98"
+    ],
+    "graph_only": [
+     "B082KFVZLK",
+     "B07ZT5BNCR",
+     "B0859Y883G",
+     "B084P9RXC6",
+     "B083P68GRW"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B083WDPP6K",
+     "rank": 3,
+     "margin": 2.0253288745880127,
+     "activity": 1.7381196022033691,
+     "graph": 0.2872091829776764
+    },
+    {
+     "product": "B07XJ42NRV",
+     "rank": 4,
+     "margin": 2.0114314556121826,
+     "activity": 1.4614527225494385,
+     "graph": 0.5499786734580994
+    },
+    {
+     "product": "B082G656BK",
+     "rank": 5,
+     "margin": 2.0109009742736816,
+     "activity": 1.436189889907837,
+     "graph": 0.5747112035751343
+    },
+    {
+     "product": "B07VLG7LRV",
+     "rank": 6,
+     "margin": 1.9793803691864014,
+     "activity": 1.5522584915161133,
+     "graph": 0.42712193727493286
+    },
+    {
+     "product": "B082KFVZLK",
+     "rank": 7,
+     "margin": 1.9714438915252686,
+     "activity": 0.8810691237449646,
+     "graph": 1.0903747081756592
+    }
+   ]
+  },
+  {
+   "day": "2020-04-14",
+   "queues": {
+    "pairwise": [
+     "B082KFVZLK",
+     "B085ZJS3K2",
+     "B07ZK5QWT6",
+     "B081CM6B5F",
+     "B07ZKS153H"
+    ],
+    "pointwise": [
+     "B082KFVZLK",
+     "B07ZK5QWT6",
+     "B081CM6B5F",
+     "B07ZKS153H",
+     "B081LTLK3F"
+    ],
+    "boosted": [
+     "B0836QMWFM",
+     "B07VCN7234",
+     "B0851XGQ9F",
+     "B081CM6B5F",
+     "B07V6M2M2Z"
+    ],
+    "volume": [
+     "B07RZW8B2F",
+     "B082H9YFD6",
+     "B085ZXJTWC",
+     "B07QZX67RX",
+     "B00R03WJ1I"
+    ],
+    "overlap": [
+     "B07V2YBQN1",
+     "B081CGZGYQ",
+     "B07Z78XL9H",
+     "B07VWRR7CW",
+     "B081R65FHH"
+    ],
+    "fusion": [
+     "B07XCCCFRF",
+     "B07FNXJC8G",
+     "B07XXXRMKX",
+     "B083DL9WTK",
+     "B07YHKYMJJ"
+    ],
+    "tgat": [
+     "B07MZHKSHS",
+     "B01D6R8PSW",
+     "B01LXR0B8Q",
+     "B00N4KJZUO",
+     "B07RJCXT56"
+    ],
+    "two_branch": [
+     "B083XMWFKZ",
+     "B07TNS3D4X",
+     "B083J89VQH",
+     "B0859Y883G",
+     "B081NG6661"
+    ],
+    "activity_only": [
+     "B07ZKS153H",
+     "B083XMWFKZ",
+     "B083BKQXBC",
+     "B07ZK5QWT6",
+     "B082H9YFD6"
+    ],
+    "graph_only": [
+     "B07VLG7LRV",
+     "B07YZHPHLD",
+     "B0811YRCHJ",
+     "B085G32TXW",
+     "B07JMNFM2J"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B083XMWFKZ",
+     "rank": 4,
+     "margin": 2.070716619491577,
+     "activity": 1.4193099737167358,
+     "graph": 0.6514066457748413
+    },
+    {
+     "product": "B07TNS3D4X",
+     "rank": 10,
+     "margin": 1.9575347900390625,
+     "activity": 1.789575457572937,
+     "graph": 0.16795939207077026
+    },
+    {
+     "product": "B083J89VQH",
+     "rank": 11,
+     "margin": 1.9575347900390625,
+     "activity": 1.789575457572937,
+     "graph": 0.16795939207077026
+    },
+    {
+     "product": "B0859Y883G",
+     "rank": 13,
+     "margin": 1.9312734603881836,
+     "activity": 1.1926555633544922,
+     "graph": 0.7386178970336914
+    },
+    {
+     "product": "B081NG6661",
+     "rank": 14,
+     "margin": 1.9197250604629517,
+     "activity": 1.0498814582824707,
+     "graph": 0.869843602180481
+    }
+   ]
+  },
+  {
+   "day": "2020-04-15",
+   "queues": {
+    "pairwise": [
+     "B07Z5ZQBTY",
+     "B0827LDCBN",
+     "B084L86VTX",
+     "B085PYNY1Z",
+     "B08572LXLQ"
+    ],
+    "pointwise": [
+     "B07Z5ZQBTY",
+     "B0827LDCBN",
+     "B085PYNY1Z",
+     "B084L86VTX",
+     "B07WK85KSW"
+    ],
+    "boosted": [
+     "B07XXSV7XP",
+     "B084SSWJ4Q",
+     "B085FZ3YV5",
+     "B07Z8ZWQYV",
+     "B07TYZRGHF"
+    ],
+    "volume": [
+     "B07WTPCVH2",
+     "B07XP1MN29",
+     "B0834W7XKV",
+     "B07FTWKJZY",
+     "B07VJNQZFQ"
+    ],
+    "overlap": [
+     "B07YKLSPC7",
+     "B07FNXJC8G",
+     "B07RYQ2DD7",
+     "B07F59HQRC",
+     "B07VJMTTST"
+    ],
+    "fusion": [
+     "B08225G6FB",
+     "B082HKPN8T",
+     "B083NZP8WP",
+     "B07XXSV7XP",
+     "B0836WQLWR"
+    ],
+    "tgat": [
+     "B07YWW93DL",
+     "B081ZN27R7",
+     "B008CCE7HK",
+     "B07P6ZRG7Q",
+     "B07QGSR9CY"
+    ],
+    "two_branch": [
+     "B0827LDCBN",
+     "B083BDDY85",
+     "B082227JPK",
+     "B07ZDJ7YRZ",
+     "B07YFSLSBX"
+    ],
+    "activity_only": [
+     "B081CM6B5F",
+     "B07XCCCFRF",
+     "B07Z8ZWQYV",
+     "B084L86VTX",
+     "B07Z5ZQBTY"
+    ],
+    "graph_only": [
+     "B07ZDJ7YRZ",
+     "B085ZFK416",
+     "B07PFGDDTG",
+     "B07PBSM9C8",
+     "B07XXSV7XP"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B0827LDCBN",
+     "rank": 2,
+     "margin": 2.250790596008301,
+     "activity": 1.607595682144165,
+     "graph": 0.6431949734687805
+    },
+    {
+     "product": "B083BDDY85",
+     "rank": 4,
+     "margin": 2.0253288745880127,
+     "activity": 1.7381196022033691,
+     "graph": 0.2872091829776764
+    },
+    {
+     "product": "B082227JPK",
+     "rank": 7,
+     "margin": 1.9575347900390625,
+     "activity": 1.789575457572937,
+     "graph": 0.16795939207077026
+    },
+    {
+     "product": "B07ZDJ7YRZ",
+     "rank": 8,
+     "margin": 1.9440391063690186,
+     "activity": 1.789575457572937,
+     "graph": 0.15446364879608154
+    },
+    {
+     "product": "B07YFSLSBX",
+     "rank": 11,
+     "margin": 1.9042186737060547,
+     "activity": 1.263700008392334,
+     "graph": 0.6405186653137207
+    }
+   ]
+  },
+  {
+   "day": "2020-04-16",
+   "queues": {
+    "pairwise": [
+     "B07XP1MN29",
+     "B07W5MB6HX",
+     "B081V29NBP",
+     "B083HY668N",
+     "B07YHKYMJJ"
+    ],
+    "pointwise": [
+     "B07XP1MN29",
+     "B086D7PJNN",
+     "B07PMZV12M",
+     "B083HY668N",
+     "B07W5MB6HX"
+    ],
+    "boosted": [
+     "B07SQXTJBR",
+     "B083LZY5CB",
+     "B07YDH4PHL",
+     "B07WHGZLK8",
+     "B07ZK5QWT6"
+    ],
+    "volume": [
+     "B081PDHXWL",
+     "B07TTCSP86",
+     "B084X19WC6",
+     "B016LA8JVE",
+     "B07ZLW1KGD"
+    ],
+    "overlap": [
+     "B07YWBMBDS",
+     "B07KKCP3ZB",
+     "B07TNZ3X8C",
+     "B07TLST6SJ",
+     "B0836WQLWR"
+    ],
+    "fusion": [
+     "B0836QMWFM",
+     "B082G62FQ7",
+     "B083FY4ZDB",
+     "B07NSW2H7Z",
+     "B081R65FHH"
+    ],
+    "tgat": [
+     "B005IG2FTU",
+     "B0827WJYDQ",
+     "B01IJX5GUI",
+     "B07RJPBLVJ",
+     "B07VT5KTLC"
+    ],
+    "two_branch": [
+     "B07VFLM1N8",
+     "B086D7PJNN",
+     "B082YCTHK1",
+     "B07L4L5KQH",
+     "B083FY4ZDB"
+    ],
+    "activity_only": [
+     "B07XP1MN29",
+     "B084RRCXDB",
+     "B083HY668N",
+     "B0827LDCBN",
+     "B083WDPP6K"
+    ],
+    "graph_only": [
+     "B081LTLK3F",
+     "B07TJY3TPX",
+     "B082G62FQ7",
+     "B07HFZSBDQ",
+     "B083471WYM"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07VFLM1N8",
+     "rank": 3,
+     "margin": 2.159580945968628,
+     "activity": 1.789575457572937,
+     "graph": 0.3700055480003357
+    },
+    {
+     "product": "B086D7PJNN",
+     "rank": 5,
+     "margin": 2.0253288745880127,
+     "activity": 1.7381196022033691,
+     "graph": 0.2872091829776764
+    },
+    {
+     "product": "B082YCTHK1",
+     "rank": 6,
+     "margin": 1.982431411743164,
+     "activity": 1.0125434398651123,
+     "graph": 0.969887912273407
+    },
+    {
+     "product": "B07L4L5KQH",
+     "rank": 8,
+     "margin": 1.9445719718933105,
+     "activity": 1.55314302444458,
+     "graph": 0.39142897725105286
+    },
+    {
+     "product": "B083FY4ZDB",
+     "rank": 9,
+     "margin": 1.9084734916687012,
+     "activity": 1.3972413539886475,
+     "graph": 0.5112321972846985
+    }
+   ]
+  },
+  {
+   "day": "2020-04-17",
+   "queues": {
+    "pairwise": [
+     "B082X271FC",
+     "B0852XKR41",
+     "B085BZVK9P",
+     "B083BDDY85",
+     "B082G62FQ7"
+    ],
+    "pointwise": [
+     "B081V29NBP",
+     "B082G62FQ7",
+     "B07PG6X3C4",
+     "B085ZJS3K2",
+     "B082X271FC"
+    ],
+    "boosted": [
+     "B082J52VXY",
+     "B07VRNF72J",
+     "B083V3H4F5",
+     "B07RV6W3WH",
+     "B07FDY9FYV"
+    ],
+    "volume": [
+     "B085PYNY1Z",
+     "B084L86VTX",
+     "B07JLCR327",
+     "B085DS1PGK",
+     "B07W6MHFFV"
+    ],
+    "overlap": [
+     "B07SZKDK9X",
+     "B07WF779F6",
+     "B081JWR53P",
+     "B07KXFBTSM",
+     "B07W4KP1WN"
+    ],
+    "fusion": [
+     "B085WZY81C",
+     "B07Y81P6GL",
+     "B083XSTK7H",
+     "B07WHGZLK8",
+     "B07Z66HQBH"
+    ],
+    "tgat": [
+     "B07D278QQC",
+     "B07ZF8X26C",
+     "B07Y9WV1XH",
+     "B07RBRD4LD",
+     "B07MRMKV6C"
+    ],
+    "two_branch": [
+     "B07KXZ6CPT",
+     "B0839CMX9X",
+     "B083V3FVHP",
+     "B07DNWPGX4",
+     "B07Z8ZWQYV"
+    ],
+    "activity_only": [
+     "B07YWRR2S5",
+     "B0863NBY2V",
+     "B07DNWPGX4",
+     "B081V29NBP",
+     "B082X271FC"
+    ],
+    "graph_only": [
+     "B082G656BK",
+     "B083DL9WTK",
+     "B07Y81P6GL",
+     "B081NG6661",
+     "B085SV9B13"
+    ]
+   },
+   "contributions": [
+    {
+     "product": "B07KXZ6CPT",
+     "rank": 2,
+     "margin": 2.1967055797576904,
+     "activity": 1.5522584915161133,
+     "graph": 0.6444471478462219
+    },
+    {
+     "product": "B0839CMX9X",
+     "rank": 6,
+     "margin": 1.9737987518310547,
+     "activity": 1.6865895986557007,
+     "graph": 0.2872091829776764
+    },
+    {
+     "product": "B083V3FVHP",
+     "rank": 11,
+     "margin": 1.8454934358596802,
+     "activity": 1.789575457572937,
+     "graph": 0.055917978286743164
+    },
+    {
+     "product": "B07DNWPGX4",
+     "rank": 12,
+     "margin": 1.8399643898010254,
+     "activity": 1.4746860265731812,
+     "graph": 0.3652783930301666
+    },
+    {
+     "product": "B07Z8ZWQYV",
+     "rank": 13,
+     "margin": 1.8191205263137817,
+     "activity": 1.3508799076080322,
+     "graph": 0.4682406485080719
+    }
+   ]
+  }
+ ],
+ "results": {
+  "pairwise": {
+   "campaigns": 390,
+   "captured": 11,
+   "missed": 379,
+   "median_lead": 2,
+   "alerts": 165
+  },
+  "pointwise": {
+   "campaigns": 390,
+   "captured": 12,
+   "missed": 378,
+   "median_lead": 3.0,
+   "alerts": 165
+  },
+  "boosted": {
+   "campaigns": 390,
+   "captured": 12,
+   "missed": 378,
+   "median_lead": 2.5,
+   "alerts": 165
+  },
+  "volume": {
+   "campaigns": 390,
+   "captured": 7,
+   "missed": 383,
+   "median_lead": 3,
+   "alerts": 165
+  },
+  "overlap": {
+   "campaigns": 390,
+   "captured": 5,
+   "missed": 385,
+   "median_lead": 6,
+   "alerts": 165
+  },
+  "fusion": {
+   "campaigns": 390,
+   "captured": 10,
+   "missed": 380,
+   "median_lead": 3.5,
+   "alerts": 165
+  },
+  "tgat": {
+   "campaigns": 390,
+   "captured": 4,
+   "missed": 386,
+   "median_lead": 2.5,
+   "alerts": 165
+  },
+  "two_branch": {
+   "campaigns": 390,
+   "captured": 13,
+   "missed": 377,
+   "median_lead": 4,
+   "alerts": 165
+  },
+  "activity_only": {
+   "campaigns": 390,
+   "captured": 14,
+   "missed": 376,
+   "median_lead": 2.5,
+   "alerts": 165
+  },
+  "graph_only": {
+   "campaigns": 390,
+   "captured": 10,
+   "missed": 380,
+   "median_lead": 3.0,
+   "alerts": 165
+  }
+ },
+ "folds": [
+  {
+   "first": "2020-03-16",
+   "last": "2020-03-22",
+   "trained_through": "2020-03-08",
+   "rows": 18216,
+   "positives": 85
+  },
+  {
+   "first": "2020-03-23",
+   "last": "2020-03-29",
+   "trained_through": "2020-03-15",
+   "rows": 34488,
+   "positives": 237
+  },
+  {
+   "first": "2020-03-30",
+   "last": "2020-04-05",
+   "trained_through": "2020-03-22",
+   "rows": 50676,
+   "positives": 487
+  },
+  {
+   "first": "2020-04-06",
+   "last": "2020-04-17",
+   "trained_through": "2020-03-29",
+   "rows": 66671,
+   "positives": 850
+  }
+ ],
+ "eligible": 310,
+ "reference_digest": "5c041a2bd237c156bb09dab538eea9820d34f4b5b894ef74ce7dfaf4d3afd82a",
+ "uncertainty": {
+  "reference": "volume",
+  "replicates": 2000,
+  "seed": 1409,
+  "block_length": 7,
+  "recruitment_days": 39,
+  "nonempty_replicates": 2000,
+  "campaigns": 390,
+  "full_window_campaigns": 312,
+  "methods": {
+   "pairwise": {
+    "both": 1,
+    "method_only": 10,
+    "volume_only": 6,
+    "difference_pp": 1.0256410256410255,
+    "interval_pp": [
+     -0.531986005233815,
+     2.6012574281510994
+    ],
+    "full_window_hits": 9
+   },
+   "pointwise": {
+    "both": 0,
+    "method_only": 12,
+    "volume_only": 7,
+    "difference_pp": 1.2820512820512822,
+    "interval_pp": [
+     -0.31753663003663,
+     2.898550724637681
+    ],
+    "full_window_hits": 10
+   },
+   "boosted": {
+    "both": 2,
+    "method_only": 10,
+    "volume_only": 5,
+    "difference_pp": 1.2820512820512822,
+    "interval_pp": [
+     -0.8000534759358289,
+     3.3564474972035754
+    ],
+    "full_window_hits": 11
+   },
+   "volume": {
+    "both": 7,
+    "method_only": 0,
+    "volume_only": 0,
+    "difference_pp": 0.0,
+    "interval_pp": [
+     0.0,
+     0.0
+    ],
+    "full_window_hits": 7
+   },
+   "overlap": {
+    "both": 0,
+    "method_only": 5,
+    "volume_only": 7,
+    "difference_pp": -0.5128205128205128,
+    "interval_pp": [
+     -2.112713277551142,
+     1.000125628140703
+    ],
+    "full_window_hits": 5
+   },
+   "fusion": {
+    "both": 0,
+    "method_only": 10,
+    "volume_only": 7,
+    "difference_pp": 0.7692307692307693,
+    "interval_pp": [
+     -0.29673590504451036,
+     2.0050304845207574
+    ],
+    "full_window_hits": 10
+   },
+   "tgat": {
+    "both": 0,
+    "method_only": 4,
+    "volume_only": 7,
+    "difference_pp": -0.7692307692307693,
+    "interval_pp": [
+     -2.515802480870681,
+     1.666806020066889
+    ],
+    "full_window_hits": 4
+   },
+   "two_branch": {
+    "both": 1,
+    "method_only": 12,
+    "volume_only": 6,
+    "difference_pp": 1.5384615384615385,
+    "interval_pp": [
+     -0.7318875405502824,
+     4.71705070406857
+    ],
+    "full_window_hits": 12
+   },
+   "activity_only": {
+    "both": 1,
+    "method_only": 13,
+    "volume_only": 6,
+    "difference_pp": 1.794871794871795,
+    "interval_pp": [
+     -0.25193711721157414,
+     4.03741357084261
+    ],
+    "full_window_hits": 13
+   },
+   "graph_only": {
+    "both": 0,
+    "method_only": 10,
+    "volume_only": 7,
+    "difference_pp": 0.7692307692307693,
+    "interval_pp": [
+     -0.8968945517037674,
+     2.6706231454005933
+    ],
+    "full_window_hits": 9
+   }
+  }
+ }
+}
