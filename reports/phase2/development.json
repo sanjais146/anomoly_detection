@@ -453,6 +453,13 @@
      "B07HG456JN",
      "B08353DNT3"
     ],
+    "muted_graph": [
+     "B07QKCH86F",
+     "B082YYTJXW",
+     "B07WVWFJFM",
+     "B083P2TTDL",
+     "B07TC3JFJB"
+    ],
     "activity_only": [
      "B082YYTJXW",
      "B07VRLMVY2",
@@ -564,6 +571,13 @@
      "B084FDPJG6",
      "B082YYTJXW",
      "B083DR7XFB"
+    ],
+    "muted_graph": [
+     "B07RQXQNGN",
+     "B07VRLMVY2",
+     "B0836T7F6Y",
+     "B083J36134",
+     "B07XCMGHWK"
     ],
     "activity_only": [
      "B07RQXQNGN",
@@ -677,6 +691,13 @@
      "B07SQYCQL4",
      "B083TL8RPJ"
     ],
+    "muted_graph": [
+     "B07HG456JN",
+     "B082X185SF",
+     "B083KB1WSP",
+     "B08572LXLQ",
+     "B01FWTBX4U"
+    ],
     "activity_only": [
      "B083JT72XG",
      "B083KB1WSP",
@@ -788,6 +809,13 @@
      "B07TS4NZT7",
      "B07NQPZN7F",
      "B0828Q2J4B"
+    ],
+    "muted_graph": [
+     "B083JT72XG",
+     "B07SJWB7SF",
+     "B07WW339NR",
+     "B07SLR4SKQ",
+     "B082WSQXDM"
     ],
     "activity_only": [
      "B07SJWB7SF",
@@ -901,6 +929,13 @@
      "B019HZDY4M",
      "B07PNG986F"
     ],
+    "muted_graph": [
+     "B07TS4NZT7",
+     "B085KYX2L5",
+     "B085VWWQV3",
+     "B07L3TSB2L",
+     "B07TJY3TPX"
+    ],
     "activity_only": [
      "B085KYX2L5",
      "B085VWWQV3",
@@ -1012,6 +1047,13 @@
      "B07ZP1Z5LW",
      "B083NT36M2",
      "B07Y1VYMHH"
+    ],
+    "muted_graph": [
+     "B083TL8RPJ",
+     "B084MJHV34",
+     "B07RJT3TK1",
+     "B084X7F8R5",
+     "B07GZRPNS6"
     ],
     "activity_only": [
      "B083TL8RPJ",
@@ -1125,6 +1167,13 @@
      "B07P17XB12",
      "B07FCNYND8"
     ],
+    "muted_graph": [
+     "B07JVH4CQ2",
+     "B07Y26BQDC",
+     "B083BKJF5P",
+     "B00CXAEX5I",
+     "B0828G3PJB"
+    ],
     "activity_only": [
      "B07JVH4CQ2",
      "B00CXAEX5I",
@@ -1236,6 +1285,13 @@
      "B083JXVH8S",
      "B07W4YMVQJ",
      "B083WK6L17"
+    ],
+    "muted_graph": [
+     "B084TGMTCQ",
+     "B07YWRR2S5",
+     "B07RQ44ZTX",
+     "B083FQR6B8",
+     "B083TFPP2M"
     ],
     "activity_only": [
      "B083TFPP2M",
@@ -1349,6 +1405,13 @@
      "B073HBKS4W",
      "B07WHGCT5Q"
     ],
+    "muted_graph": [
+     "B07QVXT98X",
+     "B07C25P924",
+     "B07QPS3WY9",
+     "B07YXRXX86",
+     "B07ZP1Z5LW"
+    ],
     "activity_only": [
      "B07QVXT98X",
      "B07C25P924",
@@ -1460,6 +1523,13 @@
      "B07ZGDX4LS",
      "B07DKVZD3H",
      "B07MVTCW4B"
+    ],
+    "muted_graph": [
+     "B015TJ56EG",
+     "B0789L3WVQ",
+     "B07HMPV2J7",
+     "B07ZNDCF8W",
+     "B07S7YKNG8"
     ],
     "activity_only": [
      "B07ZNDCF8W",
@@ -1573,6 +1643,13 @@
      "B07RZ44W7X",
      "B07YXPJ42S"
     ],
+    "muted_graph": [
+     "B07DKVZD3H",
+     "B07WPBD5PQ",
+     "B082Y5JYQQ",
+     "B0811YRCHJ",
+     "B08546GWF4"
+    ],
     "activity_only": [
      "B07DKVZD3H",
      "B082Y5JYQQ",
@@ -1684,6 +1761,13 @@
      "B07ZVFHHJY",
      "B0854GVJBQ",
      "B07YKLSPC7"
+    ],
+    "muted_graph": [
+     "B07WYYWDTW",
+     "B0836QMWFM",
+     "B07QNHQ6Y4",
+     "B07Z8MS3GG",
+     "B08395B6RB"
     ],
     "activity_only": [
      "B07WYYWDTW",
@@ -1797,6 +1881,13 @@
      "B07WYYWDTW",
      "B081SK57DP"
     ],
+    "muted_graph": [
+     "B08111WW8Z",
+     "B07Z218KGM",
+     "B073HBKS4W",
+     "B07ZF4TYDD",
+     "B07ZGDX4LS"
+    ],
     "activity_only": [
      "B082YZLNVD",
      "B08111WW8Z",
@@ -1908,6 +1999,13 @@
      "B07TF8N6GH",
      "B07XCNXY4N",
      "B07Z6BGJS5"
+    ],
+    "muted_graph": [
+     "B082YYTJXW",
+     "B08572LXLQ",
+     "B07R7KKWVH",
+     "B082PPNWZN",
+     "B082X271FC"
     ],
     "activity_only": [
      "B082YYTJXW",
@@ -2021,6 +2119,13 @@
      "B084P9RXC6",
      "B07ZQ1YY7P"
     ],
+    "muted_graph": [
+     "B085PYNY1Z",
+     "B07T3D3TQR",
+     "B01LXYE46U",
+     "B0819JXL7X",
+     "B08214JF34"
+    ],
     "activity_only": [
      "B081JWR53P",
      "B0859Y883G",
@@ -2132,6 +2237,13 @@
      "B07TJY3TPX",
      "B07YZHPHLD",
      "B07MH4YCHZ"
+    ],
+    "muted_graph": [
+     "B01LWO7M8E",
+     "B084JQ67MM",
+     "B005IG2FTU",
+     "B07W4Q9SZX",
+     "B07JVHLQ3C"
     ],
     "activity_only": [
      "B07Y18V991",
@@ -2245,6 +2357,13 @@
      "B07YW3NSW8",
      "B082DZSF5W"
     ],
+    "muted_graph": [
+     "B081YQYVS3",
+     "B083LN47G5",
+     "B07TX4WWJF",
+     "B083M7HJTR",
+     "B082SPXD5Z"
+    ],
     "activity_only": [
      "B07XG6HQT3",
      "B08139F9HH",
@@ -2356,6 +2475,13 @@
      "B07ZLW8ST3",
      "B07TXFS13R",
      "B083Q2P9KH"
+    ],
+    "muted_graph": [
+     "B07QW5QDHB",
+     "B07QMKJYR4",
+     "B07GB6BC52",
+     "B07236HSVW",
+     "B07RYK4SJT"
     ],
     "activity_only": [
      "B006RQ8UNA",
@@ -2469,6 +2595,13 @@
      "B07QVXT98X",
      "B006RQ8UNA"
     ],
+    "muted_graph": [
+     "B07P4CRR3V",
+     "B085ZJS3K2",
+     "B07N2MW3H8",
+     "B07MZHKSHS",
+     "B081NGLX6G"
+    ],
     "activity_only": [
      "B081V8788F",
      "B085TKWZR6",
@@ -2580,6 +2713,13 @@
      "B083P2TTDL",
      "B081SPFH53",
      "B08225G6FB"
+    ],
+    "muted_graph": [
+     "B082KBBF9Q",
+     "B082WBDLQR",
+     "B07BQH4SVM",
+     "B07ZVM9FBH",
+     "B082WVFLSW"
     ],
     "activity_only": [
      "B07PG6X3C4",
@@ -2693,6 +2833,13 @@
      "B07WD9RG5D",
      "B0834TBVQH"
     ],
+    "muted_graph": [
+     "B07RX3JWSB",
+     "B083V2XVX2",
+     "B01967FCF0",
+     "B07ZF4KXK1",
+     "B07Q9KF5PH"
+    ],
     "activity_only": [
      "B07DDDLSRL",
      "B07KXFBTSM",
@@ -2804,6 +2951,13 @@
      "B085FS84CX",
      "B07QK4ZPS6",
      "B083DFWPBY"
+    ],
+    "muted_graph": [
+     "B085DLTPQQ",
+     "B07VR45Y4N",
+     "B085FS84CX",
+     "B00JH2P8BS",
+     "B085SV9B13"
     ],
     "activity_only": [
      "B083M7HJTR",
@@ -2917,6 +3071,13 @@
      "B082CZZ1TM",
      "B07T8424W6"
     ],
+    "muted_graph": [
+     "B00B2YAD46",
+     "B085DZDQ6F",
+     "B07JMNFM2J",
+     "B07V7CRTTR",
+     "B085HLN497"
+    ],
     "activity_only": [
      "B07JR4YPLG",
      "B07MVTCW4B",
@@ -3028,6 +3189,13 @@
      "B08546GWF4",
      "B07T59SVVS",
      "B08121CC2G"
+    ],
+    "muted_graph": [
+     "B0859WJN8L",
+     "B07PMH3393",
+     "B07Y8CGVR4",
+     "B083DFWPBY",
+     "B084FDVBJB"
     ],
     "activity_only": [
      "B07RYQ2DD7",
@@ -3141,6 +3309,13 @@
      "B081C2SS98",
      "B07XX3R1ZF"
     ],
+    "muted_graph": [
+     "B081C2SS98",
+     "B083HHLQQY",
+     "B083BDDY85",
+     "B085RTJ8VJ",
+     "B082RHQG1K"
+    ],
     "activity_only": [
      "B08395B6RB",
      "B083BC2VWW",
@@ -3252,6 +3427,13 @@
      "B07YDH4PHL",
      "B084MH41S6",
      "B07PMZV12M"
+    ],
+    "muted_graph": [
+     "B0863T92QR",
+     "B084P98MT9",
+     "B07T2YLV5T",
+     "B07V1MKD8S",
+     "B07WTPCVH2"
     ],
     "activity_only": [
      "B082SD8WP4",
@@ -3365,6 +3547,13 @@
      "B082NXWCMW",
      "B07KXFBTSM"
     ],
+    "muted_graph": [
+     "B07VC83MX1",
+     "B083XYXFV6",
+     "B0863NBY2V",
+     "B07PV9JGKQ",
+     "B07N6GZZVS"
+    ],
     "activity_only": [
      "B0836QMWFM",
      "B081Q2FSR8",
@@ -3476,6 +3665,13 @@
      "B083QF3YR4",
      "B07ZK5QWT6",
      "B07PB98CZ8"
+    ],
+    "muted_graph": [
+     "B07DR9BT5G",
+     "B07XRGNGPF",
+     "B082M1KR67",
+     "B07ZYG7T9Q",
+     "B083WDPP6K"
     ],
     "activity_only": [
      "B0833ZCKPQ",
@@ -3589,6 +3785,13 @@
      "B07VLG7LRV",
      "B082KFVZLK"
     ],
+    "muted_graph": [
+     "B00004OCJQ",
+     "B0836QVLD3",
+     "B07R3CPJR9",
+     "B0827LDCBN",
+     "B001B4X7KE"
+    ],
     "activity_only": [
      "B07NTRN8WG",
      "B07WTPCVH2",
@@ -3700,6 +3903,13 @@
      "B083J89VQH",
      "B0859Y883G",
      "B081NG6661"
+    ],
+    "muted_graph": [
+     "B07ZHYRN86",
+     "B00N4KJZUO",
+     "B085ZMGNNM",
+     "B07TNS3D4X",
+     "B083C11G1K"
     ],
     "activity_only": [
      "B07ZKS153H",
@@ -3813,6 +4023,13 @@
      "B07ZDJ7YRZ",
      "B07YFSLSBX"
     ],
+    "muted_graph": [
+     "B01ICAU41E",
+     "B086154BBN",
+     "B07HHXDT1N",
+     "B082CXYD36",
+     "B07MSFS3P5"
+    ],
     "activity_only": [
      "B081CM6B5F",
      "B07XCCCFRF",
@@ -3924,6 +4141,13 @@
      "B082YCTHK1",
      "B07L4L5KQH",
      "B083FY4ZDB"
+    ],
+    "muted_graph": [
+     "B07PY8ZMVK",
+     "B07TP6SCWR",
+     "B0856TTXS1",
+     "B0007MHD2Y",
+     "B01N1ZKZE4"
     ],
     "activity_only": [
      "B07XP1MN29",
@@ -4037,6 +4261,13 @@
      "B07DNWPGX4",
      "B07Z8ZWQYV"
     ],
+    "muted_graph": [
+     "B071LJP9KS",
+     "B07TVBWNJ2",
+     "B07D278QQC",
+     "B085ZRJFQ8",
+     "B083V3FVHP"
+    ],
     "activity_only": [
      "B07YWRR2S5",
      "B0863NBY2V",
@@ -4146,6 +4377,13 @@
    "captured": 13,
    "missed": 377,
    "median_lead": 4,
+   "alerts": 165
+  },
+  "muted_graph": {
+   "campaigns": 390,
+   "captured": 9,
+   "missed": 381,
+   "median_lead": 3,
    "alerts": 165
   },
   "activity_only": {
@@ -4292,6 +4530,17 @@
      4.71705070406857
     ],
     "full_window_hits": 12
+   },
+   "muted_graph": {
+    "both": 0,
+    "method_only": 9,
+    "volume_only": 7,
+    "difference_pp": 0.5128205128205128,
+    "interval_pp": [
+     -0.6578947368421053,
+     1.9050880626223072
+    ],
+    "full_window_hits": 8
    },
    "activity_only": {
     "both": 1,

@@ -12,7 +12,7 @@ SOURCE = ROOT/"frontend/phase1/rolling-forecast.json"
 OUTPUT = ROOT/"frontend/phase1/rolling-uncertainty.json"
 
 
-def summarize(report, seed=1409, replicates=2000):
+def summarize(report, seed=1409, replicates=2000, reference="volume"):
     to_day = lambda s: date.fromisoformat(s).toordinal()
     posts = {p:to_day(stamp) for p,stamp in report["outcomes"].items()}
     start,end = to_day(report["start"]),to_day(report["end"])
@@ -37,8 +37,9 @@ def summarize(report, seed=1409, replicates=2000):
     denominators = post_counts[indices].sum(axis=1)
     nonempty = denominators>0
     full = {p for p,d in posts.items() if start <= d-7 and d-1 <= end}
-    ref = hits["volume"].keys()
+    ref = hits[reference].keys()
     stats = {}
+    reference_only_key = "volume_only" if reference == "volume" else "reference_only"
     for m,matches in hits.items():
         if len(matches)!=report["results"][m]["captured"]:
             raise ValueError("Saved outcomes and issued alerts disagree")
@@ -49,11 +50,12 @@ def summarize(report, seed=1409, replicates=2000):
         for p in ref-chosen:
             diffs[posts[p]-calendar[0]]-=1
         gains = 100*diffs[indices[nonempty]].sum(axis=1)/denominators[nonempty]
-        stats[m] = dict(both=len(chosen&ref),method_only=len(chosen-ref),volume_only=len(ref-chosen),
+        stats[m] = dict(both=len(chosen&ref),method_only=len(chosen-ref),
+                        **{reference_only_key:len(ref-chosen)},
                         difference_pp=100*(len(chosen)-len(ref))/len(posts),
                         interval_pp=np.quantile(gains,[.025,.975]).tolist(),
                         full_window_hits=len(chosen & full))
-    return dict(reference="volume",replicates=replicates,seed=seed,block_length=block_length,
+    return dict(reference=reference,replicates=replicates,seed=seed,block_length=block_length,
                 recruitment_days=n,nonempty_replicates=int(nonempty.sum()),
                 campaigns=len(posts),full_window_campaigns=len(full),methods=stats)
 

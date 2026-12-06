@@ -3,9 +3,11 @@ from datetime import date
 from html import escape
 import json
 from phase1.prepare import ROOT
+from phase2.comparison import render_comparison
 
 OUT = ROOT / "reports/phase2"
 NAMES = {"two_branch":"Activity + reviewer graph", "activity_only":"Activity only",
+         "muted_graph":"Combined weights, graph score muted",
          "graph_only":"Reviewer graph only", "pairwise":"Phase 1 pairwise logistic",
          "pointwise":"Phase 1 pointwise logistic", "boosted":"Phase 1 boosted trees",
          "volume":"Review volume", "overlap":"Adjusted overlap", "fusion":"Equal-weight fusion",
@@ -44,6 +46,7 @@ def render(report):
 <main><h1>Phase 2 campaign forecasts</h1><p>Amazon development replay, March 16 to April 17, 2020. Each detector could investigate five products per day. An alert earns credit if recruitment was documented one to seven days later.</p>
 <h2>Performance at equal workload</h2><p>390 documented campaigns, including 80 without an eligible forecast opportunity. Lead time is the median among captures. The last column shows the capture-rate difference from volume in percentage points with its paired 95% block interval.</p>
 <div class="scroll"><table><thead><tr><th>Detector</th><th>Captured</th><th>Missed</th><th>Lead (days)</th><th>Difference [95% interval]</th></tr></thead><tbody>"""+"".join(result)+"""</tbody></table></div>
+"""+render_comparison(report)+"""
 <h2>Inspect the combined model's queue</h2><p>Open a decision date to see the five selected products in slot order. The two learned branch outputs sum to the ranking margin before rounding. A seven-day cooldown can move a lower-ranked product into the queue. Scores describe the model's ranking, and do not measure seller intent.</p>"""+ "".join(day_panel(d) for d in report["days"])+"</main></html>"
 
 

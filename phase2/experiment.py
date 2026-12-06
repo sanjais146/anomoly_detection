@@ -89,7 +89,7 @@ def run(archive):
     days = range(START, BLOCKS[-1][-1] + 1)
     data = {d: daily_inputs(d, [row for k in range(d-27, d+1) for row in daily_events[k]])
             for d in days}
-    last = {name: {} for name in VARIANTS}
+    last = {name: {} for name in (*VARIANTS, "muted_graph")}
     alerts = defaultdict(list)
     records, folds = [], []
     for block in BLOCKS:
@@ -126,6 +126,9 @@ def run(archive):
                     selected = allocate(d, products, order_products(d,products,scores), last[name])
                     queues[name] = [products[i] for i,_ in selected]
                     if name == "two_branch":
+                        muted_order = order_products(d, products, terms["activity"].numpy())
+                        muted = allocate(d, products, muted_order, last["muted_graph"])
+                        queues["muted_graph"] = [products[i] for i, _ in muted]
                         contributions = [dict(product=products[i],rank=rank,margin=float(scores[i]),
                                               **{k:float(v[i]) for k,v in terms.items()})
                                          for i,rank in selected]
