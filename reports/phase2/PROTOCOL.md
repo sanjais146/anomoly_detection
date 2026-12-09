@@ -5,3 +5,9 @@ Use the checksum-verified Amazon campaign archive. Reuse Phase 1's March 16-Apri
 Train a small additive two-branch neural ranker. One branch encodes recent activity and rating history. The other encodes a product's two-hop reviewer neighborhood, including overlap, reviewer breadth and timing of linked reviews. Each branch outputs a signed scalar. Fit the full network jointly using class-balanced binary cross-entropy on product-days. Train separate activity-only and graph-only networks on the same folds. Fix seed 13, hidden width 12, six epochs, Adam at 0.003 and batch size 1024 before inspecting results. No outcome-driven model selection.
 
 Use unique campaigns warned about one to seven days in advance as the primary outcome. Compare all seven archived queues and the two ablations, holding workload fixed. Report misses, conditional median lead and paired calendar-block uncertainty against volume. April has been explored. Leave May sealed for a separately approved validation protocol.
+
+## Phase 2 ranking extension
+
+Before evaluating the extension, fix two policies combining the independently fitted activity and combined models. Reciprocal-rank fusion adds 1/(10 + rank) from each full daily ranking. Balanced interleaving alternates nominations, starting with the activity model and skipping duplicates. Both use their own seven-day cooldown and five slots. Compare against 14 captures from activity alone across the existing 33 development dates. Report both outcomes, block uncertainty against activity, and median lead among captures. These dates are exploratory. Keep May reserved.
+
+Also measure median wall time for 15 repeated closing-day requests in one CPU process after one warm-up. Cache only the historical feature matrix and alert history for the packaged date. Every request still runs the model and allocates its queue. Check that rankings and scores agree with the archived results.
