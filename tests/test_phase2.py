@@ -128,10 +128,22 @@ def test_live_consensus_replays_its_own_archived_cooldown():
     from app.main import app
     client = TestClient(app)
     ledger = client.get("/phase1/phase2/development").json()
-    for method in ("interleaved", "reciprocal"):
+    for method in ("interleaved", "reciprocal", "tree_cycle", "daily_tree"):
         endpoint = f"/phase1/phase2/closing-replay?policy={method}"
         first = client.post(endpoint)
         first.raise_for_status()
         assert first.json() == client.post(endpoint).json()
         assert [r["product"] for r in first.json()["queue"]] == ledger["days"][-1]["queues"][method]
     assert client.post("/phase1/phase2/closing-replay?policy=unknown").status_code == 422
+
+def test_boosted_pairs_share_dates_and_balance_repeated_positive_products():
+    from phase2.boosted_rank import training_pairs
+    products = ["positive", "other", "background"]
+    data = {day:(products,np.zeros((3,14))) for day in [1,2]}
+    labels = np.array([1,1,0,1,0,0], dtype=bool)
+    pairs,weights = training_pairs(data,[1,2],labels)
+    mass = {"positive":0., "other":0.}
+    for (winner,loser),weight in zip(pairs, weights, strict=True):
+        assert winner//3 == loser//3 and labels[winner] and not labels[loser]
+        mass[products[winner%3]] += weight
+    assert np.isclose(mass["positive"],mass["other"])

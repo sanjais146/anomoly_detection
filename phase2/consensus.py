@@ -9,13 +9,17 @@ def consensus_orders(day, products, activity, combined):
     reciprocal = np.zeros(n)
     for order in (activity, combined):
         reciprocal[order] += 1 / (10 + ranks)
-    # Each model nominates its highest remaining product when it gets a turn.
-    streams = (iter(activity), iter(combined))
-    selected = set()
-    interleaved = []
-    for turn in range(n):
-        candidate = next(i for i in streams[turn % 2] if i not in selected)
-        selected.add(candidate)
-        interleaved.append(candidate)
     return {"reciprocal":order_products(day, products, reciprocal),
-            "interleaved":interleaved}
+            "interleaved":nominate((activity,combined),(0,1))}
+
+
+def nominate(orders, cycle):
+    """Take the highest still-unused product from each scheduled nominator."""
+    streams = [iter(order) for order in orders]
+    used, result = set(), []
+    for turn in range(len(orders[0])):
+        stream = streams[cycle[turn % len(cycle)]]
+        candidate = next(i for i in stream if i not in used)
+        used.add(candidate)
+        result.append(candidate)
+    return result

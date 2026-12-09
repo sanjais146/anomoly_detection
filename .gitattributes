@@ -1,2 +1,3 @@
 *.cbm filter=lfs diff=lfs merge=lfs -text
 data/phase1/*.csv text eol=lf
+reports/phase2/daily-ranker.cbm -filter -diff -merge -text

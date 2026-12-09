@@ -1,6 +1,7 @@
 "use strict";
 (() => {
     const labels = {
+        tree_cycle:"Phase 2 � Three-model nominations", daily_tree:"Phase 2 � Within-day boosted ranker",
         interleaved:"Phase 2 · Alternating nominations", reciprocal:"Phase 2 · Reciprocal-rank fusion",
         pointwise:"Phase 1 · Pointwise logistic", boosted:"Phase 1 · Boosted trees",
         pairwise:"Phase 1 · Pairwise logistic", volume:"Phase 1 · Volume", tgat:"Phase 1 · TGAT",

@@ -15,7 +15,8 @@ from pydantic import BaseModel, Field, StringConstraints
 from phase1.prepare import EPOCH, ROOT
 from phase1.early_warning import order_products
 from phase1.rolling_forecast import allocate
-from phase2.consensus import consensus_orders
+from phase2.consensus import consensus_orders, nominate
+from catboost import CatBoostRanker
 from phase2.experiment import ACTIVITY, GRAPH, OUT, Ranker, daily_inputs
 
 router = APIRouter(prefix="/phase2", tags=["Phase 2"])
@@ -79,7 +80,7 @@ def prepare_day(batch: Batch):
     return PreparedDay(batch.as_of,len(rows),products,values,prior)
 
 
-Policy = Literal["two_branch", "interleaved", "reciprocal"]
+Policy = Literal["two_branch", "interleaved", "reciprocal", "daily_tree", "tree_cycle"]
 
 
 @lru_cache(maxsize=1)
@@ -87,6 +88,13 @@ def activity_model():
     model = Ranker(("activity",))
     model.load_state_dict(torch.load(OUT/"activity-only.pt", map_location="cpu", weights_only=True))
     return model.eval()
+
+
+@lru_cache(maxsize=1)
+def daily_ranker():
+    model = CatBoostRanker()
+    model.load_model(str(OUT/"daily-ranker.cbm"))
+    return model
 
 
 def score_day(prepared: PreparedDay, policy: Policy = "two_branch"):
@@ -104,11 +112,17 @@ def score_day(prepared: PreparedDay, policy: Policy = "two_branch"):
         scores = (terms["activity"]+terms["graph"]).numpy()
     combined_order = order_products(day,products,scores)
     order = combined_order
-    if policy != "two_branch":
+    if policy in ("daily_tree","tree_cycle"):
+        tree_order = order_products(day, products, daily_ranker().predict(values,thread_count=1))
+        order = tree_order
+    if policy in ("interleaved","reciprocal","tree_cycle"):
         with torch.inference_mode():
             activity_scores = activity_model()(torch.from_numpy(scaled)).numpy()
         activity_order = order_products(day, products, activity_scores)
-        order = consensus_orders(day,products,activity_order,combined_order)[policy]
+        if policy == "tree_cycle":
+            order = nominate((activity_order,combined_order,tree_order),(0,1,0,1,2))
+        else:
+            order = consensus_orders(day,products,activity_order,combined_order)[policy]
     chosen = allocate(day, products, order, prepared.prior.copy())
     result["queue"] = [dict(slot=slot, product=products[i], rank=rank, score=float(scores[i]),
                             activity=float(terms["activity"][i]), graph=float(terms["graph"][i]))
@@ -140,7 +154,7 @@ def closing_replay(policy: Policy = "two_branch"):
     return score_day(prepared, policy)
 
 
-@lru_cache(maxsize=2)
+@lru_cache(maxsize=4)
 def closing_prior(policy: Policy):
     report = json.loads((OUT/"development.json").read_text())
     return {p:(date.fromisoformat(row["day"])-EPOCH).days for row in report["days"][:-1]

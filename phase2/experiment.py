@@ -8,7 +8,8 @@ import numpy as np
 import torch
 from torch import nn
 
-from phase2.consensus import consensus_orders
+from phase2.consensus import consensus_orders, nominate
+from phase2.boosted_rank import fit_ranker
 from phase1.campaign import START, Window, iso, read_archive
 from phase1.early_warning import snapshot, lead, metrics, order_products
 from phase1.forecast_api import candidate_index
@@ -90,7 +91,7 @@ def run(archive):
     days = range(START, BLOCKS[-1][-1] + 1)
     data = {d: daily_inputs(d, [row for k in range(d-27, d+1) for row in daily_events[k]])
             for d in days}
-    last = {name: {} for name in (*VARIANTS, "muted_graph", "reciprocal", "interleaved")}
+    last = {name: {} for name in (*VARIANTS, "muted_graph", "reciprocal", "interleaved", "daily_tree", "tree_cycle")}
     alerts = defaultdict(list)
     records, folds = [], []
     for block in BLOCKS:
@@ -106,6 +107,7 @@ def run(archive):
         known = {p: stamp for p, stamp in posts.items() if stamp < block[0]}
         y = torch.tensor([bool(lead(d,p,known)) for d in training for p in data[d][0]],
                          dtype=torch.float32)
+        ranker = fit_ranker(data,training,raw,y.numpy().astype(bool))
         x = transform(raw)
         models = {name: fit(x, y, branches) for name, branches in VARIANTS.items()}
         folds.append(dict(first=iso(block[0]), last=iso(block[-1]), trained_through=iso(training[-1]),
@@ -135,7 +137,11 @@ def run(archive):
                         contributions = [dict(product=products[i],rank=rank,margin=float(scores[i]),
                                               **{k:float(v[i]) for k,v in terms.items()})
                                          for i,rank in selected]
-            for name, order in consensus_orders(d, products, orders["activity_only"], orders["two_branch"]).items():
+            policies = consensus_orders(d, products, orders["activity_only"], orders["two_branch"])
+            policies["daily_tree"] = order_products(d, products, ranker.predict(values,thread_count=1))
+            policies["tree_cycle"] = nominate((orders["activity_only"], orders["two_branch"], policies["daily_tree"]),
+                                             (0,1,0,1,2))
+            for name, order in policies.items():
                 selected = allocate(d,products,order,last[name])
                 queues[name] = [products[i] for i,_ in selected]
             for name,queue in queues.items():
@@ -155,6 +161,7 @@ def run(archive):
                     median=torch.tensor(median), mean=torch.tensor(mean),scale=torch.tensor(scale),
                     trained_through=folds[-1]["trained_through"]), OUT/"two-branch.pt")
     torch.save(models["activity_only"].state_dict(), OUT/"activity-only.pt")
+    ranker.save_model(str(OUT/"daily-ranker.cbm"))
     return report
 
 
