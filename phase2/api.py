@@ -1,4 +1,5 @@
 """Serve the final Phase 2 checkpoint on caller-supplied Amazon review batches."""
+import joblib
 import gzip
 import json
 from dataclasses import dataclass, replace
@@ -15,6 +16,7 @@ from pydantic import BaseModel, Field, StringConstraints
 from phase1.prepare import EPOCH, ROOT
 from phase1.early_warning import order_products, product_ties
 from phase1.rolling_forecast import allocate
+from phase2.decision_metrics import SCHEDULES
 from phase2.consensus import consensus_orders, nominations, eligible_nominations
 from catboost import CatBoostRanker
 from phase2.experiment import ACTIVITY, GRAPH, OUT, Ranker, daily_inputs
@@ -81,7 +83,7 @@ def prepare_day(batch: Batch):
     return PreparedDay(batch.as_of,len(rows),product_ties(day, products),products,values,prior)
 
 
-Policy = Literal["two_branch", "interleaved", "reciprocal", "daily_tree", "tree_cycle", "eligible_cycle"]
+Policy = Literal["two_branch", "interleaved", "reciprocal", "daily_tree", "tree_cycle", "eligible_cycle", "adaptive_cycle", "tree_first", "balanced_cycle", "density", "density_cycle"]
 
 
 @lru_cache(maxsize=1)
@@ -96,6 +98,11 @@ def daily_ranker():
     model = CatBoostRanker()
     model.load_model(str(OUT/"daily-ranker.cbm"))
     return model
+
+
+@lru_cache(maxsize=1)
+def density_model():
+    return joblib.load(OUT/"density.joblib")
 
 
 def score_day(prepared: PreparedDay, policy: Policy = "two_branch"):
@@ -113,15 +120,22 @@ def score_day(prepared: PreparedDay, policy: Policy = "two_branch"):
         scores = (terms["activity"]+terms["graph"]).numpy()
     combined_order = order_products(day,products,scores,prepared.ties)
     order = combined_order
-    if policy in ("daily_tree","tree_cycle","eligible_cycle"):
+    schedule = final_schedule() if policy == "adaptive_cycle" else policy
+    if schedule in ("density","density_cycle"):
+        density_order = order_products(day,products,density_model().score(scaled),prepared.ties)
+        order = density_order
+    if schedule in (*SCHEDULES,"daily_tree","eligible_cycle","density_cycle"):
         tree_order = order_products(day, products, daily_ranker().predict(values,thread_count=1),prepared.ties)
         order = tree_order
-    if policy in ("interleaved","reciprocal","tree_cycle","eligible_cycle"):
+    if schedule in (*SCHEDULES,"interleaved","reciprocal","eligible_cycle","density_cycle"):
         with torch.inference_mode():
             activity_scores = activity_model()(torch.from_numpy(scaled)).numpy()
         activity_order = order_products(day, products, activity_scores,prepared.ties)
-        if policy in ("tree_cycle","eligible_cycle"):
-            order = nominations((activity_order,combined_order,tree_order),(0,1,0,1,2))
+        if schedule == "density_cycle":
+            order = nominations((activity_order,combined_order,tree_order,density_order),(0,1,3,1,2))
+        elif schedule in (*SCHEDULES,"eligible_cycle"):
+            order = nominations((activity_order,combined_order,tree_order),
+                                SCHEDULES["tree_cycle" if policy == "eligible_cycle" else schedule])
         else:
             order = consensus_orders(day,products,activity_order,combined_order)[policy]
     source_details = {}
@@ -163,8 +177,17 @@ def closing_replay(policy: Policy = "two_branch"):
     return score_day(prepared, policy)
 
 
-@lru_cache(maxsize=5)
+@lru_cache(maxsize=10)
 def closing_prior(policy: Policy):
     report = json.loads((OUT/"development.json").read_text())
     return {p:(date.fromisoformat(row["day"])-EPOCH).days for row in report["days"][:-1]
             for p in row["queues"][policy]}
+
+
+@lru_cache(maxsize=1)
+def final_schedule():
+    report = json.loads((OUT/"development.json").read_text())
+    final = report["folds"][-1]
+    if final["trained_through"] != load_ranker()[1]["trained_through"]:
+        raise ValueError("Adaptive schedule and checkpoint cutoffs differ")
+    return final["schedule"]

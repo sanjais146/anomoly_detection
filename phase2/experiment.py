@@ -9,6 +9,9 @@ import torch
 from torch import nn
 
 from phase2.consensus import consensus_orders, nominate, eligible_nominations
+import joblib
+from phase2.local_density import LocalDensity
+from phase2.decision_metrics import SCHEDULES, choose_schedule, classification
 from phase2.boosted_rank import fit_ranker
 from phase1.campaign import START, Window, iso, read_archive
 from phase1.early_warning import snapshot, lead, metrics, order_products
@@ -91,7 +94,7 @@ def run(archive):
     days = range(START, BLOCKS[-1][-1] + 1)
     data = {d: daily_inputs(d, [row for k in range(d-27, d+1) for row in daily_events[k]])
             for d in days}
-    last = {name: {} for name in (*VARIANTS, "muted_graph", "reciprocal", "interleaved", "daily_tree", "tree_cycle", "eligible_cycle")}
+    last = {name: {} for name in (*VARIANTS, "muted_graph", "reciprocal", "interleaved", "daily_tree", *SCHEDULES, "adaptive_cycle", "density", "density_cycle", "eligible_cycle")}
     alerts = defaultdict(list)
     records, folds = [], []
     for block in BLOCKS:
@@ -105,13 +108,16 @@ def run(archive):
             clean = np.where(np.isfinite(values), values, median)
             return torch.from_numpy(((clean-mean)/scale).astype("float32"))
         known = {p: stamp for p, stamp in posts.items() if stamp < block[0]}
+        schedule, matured_hits = choose_schedule(block[0],alerts,known)
         y = torch.tensor([bool(lead(d,p,known)) for d in training for p in data[d][0]],
                          dtype=torch.float32)
         ranker = fit_ranker(data,training,raw,y.numpy().astype(bool))
         x = transform(raw)
+        density = LocalDensity(x.numpy(),y.numpy().astype(bool))
         models = {name: fit(x, y, branches) for name, branches in VARIANTS.items()}
         folds.append(dict(first=iso(block[0]), last=iso(block[-1]), trained_through=iso(training[-1]),
                           rows=len(y), positives=int(y.sum())))
+        folds[-1].update(schedule=schedule, matured_schedule_hits=matured_hits)
         for d in block:
             index = len(records)
             baseline = reference["days"][index]
@@ -139,8 +145,12 @@ def run(archive):
                                          for i,rank in selected]
             policies = consensus_orders(d, products, orders["activity_only"], orders["two_branch"])
             policies["daily_tree"] = order_products(d, products, ranker.predict(values,thread_count=1))
-            policies["tree_cycle"] = nominate((orders["activity_only"], orders["two_branch"], policies["daily_tree"]),
-                                             (0,1,0,1,2))
+            streams = (orders["activity_only"],orders["two_branch"],policies["daily_tree"])
+            for name, cycle in SCHEDULES.items():
+                policies[name] = nominate(streams,cycle)
+            policies["adaptive_cycle"] = policies[schedule]
+            policies["density"] = order_products(d,products,density.score(transform(values).numpy()))
+            policies["density_cycle"] = nominate((*streams,policies["density"]),(0,1,3,1,2))
             for name, order in policies.items():
                 selected = allocate(d,products,order,last[name])
                 queues[name] = [products[i] for i,_ in selected]
@@ -159,6 +169,7 @@ def run(archive):
     report = dict(start=reference["start"],end=reference["end"],outcomes=reference["outcomes"],
                   days=records,results=results,folds=folds,eligible=reference["eligible"],
                   reference_digest=reference["queue_sha256"])
+    report["classification"] = classification(span,data,alerts,posts)
     report["uncertainty"] = summarize(report)
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT/"development.json").write_text(json.dumps(report,allow_nan=False,indent=1))
@@ -166,6 +177,7 @@ def run(archive):
                     median=torch.tensor(median), mean=torch.tensor(mean),scale=torch.tensor(scale),
                     trained_through=folds[-1]["trained_through"]), OUT/"two-branch.pt")
     torch.save(models["activity_only"].state_dict(), OUT/"activity-only.pt")
+    joblib.dump(density, OUT/"density.joblib",compress=3)
     ranker.save_model(str(OUT/"daily-ranker.cbm"))
     return report
 

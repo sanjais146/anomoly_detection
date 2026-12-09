@@ -1,6 +1,8 @@
 "use strict";
 (() => {
     const labels = {
+        density:"Local density", density_cycle:"Four-model nominations",
+        adaptive_cycle:"Matured-label schedule",tree_first:"Tree-first schedule",balanced_cycle:"Balanced schedule",
         eligible_cycle:"Cooldown-aware nominations",
         tree_cycle:"Phase 2 · Three-model nominations", daily_tree:"Phase 2 · Within-day boosted ranker",
         interleaved:"Phase 2 Â· Alternating nominations", reciprocal:"Phase 2 Â· Reciprocal-rank fusion",
@@ -30,6 +32,16 @@
         const main=report.results.two_branch, control=report.results[method];
         $("p2-totals").textContent="Across all 33 dates, the combined model captured "+main.captured+
             " of "+main.campaigns+" documented campaigns. This detector captured "+control.captured+".";
+        const classification=report.classification;
+        const formatPercent=n=>(100*n).toFixed(3)+"%";
+        const names=[...new Set([method,"tree_cycle","no_alerts"])];
+        table("p2-metrics",["Policy","F1","Accuracy","Recall","TP","FP","TN","FN"],names.map(name=>{
+            const m=classification.methods[name];
+            return [labels[name] || "No alerts",formatPercent(m.f1),formatPercent(m.accuracy),
+                    formatPercent(m.recall),m.tp,m.fp,m.tn,m.fn];
+        }));
+        $("p2-metric-note").textContent=fmt(classification.labeled_positive_days)+" of "+
+            fmt(classification.product_days)+" eligible product-days preceded a documented recruitment post by 1–7 days. Unrecorded outcomes are unverified.";
         reveal.setAttribute("aria-expanded","false");
         reveal.textContent="Reveal following week";
         $("p2-outcome").textContent="";

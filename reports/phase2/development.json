@@ -502,6 +502,41 @@
      "B081J1MB4Z",
      "B07XCCCFRF"
     ],
+    "tree_first": [
+     "B07XCCCFRF",
+     "B082YYTJXW",
+     "B07BRQ15GW",
+     "B081F1BHCQ",
+     "B07VRLMVY2"
+    ],
+    "balanced_cycle": [
+     "B082YYTJXW",
+     "B07XCCCFRF",
+     "B07BRQ15GW",
+     "B07VRLMVY2",
+     "B081F1BHCQ"
+    ],
+    "adaptive_cycle": [
+     "B082YYTJXW",
+     "B07BRQ15GW",
+     "B07VRLMVY2",
+     "B081J1MB4Z",
+     "B07XCCCFRF"
+    ],
+    "density": [
+     "B0834K92SQ",
+     "B083J75P7F",
+     "B07YZ6MNRZ",
+     "B07R9QV1HC",
+     "B07W7KV5DM"
+    ],
+    "density_cycle": [
+     "B082YYTJXW",
+     "B07BRQ15GW",
+     "B0834K92SQ",
+     "B081J1MB4Z",
+     "B07XCCCFRF"
+    ],
     "eligible_cycle": [
      "B082YYTJXW",
      "B07BRQ15GW",
@@ -677,6 +712,41 @@
      "B083TL8RPJ"
     ],
     "tree_cycle": [
+     "B07RQXQNGN",
+     "B07HG456JN",
+     "B084ZDPNTT",
+     "B079N6RW4P",
+     "B084FDPJG6"
+    ],
+    "tree_first": [
+     "B079N6RW4P",
+     "B07RQXQNGN",
+     "B07HG456JN",
+     "B07MFHZ532",
+     "B07RZW8B2F"
+    ],
+    "balanced_cycle": [
+     "B07RQXQNGN",
+     "B079N6RW4P",
+     "B07HG456JN",
+     "B07MFHZ532",
+     "B07RZW8B2F"
+    ],
+    "adaptive_cycle": [
+     "B07RQXQNGN",
+     "B07HG456JN",
+     "B084ZDPNTT",
+     "B079N6RW4P",
+     "B084FDPJG6"
+    ],
+    "density": [
+     "B07Y9Z955F",
+     "B07SBVR2MB",
+     "B07PXGL587",
+     "B081NGLX6G",
+     "B07VDSF1X3"
+    ],
+    "density_cycle": [
      "B07RQXQNGN",
      "B07HG456JN",
      "B084ZDPNTT",
@@ -864,6 +934,41 @@
      "B083KB1WSP",
      "B082X185SF"
     ],
+    "tree_first": [
+     "B072FS9MC8",
+     "B083JT72XG",
+     "B07RDQHXDF",
+     "B0836T7F6Y",
+     "B083KB1WSP"
+    ],
+    "balanced_cycle": [
+     "B083JT72XG",
+     "B072FS9MC8",
+     "B0836T7F6Y",
+     "B07RDQHXDF",
+     "B083KB1WSP"
+    ],
+    "adaptive_cycle": [
+     "B083JT72XG",
+     "B0836T7F6Y",
+     "B072FS9MC8",
+     "B083KB1WSP",
+     "B082X185SF"
+    ],
+    "density": [
+     "B083BDDY85",
+     "B00GIHF6AS",
+     "B07QKCH86F",
+     "B07TZNKK5Z",
+     "B07Z218KGM"
+    ],
+    "density_cycle": [
+     "B083JT72XG",
+     "B072FS9MC8",
+     "B0836T7F6Y",
+     "B07VRLMVY2",
+     "B07W7KV5DM"
+    ],
     "eligible_cycle": [
      "B083JT72XG",
      "B084FDPJG6",
@@ -1044,6 +1149,41 @@
      "B07SQXTJBR",
      "B07TS4NZT7",
      "B083J36134"
+    ],
+    "tree_first": [
+     "B07SQXTJBR",
+     "B07SLR4SKQ",
+     "B07S62B96W",
+     "B07TS4NZT7",
+     "B07SQYCQL4"
+    ],
+    "balanced_cycle": [
+     "B07SQXTJBR",
+     "B07SLR4SKQ",
+     "B07TS4NZT7",
+     "B07S62B96W",
+     "B07SQYCQL4"
+    ],
+    "adaptive_cycle": [
+     "B07SLR4SKQ",
+     "B07SQYCQL4",
+     "B07SQXTJBR",
+     "B07TS4NZT7",
+     "B083J36134"
+    ],
+    "density": [
+     "B07RJT3TK1",
+     "B07XBGKJT4",
+     "B07ZQ665KW",
+     "B07XGJNTYC",
+     "B082X696MN"
+    ],
+    "density_cycle": [
+     "B07SLR4SKQ",
+     "B07R9QV1HC",
+     "B07SQYCQL4",
+     "B07SQXTJBR",
+     "B083KB1WSP"
     ],
     "eligible_cycle": [
      "B07TS4NZT7",
@@ -1226,6 +1366,41 @@
      "B07SJWB7SF",
      "B083J75P7F"
     ],
+    "tree_first": [
+     "B07ZH4PT1G",
+     "B0812GK8NB",
+     "B083J36134",
+     "B083TL8RPJ",
+     "B07SJWB7SF"
+    ],
+    "balanced_cycle": [
+     "B07ZH4PT1G",
+     "B0812GK8NB",
+     "B083J36134",
+     "B07SJWB7SF",
+     "B083TL8RPJ"
+    ],
+    "adaptive_cycle": [
+     "B07ZH4PT1G",
+     "B07RJT3TK1",
+     "B083FQR6B8",
+     "B07SJWB7SF",
+     "B083J75P7F"
+    ],
+    "density": [
+     "B07ZLW1KGD",
+     "B083FW3RWJ",
+     "B07F6S45L1",
+     "B07Z7V6DYV",
+     "B07ZZ4QWQV"
+    ],
+    "density_cycle": [
+     "B07ZH4PT1G",
+     "B07RJT3TK1",
+     "B00GIHF6AS",
+     "B083FQR6B8",
+     "B07TS4NZT7"
+    ],
     "eligible_cycle": [
      "B07SJWB7SF",
      "B07ZH4PT1G",
@@ -1406,6 +1581,41 @@
      "B07WW339NR",
      "B0828Q2J4B",
      "B084MJHV34"
+    ],
+    "tree_first": [
+     "B07P83NM96",
+     "B081J1MB4Z",
+     "B07W8F3X8W",
+     "B07WW339NR",
+     "B07M9Q7Y3F"
+    ],
+    "balanced_cycle": [
+     "B07P83NM96",
+     "B081J1MB4Z",
+     "B07WW339NR",
+     "B07W8F3X8W",
+     "B07M9Q7Y3F"
+    ],
+    "adaptive_cycle": [
+     "B083TL8RPJ",
+     "B07P83NM96",
+     "B07WW339NR",
+     "B0828Q2J4B",
+     "B084MJHV34"
+    ],
+    "density": [
+     "B07XDGVDFW",
+     "B082X8K9TN",
+     "B07TNS3D4X",
+     "B0819VTCKM",
+     "B07RQXQNGN"
+    ],
+    "density_cycle": [
+     "B083TL8RPJ",
+     "B07P83NM96",
+     "B083J75P7F",
+     "B07Z7V6DYV",
+     "B0828Q2J4B"
     ],
     "eligible_cycle": [
      "B083TL8RPJ",
@@ -1588,6 +1798,41 @@
      "B083NT36M2",
      "B07S62B96W"
     ],
+    "tree_first": [
+     "B07JVH4CQ2",
+     "B07F6T9KHW",
+     "B07RJT3TK1",
+     "B00CXAEX5I",
+     "B083NT36M2"
+    ],
+    "balanced_cycle": [
+     "B07JVH4CQ2",
+     "B07RJT3TK1",
+     "B07F6T9KHW",
+     "B00CXAEX5I",
+     "B084FDPJG6"
+    ],
+    "adaptive_cycle": [
+     "B07JVH4CQ2",
+     "B00CXAEX5I",
+     "B07W8F3X8W",
+     "B083NT36M2",
+     "B07S62B96W"
+    ],
+    "density": [
+     "B00CXAEX5I",
+     "B083M1V3ZC",
+     "B085VWWQV3",
+     "B07ZQJ2JQM",
+     "B082NCFG69"
+    ],
+    "density_cycle": [
+     "B07JVH4CQ2",
+     "B00CXAEX5I",
+     "B07W8F3X8W",
+     "B07SJWB7SF",
+     "B07ZLW1KGD"
+    ],
     "eligible_cycle": [
      "B07JVH4CQ2",
      "B00CXAEX5I",
@@ -1768,6 +2013,41 @@
      "B085ZXJTWC",
      "B07WV6LT2X",
      "B07VW62TLT"
+    ],
+    "tree_first": [
+     "B07WV6LT2X",
+     "B084TGMTCQ",
+     "B083TFPP2M",
+     "B07PZ5PLB8",
+     "B07Z66HQBH"
+    ],
+    "balanced_cycle": [
+     "B084TGMTCQ",
+     "B07WV6LT2X",
+     "B083TFPP2M",
+     "B07PZ5PLB8",
+     "B07Z66HQBH"
+    ],
+    "adaptive_cycle": [
+     "B084TGMTCQ",
+     "B083TFPP2M",
+     "B085ZXJTWC",
+     "B07WV6LT2X",
+     "B07VW62TLT"
+    ],
+    "density": [
+     "B07Z3KBWRW",
+     "B083GNJ6R1",
+     "B07WD9RG5D",
+     "B07W6MHFFV",
+     "B07WXH2VSQ"
+    ],
+    "density_cycle": [
+     "B084TGMTCQ",
+     "B083TFPP2M",
+     "B07Z3KBWRW",
+     "B085ZXJTWC",
+     "B07WV6LT2X"
     ],
     "eligible_cycle": [
      "B084TGMTCQ",
@@ -1950,6 +2230,41 @@
      "B084FDPJG6",
      "B07ZP1Z5LW"
     ],
+    "tree_first": [
+     "B084FDPJG6",
+     "B07QVXT98X",
+     "B07VW62TLT",
+     "B07RZ44W7X",
+     "B0832Y71J5"
+    ],
+    "balanced_cycle": [
+     "B07QVXT98X",
+     "B07VW62TLT",
+     "B0832Y71J5",
+     "B07RZ44W7X",
+     "B07C25P924"
+    ],
+    "adaptive_cycle": [
+     "B07QVXT98X",
+     "B0832Y71J5",
+     "B07C25P924",
+     "B084FDPJG6",
+     "B07ZP1Z5LW"
+    ],
+    "density": [
+     "B082NLS4HQ",
+     "B07ZCVYB82",
+     "B07H4NSHS4",
+     "B07Y9Z955F",
+     "B07RYQ2DD7"
+    ],
+    "density_cycle": [
+     "B07QVXT98X",
+     "B07VW62TLT",
+     "B082NLS4HQ",
+     "B07C25P924",
+     "B084FDPJG6"
+    ],
     "eligible_cycle": [
      "B07QVXT98X",
      "B07VW62TLT",
@@ -2130,6 +2445,41 @@
      "B07V8GSY9X",
      "B073HBKS4W",
      "B08351RD5W"
+    ],
+    "tree_first": [
+     "B07ZNDCF8W",
+     "B07WHGCT5Q",
+     "B07V8GSY9X",
+     "B07ZP1Z5LW",
+     "B073HBKS4W"
+    ],
+    "balanced_cycle": [
+     "B07ZNDCF8W",
+     "B07WHGCT5Q",
+     "B07V8GSY9X",
+     "B07ZP1Z5LW",
+     "B073HBKS4W"
+    ],
+    "adaptive_cycle": [
+     "B07ZNDCF8W",
+     "B07WHGCT5Q",
+     "B07V8GSY9X",
+     "B073HBKS4W",
+     "B08351RD5W"
+    ],
+    "density": [
+     "B083GCR9MW",
+     "B01CGUL2LW",
+     "B07MH4YCHZ",
+     "B07N65JK77",
+     "B07V26RPFV"
+    ],
+    "density_cycle": [
+     "B07ZNDCF8W",
+     "B07WHGCT5Q",
+     "B083GCR9MW",
+     "B073HBKS4W",
+     "B07V8GSY9X"
     ],
     "eligible_cycle": [
      "B07ZNDCF8W",
@@ -2312,6 +2662,41 @@
      "B015TJ56EG",
      "B07M6R3CPB"
     ],
+    "tree_first": [
+     "B07ZKS153H",
+     "B07DKVZD3H",
+     "B07M6R3CPB",
+     "B083KB1WSP",
+     "B015TJ56EG"
+    ],
+    "balanced_cycle": [
+     "B07ZKS153H",
+     "B07DKVZD3H",
+     "B07M6R3CPB",
+     "B015TJ56EG",
+     "B083KB1WSP"
+    ],
+    "adaptive_cycle": [
+     "B07ZKS153H",
+     "B07DKVZD3H",
+     "B07RZ44W7X",
+     "B015TJ56EG",
+     "B07M6R3CPB"
+    ],
+    "density": [
+     "B07L5XJXBV",
+     "B07QJ1JZK6",
+     "B07Z8MS3GG",
+     "B07ZPYS51Z",
+     "B07VK5J944"
+    ],
+    "density_cycle": [
+     "B07ZKS153H",
+     "B07DKVZD3H",
+     "B07L5XJXBV",
+     "B07RZ44W7X",
+     "B07ZP1Z5LW"
+    ],
     "eligible_cycle": [
      "B07ZKS153H",
      "B07DKVZD3H",
@@ -2492,6 +2877,41 @@
      "B07QNHQ6Y4",
      "B07WC8TH8T",
      "B082NLS4HQ"
+    ],
+    "tree_first": [
+     "B07WYYWDTW",
+     "B0836QMWFM",
+     "B0854GVJBQ",
+     "B07QNHQ6Y4",
+     "B08353DNT3"
+    ],
+    "balanced_cycle": [
+     "B07WYYWDTW",
+     "B0836QMWFM",
+     "B0854GVJBQ",
+     "B07QNHQ6Y4",
+     "B07Z8MS3GG"
+    ],
+    "adaptive_cycle": [
+     "B07WYYWDTW",
+     "B0836QMWFM",
+     "B07QNHQ6Y4",
+     "B07WC8TH8T",
+     "B082NLS4HQ"
+    ],
+    "density": [
+     "B07W46QV5J",
+     "B07H28SCC9",
+     "B07TNZ3X8C",
+     "B082PPNWZN",
+     "B07HFZSBDQ"
+    ],
+    "density_cycle": [
+     "B07WYYWDTW",
+     "B07W46QV5J",
+     "B07QNHQ6Y4",
+     "B0836QMWFM",
+     "B07WC8TH8T"
     ],
     "eligible_cycle": [
      "B07WYYWDTW",
@@ -2674,6 +3094,41 @@
      "B08572LXLQ",
      "B07VGJS45M"
     ],
+    "tree_first": [
+     "B082YZLNVD",
+     "B07TZ4FL9Z",
+     "B08111WW8Z",
+     "B07ZVFHHJY",
+     "B081SK57DP"
+    ],
+    "balanced_cycle": [
+     "B082YZLNVD",
+     "B08353DNT3",
+     "B08111WW8Z",
+     "B07TZ4FL9Z",
+     "B07ZVFHHJY"
+    ],
+    "adaptive_cycle": [
+     "B082YZLNVD",
+     "B07ZVFHHJY",
+     "B08111WW8Z",
+     "B08572LXLQ",
+     "B07VGJS45M"
+    ],
+    "density": [
+     "B07QGSR9CY",
+     "B083NJ1XS3",
+     "B07QVPT6T2",
+     "B0836XG125",
+     "B07PXGL587"
+    ],
+    "density_cycle": [
+     "B07QGSR9CY",
+     "B07ZVFHHJY",
+     "B082YZLNVD",
+     "B08572LXLQ",
+     "B07ZCVYB82"
+    ],
     "eligible_cycle": [
      "B082YZLNVD",
      "B07ZVFHHJY",
@@ -2854,6 +3309,41 @@
      "B082YYTJXW",
      "B081SZTDN2",
      "B07ZF5X3KQ"
+    ],
+    "tree_first": [
+     "B07ZCVYB82",
+     "B08572LXLQ",
+     "B07ZF5X3KQ",
+     "B081F1BHCQ",
+     "B082YYTJXW"
+    ],
+    "balanced_cycle": [
+     "B07ZCVYB82",
+     "B08572LXLQ",
+     "B07ZF5X3KQ",
+     "B082YYTJXW",
+     "B081F1BHCQ"
+    ],
+    "adaptive_cycle": [
+     "B07R7KKWVH",
+     "B07ZCVYB82",
+     "B082YYTJXW",
+     "B081SZTDN2",
+     "B07ZF5X3KQ"
+    ],
+    "density": [
+     "B07VQFJ48Z",
+     "B07JZQ4RLL",
+     "B07WK5DYDP",
+     "B000AMA43Q",
+     "B07MM4BYWX"
+    ],
+    "density_cycle": [
+     "B07VQFJ48Z",
+     "B07R7KKWVH",
+     "B08111WW8Z",
+     "B07VGJS45M",
+     "B07JZQ4RLL"
     ],
     "eligible_cycle": [
      "B082YYTJXW",
@@ -3036,6 +3526,41 @@
      "B07CFWQ5SC",
      "B084P9RXC6"
     ],
+    "tree_first": [
+     "B084P9RXC6",
+     "B081JWR53P",
+     "B07SX8JJF5",
+     "B082NPV512",
+     "B0859Y883G"
+    ],
+    "balanced_cycle": [
+     "B081JWR53P",
+     "B084P9RXC6",
+     "B07SX8JJF5",
+     "B0859Y883G",
+     "B082NPV512"
+    ],
+    "adaptive_cycle": [
+     "B081JWR53P",
+     "B084P9RXC6",
+     "B07SX8JJF5",
+     "B0859Y883G",
+     "B082NPV512"
+    ],
+    "density": [
+     "B07WK85KSW",
+     "B085ZFK416",
+     "B085PYNY1Z",
+     "B01LXYE46U",
+     "B084JQ67MM"
+    ],
+    "density_cycle": [
+     "B081JWR53P",
+     "B07SX8JJF5",
+     "B07CFWQ5SC",
+     "B084P9RXC6",
+     "B0859Y883G"
+    ],
     "eligible_cycle": [
      "B081JWR53P",
      "B07SX8JJF5",
@@ -3216,6 +3741,41 @@
      "B07WD9RG5D",
      "B083H5Y773",
      "B082G62FQ7"
+    ],
+    "tree_first": [
+     "B07WD9RG5D",
+     "B07Y18V991",
+     "B07VGDXW81",
+     "B07WXH2VSQ",
+     "B083H5Y773"
+    ],
+    "balanced_cycle": [
+     "B07Y18V991",
+     "B07WD9RG5D",
+     "B07VGDXW81",
+     "B083H5Y773",
+     "B07WXH2VSQ"
+    ],
+    "adaptive_cycle": [
+     "B07Y18V991",
+     "B07WD9RG5D",
+     "B07VGDXW81",
+     "B083H5Y773",
+     "B07WXH2VSQ"
+    ],
+    "density": [
+     "B07XKRMTCM",
+     "B01LWO7M8E",
+     "B083H5Y773",
+     "B07XG6HQT3",
+     "B084P9RXC6"
+    ],
+    "density_cycle": [
+     "B07Y18V991",
+     "B07WD9RG5D",
+     "B07VGDXW81",
+     "B082G62FQ7",
+     "B084JQ67MM"
     ],
     "eligible_cycle": [
      "B07Y18V991",
@@ -3398,6 +3958,41 @@
      "B07VW62TLT",
      "B07YZHPHLD"
     ],
+    "tree_first": [
+     "B082KBBF9Q",
+     "B07CFWQ5SC",
+     "B07VW62TLT",
+     "B07XG6HQT3",
+     "B085NG77D6"
+    ],
+    "balanced_cycle": [
+     "B082KBBF9Q",
+     "B07CFWQ5SC",
+     "B07XG6HQT3",
+     "B07VW62TLT",
+     "B085NG77D6"
+    ],
+    "adaptive_cycle": [
+     "B082KBBF9Q",
+     "B07CFWQ5SC",
+     "B07XG6HQT3",
+     "B07VW62TLT",
+     "B085NG77D6"
+    ],
+    "density": [
+     "B07CP3B241",
+     "B07TYZRGHF",
+     "B083FQR6B8",
+     "B006RQ8UNA",
+     "B0836T33H6"
+    ],
+    "density_cycle": [
+     "B07CP3B241",
+     "B082KBBF9Q",
+     "B07XG6HQT3",
+     "B07VW62TLT",
+     "B083H5Y773"
+    ],
     "eligible_cycle": [
      "B07XG6HQT3",
      "B07YZHPHLD",
@@ -3578,6 +4173,41 @@
      "B085SV9B13",
      "B006RQ8UNA",
      "B085G32TXW"
+    ],
+    "tree_first": [
+     "B085SV9B13",
+     "B07G4RJVGD",
+     "B07Q9KF5PH",
+     "B082X1R8RT",
+     "B006RQ8UNA"
+    ],
+    "balanced_cycle": [
+     "B07G4RJVGD",
+     "B085SV9B13",
+     "B082X1R8RT",
+     "B07Q9KF5PH",
+     "B006RQ8UNA"
+    ],
+    "adaptive_cycle": [
+     "B07G4RJVGD",
+     "B085SV9B13",
+     "B082X1R8RT",
+     "B07Q9KF5PH",
+     "B006RQ8UNA"
+    ],
+    "density": [
+     "B082F61C35",
+     "B07QTWKT8Q",
+     "B07QW5QDHB",
+     "B07QMKJYR4",
+     "B07GB6BC52"
+    ],
+    "density_cycle": [
+     "B07G4RJVGD",
+     "B085SV9B13",
+     "B082X1R8RT",
+     "B085G32TXW",
+     "B01LXYE46U"
     ],
     "eligible_cycle": [
      "B07G4RJVGD",
@@ -3760,6 +4390,41 @@
      "B083FQR6B8",
      "B081V8788F"
     ],
+    "tree_first": [
+     "B083DFWPBY",
+     "B08545TNCX",
+     "B083FQR6B8",
+     "B085G32TXW",
+     "B07MVTCW4B"
+    ],
+    "balanced_cycle": [
+     "B083DFWPBY",
+     "B08545TNCX",
+     "B083FQR6B8",
+     "B085G32TXW",
+     "B081V8788F"
+    ],
+    "adaptive_cycle": [
+     "B083DFWPBY",
+     "B08545TNCX",
+     "B083FQR6B8",
+     "B085G32TXW",
+     "B081V8788F"
+    ],
+    "density": [
+     "B07DQG6RLX",
+     "B07Z7WMQ59",
+     "B07QHZK8GD",
+     "B085TKWZR6",
+     "B07P4CRR3V"
+    ],
+    "density_cycle": [
+     "B01LWO7M8E",
+     "B083DFWPBY",
+     "B08545TNCX",
+     "B07DQG6RLX",
+     "B082YD2CYZ"
+    ],
     "eligible_cycle": [
      "B08545TNCX",
      "B082YD2CYZ",
@@ -3940,6 +4605,41 @@
      "B07Z7WMQ59",
      "B07HGTG6L5",
      "B00PH1MQV8"
+    ],
+    "tree_first": [
+     "B07Z7WMQ59",
+     "B07PXGL587",
+     "B082Q1N3ZG",
+     "B082PPNWZN",
+     "B07HGTG6L5"
+    ],
+    "balanced_cycle": [
+     "B07Z7WMQ59",
+     "B07PXGL587",
+     "B082Q1N3ZG",
+     "B07HGTG6L5",
+     "B082PPNWZN"
+    ],
+    "adaptive_cycle": [
+     "B07Z7WMQ59",
+     "B07PXGL587",
+     "B082Q1N3ZG",
+     "B07HGTG6L5",
+     "B082PPNWZN"
+    ],
+    "density": [
+     "B07RYK4SJT",
+     "B07MZHKSHS",
+     "B07YHZJ72K",
+     "B07S5HSJRG",
+     "B082WBDLQR"
+    ],
+    "density_cycle": [
+     "B07PXGL587",
+     "B07Z7WMQ59",
+     "B082Q1N3ZG",
+     "B07YZHPHLD",
+     "B07QMKJYR4"
     ],
     "eligible_cycle": [
      "B082Q1N3ZG",
@@ -4122,6 +4822,41 @@
      "B07YHZJ72K",
      "B082PPNWZN"
     ],
+    "tree_first": [
+     "B00PH1MQV8",
+     "B07DDDLSRL",
+     "B07KXFBTSM",
+     "B07YHZJ72K",
+     "B07QVXT98X"
+    ],
+    "balanced_cycle": [
+     "B00PH1MQV8",
+     "B07DDDLSRL",
+     "B07KXFBTSM",
+     "B07YHZJ72K",
+     "B07QVXT98X"
+    ],
+    "adaptive_cycle": [
+     "B00PH1MQV8",
+     "B07DDDLSRL",
+     "B07KXFBTSM",
+     "B07YHZJ72K",
+     "B07QVXT98X"
+    ],
+    "density": [
+     "B07BQH4SVM",
+     "B07YY1ZBF1",
+     "B07ZVM9FBH",
+     "B07PBSM9C8",
+     "B000AMA43Q"
+    ],
+    "density_cycle": [
+     "B00PH1MQV8",
+     "B07HGTG6L5",
+     "B07GB6BC52",
+     "B07QVXT98X",
+     "B07DDDLSRL"
+    ],
     "eligible_cycle": [
      "B07DDDLSRL",
      "B07QVXT98X",
@@ -4302,6 +5037,41 @@
      "B07RXQ8ZCB",
      "B083M7HJTR",
      "B0856Y98MS"
+    ],
+    "tree_first": [
+     "B085FS84CX",
+     "B081V8788F",
+     "B07PG6X3C4",
+     "B083M7HJTR",
+     "B07P4CRR3V"
+    ],
+    "balanced_cycle": [
+     "B085FS84CX",
+     "B07PG6X3C4",
+     "B083M7HJTR",
+     "B07P4CRR3V",
+     "B07RXQ8ZCB"
+    ],
+    "adaptive_cycle": [
+     "B07PG6X3C4",
+     "B085FS84CX",
+     "B07RXQ8ZCB",
+     "B083M7HJTR",
+     "B0856Y98MS"
+    ],
+    "density": [
+     "B07ZF4KXK1",
+     "B01967FCF0",
+     "B083V2XVX2",
+     "B07VGDXW81",
+     "B07VFT1Z4P"
+    ],
+    "density_cycle": [
+     "B081V8788F",
+     "B07MZHKSHS",
+     "B085FS84CX",
+     "B07PG6X3C4",
+     "B07RXQ8ZCB"
     ],
     "eligible_cycle": [
      "B081V8788F",
@@ -4484,6 +5254,41 @@
      "B07YG3G924",
      "B07ZCVMPK8"
     ],
+    "tree_first": [
+     "B07JMNFM2J",
+     "B07JR4YPLG",
+     "B07YG3G924",
+     "B07V7CRTTR",
+     "B07ZCVMPK8"
+    ],
+    "balanced_cycle": [
+     "B07JR4YPLG",
+     "B07JMNFM2J",
+     "B07MVTCW4B",
+     "B07YG3G924",
+     "B07ZCVMPK8"
+    ],
+    "adaptive_cycle": [
+     "B07JR4YPLG",
+     "B07MVTCW4B",
+     "B07JMNFM2J",
+     "B07YG3G924",
+     "B07ZCVMPK8"
+    ],
+    "density": [
+     "B0829ZRC2H",
+     "B07W6KQR87",
+     "B07ZF8X26C",
+     "B00MXFFM80",
+     "B083NPT362"
+    ],
+    "density_cycle": [
+     "B07JR4YPLG",
+     "B0829ZRC2H",
+     "B07JMNFM2J",
+     "B07MVTCW4B",
+     "B082WBDLQR"
+    ],
     "eligible_cycle": [
      "B07JR4YPLG",
      "B07JMNFM2J",
@@ -4664,6 +5469,41 @@
      "B082F5XNSH",
      "B081JWR53P",
      "B083V2XVX2"
+    ],
+    "tree_first": [
+     "B07RYQ2DD7",
+     "B083GL9H6S",
+     "B08546GWF4",
+     "B082F5XNSH",
+     "B07RXQ8ZCB"
+    ],
+    "balanced_cycle": [
+     "B07RYQ2DD7",
+     "B083GL9H6S",
+     "B07V7CRTTR",
+     "B08546GWF4",
+     "B082F5XNSH"
+    ],
+    "adaptive_cycle": [
+     "B07RYQ2DD7",
+     "B083GL9H6S",
+     "B082F5XNSH",
+     "B081JWR53P",
+     "B083V2XVX2"
+    ],
+    "density": [
+     "B082ZH7PDV",
+     "B0833SLV4Y",
+     "B0828QP2HC",
+     "B0838WY6VP",
+     "B07V7CRTTR"
+    ],
+    "density_cycle": [
+     "B07RYQ2DD7",
+     "B01967FCF0",
+     "B083M7HJTR",
+     "B082F5XNSH",
+     "B07ZF4KXK1"
     ],
     "eligible_cycle": [
      "B07RYQ2DD7",
@@ -4846,6 +5686,41 @@
      "B07TJY3TPX",
      "B085FZ3YV5"
     ],
+    "tree_first": [
+     "B081JWR53P",
+     "B08395B6RB",
+     "B083HHLQQY",
+     "B07RS2NV9J",
+     "B081C2SS98"
+    ],
+    "balanced_cycle": [
+     "B081JWR53P",
+     "B08395B6RB",
+     "B083HHLQQY",
+     "B07RS2NV9J",
+     "B083BC2VWW"
+    ],
+    "adaptive_cycle": [
+     "B08395B6RB",
+     "B07RS2NV9J",
+     "B083BC2VWW",
+     "B07TJY3TPX",
+     "B085FZ3YV5"
+    ],
+    "density": [
+     "B084WSXBP9",
+     "B0827HTLKD",
+     "B08395B6RB",
+     "B083BC2VWW",
+     "B085DLTPQQ"
+    ],
+    "density_cycle": [
+     "B081JWR53P",
+     "B083NPT362",
+     "B07RS2NV9J",
+     "B08395B6RB",
+     "B00MXFFM80"
+    ],
     "eligible_cycle": [
      "B081JWR53P",
      "B07RS2NV9J",
@@ -5026,6 +5901,41 @@
      "B07T59SVVS",
      "B07SKNGJR7",
      "B084JQ67MM"
+    ],
+    "tree_first": [
+     "B07T59SVVS",
+     "B082SD8WP4",
+     "B07SKNGJR7",
+     "B081LTLK3F",
+     "B084JQ67MM"
+    ],
+    "balanced_cycle": [
+     "B082SD8WP4",
+     "B07T59SVVS",
+     "B07SKNGJR7",
+     "B081LTLK3F",
+     "B084JQ67MM"
+    ],
+    "adaptive_cycle": [
+     "B082SD8WP4",
+     "B081LTLK3F",
+     "B07T59SVVS",
+     "B07SKNGJR7",
+     "B084JQ67MM"
+    ],
+    "density": [
+     "B07VR45Y4N",
+     "B00JH2P8BS",
+     "B081C2SS98",
+     "B07VFH641Z",
+     "B07WK85KSW"
+    ],
+    "density_cycle": [
+     "B082SD8WP4",
+     "B0833SLV4Y",
+     "B081LTLK3F",
+     "B07T59SVVS",
+     "B07KXFBTSM"
     ],
     "eligible_cycle": [
      "B082SD8WP4",
@@ -5208,6 +6118,41 @@
      "B07RQ44ZTX",
      "B07PXGL587"
     ],
+    "tree_first": [
+     "B0836QMWFM",
+     "B07YW3NSW8",
+     "B07WQX47YJ",
+     "B0863NBY2V",
+     "B07YDH4PHL"
+    ],
+    "balanced_cycle": [
+     "B0836QMWFM",
+     "B07YW3NSW8",
+     "B07WQX47YJ",
+     "B0863NBY2V",
+     "B07RQ44ZTX"
+    ],
+    "adaptive_cycle": [
+     "B07YW3NSW8",
+     "B0836QMWFM",
+     "B07WQX47YJ",
+     "B07RQ44ZTX",
+     "B07PXGL587"
+    ],
+    "density": [
+     "B07QK4ZPS6",
+     "B07KC7D7S4",
+     "B00B2YAD46",
+     "B084FDVBJB",
+     "B01M0XITG1"
+    ],
+    "density_cycle": [
+     "B07VGDXW81",
+     "B07YW3NSW8",
+     "B084WSXBP9",
+     "B0856Y98MS",
+     "B0836QMWFM"
+    ],
     "eligible_cycle": [
      "B0836QMWFM",
      "B07YW3NSW8",
@@ -5388,6 +6333,41 @@
      "B0833ZCKPQ",
      "B0851XGQ9F",
      "B084X19WC6"
+    ],
+    "tree_first": [
+     "B07Z5ZQBTY",
+     "B0833ZCKPQ",
+     "B0851XGQ9F",
+     "B07XKJ3L59",
+     "B0856Y98MS"
+    ],
+    "balanced_cycle": [
+     "B07Z5ZQBTY",
+     "B0833ZCKPQ",
+     "B07YDH4PHL",
+     "B0851XGQ9F",
+     "B0856Y98MS"
+    ],
+    "adaptive_cycle": [
+     "B07Z5ZQBTY",
+     "B07YDH4PHL",
+     "B0833ZCKPQ",
+     "B0851XGQ9F",
+     "B084X19WC6"
+    ],
+    "density": [
+     "B085DZDQ6F",
+     "B07XG4T14Q",
+     "B07PMH3393",
+     "B07Y8CGVR4",
+     "B0859WJN8L"
+    ],
+    "density_cycle": [
+     "B07Z5ZQBTY",
+     "B07VR45Y4N",
+     "B07YDH4PHL",
+     "B084JQ67MM",
+     "B07PXGL587"
     ],
     "eligible_cycle": [
      "B084JQ67MM",
@@ -5570,6 +6550,41 @@
      "B07WTPCVH2",
      "B07XJ42NRV"
     ],
+    "tree_first": [
+     "B07KXFBTSM",
+     "B07NTRN8WG",
+     "B07R3CPJR9",
+     "B07WTPCVH2",
+     "B07V26RPFV"
+    ],
+    "balanced_cycle": [
+     "B07KXFBTSM",
+     "B07NTRN8WG",
+     "B081C2SS98",
+     "B07WTPCVH2",
+     "B07R3CPJR9"
+    ],
+    "adaptive_cycle": [
+     "B07KXFBTSM",
+     "B07NTRN8WG",
+     "B083WDPP6K",
+     "B07WTPCVH2",
+     "B07XJ42NRV"
+    ],
+    "density": [
+     "B085RTJ8VJ",
+     "B083BDDY85",
+     "B082RHQG1K",
+     "B07PB98CZ8",
+     "B07V1MKD8S"
+    ],
+    "density_cycle": [
+     "B07XG4T14Q",
+     "B083WDPP6K",
+     "B00B2YAD46",
+     "B07XJ42NRV",
+     "B07NTRN8WG"
+    ],
     "eligible_cycle": [
      "B07KXFBTSM",
      "B083WDPP6K",
@@ -5750,6 +6765,41 @@
      "B083XMWFKZ",
      "B082KFVZLK",
      "B01D6R8PSW"
+    ],
+    "tree_first": [
+     "B07ZKS153H",
+     "B07VLG7LRV",
+     "B01D6R8PSW",
+     "B07TNS3D4X",
+     "B083XMWFKZ"
+    ],
+    "balanced_cycle": [
+     "B07ZKS153H",
+     "B07VLG7LRV",
+     "B01D6R8PSW",
+     "B083XMWFKZ",
+     "B07TNS3D4X"
+    ],
+    "adaptive_cycle": [
+     "B07ZKS153H",
+     "B07VLG7LRV",
+     "B083XMWFKZ",
+     "B082KFVZLK",
+     "B01D6R8PSW"
+    ],
+    "density": [
+     "B083QX1CF5",
+     "B07R3CPJR9",
+     "B07ZK5QWT6",
+     "B07WTPCVH2",
+     "B07N6GZZVS"
+    ],
+    "density_cycle": [
+     "B07ZKS153H",
+     "B07VLG7LRV",
+     "B0859WJN8L",
+     "B07WTPCVH2",
+     "B082KFVZLK"
     ],
     "eligible_cycle": [
      "B07ZKS153H",
@@ -5932,6 +6982,41 @@
      "B07XCCCFRF",
      "B07Z8ZWQYV"
     ],
+    "tree_first": [
+     "B07ZDJ7YRZ",
+     "B081CM6B5F",
+     "B082227JPK",
+     "B07XCCCFRF",
+     "B0827LDCBN"
+    ],
+    "balanced_cycle": [
+     "B081CM6B5F",
+     "B07ZDJ7YRZ",
+     "B07XCCCFRF",
+     "B082227JPK",
+     "B0827LDCBN"
+    ],
+    "adaptive_cycle": [
+     "B081CM6B5F",
+     "B0827LDCBN",
+     "B07ZDJ7YRZ",
+     "B07XCCCFRF",
+     "B07Z8ZWQYV"
+    ],
+    "density": [
+     "B07VC83MX1",
+     "B07PV9JGKQ",
+     "B0828G3PJB",
+     "B0863NBY2V",
+     "B083J89VQH"
+    ],
+    "density_cycle": [
+     "B081CM6B5F",
+     "B082RHQG1K",
+     "B0827LDCBN",
+     "B07ZDJ7YRZ",
+     "B085RTJ8VJ"
+    ],
     "eligible_cycle": [
      "B081CM6B5F",
      "B0827LDCBN",
@@ -6112,6 +7197,41 @@
      "B07VFLM1N8",
      "B086D7PJNN",
      "B082MK5JVC"
+    ],
+    "tree_first": [
+     "B07VFLM1N8",
+     "B07XP1MN29",
+     "B082MK5JVC",
+     "B084L86VTX",
+     "B07Z3KBWRW"
+    ],
+    "balanced_cycle": [
+     "B07XP1MN29",
+     "B07VFLM1N8",
+     "B084L86VTX",
+     "B082MK5JVC",
+     "B07Z3KBWRW"
+    ],
+    "adaptive_cycle": [
+     "B07XP1MN29",
+     "B084L86VTX",
+     "B07VFLM1N8",
+     "B086D7PJNN",
+     "B082MK5JVC"
+    ],
+    "density": [
+     "B07439MNM8",
+     "B082227JPK",
+     "B07TNS3D4X",
+     "B07Z6BGJS5",
+     "B083WDPP6K"
+    ],
+    "density_cycle": [
+     "B07XP1MN29",
+     "B07PB98CZ8",
+     "B07VFLM1N8",
+     "B084L86VTX",
+     "B07V1MKD8S"
     ],
     "eligible_cycle": [
      "B07XP1MN29",
@@ -6294,6 +7414,41 @@
      "B0839CMX9X",
      "B07YWRR2S5"
     ],
+    "tree_first": [
+     "B083V3FVHP",
+     "B07KXZ6CPT",
+     "B083WDPP6K",
+     "B0856TTXS1",
+     "B082KFVZLK"
+    ],
+    "balanced_cycle": [
+     "B083V3FVHP",
+     "B07KXZ6CPT",
+     "B083WDPP6K",
+     "B0856TTXS1",
+     "B082KFVZLK"
+    ],
+    "adaptive_cycle": [
+     "B07KXZ6CPT",
+     "B083FY4ZDB",
+     "B083V3FVHP",
+     "B0839CMX9X",
+     "B07YWRR2S5"
+    ],
+    "density": [
+     "B0836QVLD3",
+     "B01ANHX95C",
+     "B083C11G1K",
+     "B084NVW6BW",
+     "B086PHBYVX"
+    ],
+    "density_cycle": [
+     "B0828G3PJB",
+     "B07KXZ6CPT",
+     "B07VC83MX1",
+     "B083FY4ZDB",
+     "B083V3FVHP"
+    ],
     "eligible_cycle": [
      "B07YWRR2S5",
      "B07KXZ6CPT",
@@ -6474,6 +7629,41 @@
    "median_lead": 3,
    "alerts": 165
   },
+  "tree_first": {
+   "campaigns": 390,
+   "captured": 15,
+   "missed": 375,
+   "median_lead": 3,
+   "alerts": 165
+  },
+  "balanced_cycle": {
+   "campaigns": 390,
+   "captured": 17,
+   "missed": 373,
+   "median_lead": 3,
+   "alerts": 165
+  },
+  "adaptive_cycle": {
+   "campaigns": 390,
+   "captured": 19,
+   "missed": 371,
+   "median_lead": 3,
+   "alerts": 165
+  },
+  "density": {
+   "campaigns": 390,
+   "captured": 10,
+   "missed": 380,
+   "median_lead": 5.0,
+   "alerts": 165
+  },
+  "density_cycle": {
+   "campaigns": 390,
+   "captured": 18,
+   "missed": 372,
+   "median_lead": 3.0,
+   "alerts": 165
+  },
   "eligible_cycle": {
    "campaigns": 390,
    "captured": 16,
@@ -6488,32 +7678,282 @@
    "last": "2020-03-22",
    "trained_through": "2020-03-08",
    "rows": 18216,
-   "positives": 85
+   "positives": 85,
+   "schedule": "tree_cycle",
+   "matured_schedule_hits": {
+    "tree_cycle": 0,
+    "tree_first": 0,
+    "balanced_cycle": 0
+   }
   },
   {
    "first": "2020-03-23",
    "last": "2020-03-29",
    "trained_through": "2020-03-15",
    "rows": 34488,
-   "positives": 237
+   "positives": 237,
+   "schedule": "tree_cycle",
+   "matured_schedule_hits": {
+    "tree_cycle": 0,
+    "tree_first": 0,
+    "balanced_cycle": 0
+   }
   },
   {
    "first": "2020-03-30",
    "last": "2020-04-05",
    "trained_through": "2020-03-22",
    "rows": 50676,
-   "positives": 487
+   "positives": 487,
+   "schedule": "balanced_cycle",
+   "matured_schedule_hits": {
+    "tree_cycle": 2,
+    "tree_first": 2,
+    "balanced_cycle": 3
+   }
   },
   {
    "first": "2020-04-06",
    "last": "2020-04-17",
    "trained_through": "2020-03-29",
    "rows": 66671,
-   "positives": 850
+   "positives": 850,
+   "schedule": "tree_cycle",
+   "matured_schedule_hits": {
+    "tree_cycle": 6,
+    "tree_first": 4,
+    "balanced_cycle": 5
+   }
   }
  ],
  "eligible": 310,
  "reference_digest": "5c041a2bd237c156bb09dab538eea9820d34f4b5b894ef74ce7dfaf4d3afd82a",
+ "classification": {
+  "product_days": 74620,
+  "labeled_positive_days": 1842,
+  "methods": {
+   "pairwise": {
+    "tp": 11,
+    "fp": 154,
+    "tn": 72624,
+    "fn": 1831,
+    "accuracy": 0.9733985526668454,
+    "precision": 0.06666666666666667,
+    "recall": 0.005971769815418024,
+    "f1": 0.01096163428001993
+   },
+   "pointwise": {
+    "tp": 12,
+    "fp": 153,
+    "tn": 72625,
+    "fn": 1830,
+    "accuracy": 0.9734253551326723,
+    "precision": 0.07272727272727272,
+    "recall": 0.006514657980456026,
+    "f1": 0.01195814648729447
+   },
+   "boosted": {
+    "tp": 12,
+    "fp": 153,
+    "tn": 72625,
+    "fn": 1830,
+    "accuracy": 0.9734253551326723,
+    "precision": 0.07272727272727272,
+    "recall": 0.006514657980456026,
+    "f1": 0.01195814648729447
+   },
+   "volume": {
+    "tp": 7,
+    "fp": 158,
+    "tn": 72620,
+    "fn": 1835,
+    "accuracy": 0.9732913428035379,
+    "precision": 0.04242424242424243,
+    "recall": 0.003800217155266015,
+    "f1": 0.006975585450921774
+   },
+   "overlap": {
+    "tp": 5,
+    "fp": 160,
+    "tn": 72618,
+    "fn": 1837,
+    "accuracy": 0.9732377378718842,
+    "precision": 0.030303030303030304,
+    "recall": 0.0027144408251900108,
+    "f1": 0.004982561036372696
+   },
+   "fusion": {
+    "tp": 10,
+    "fp": 155,
+    "tn": 72623,
+    "fn": 1832,
+    "accuracy": 0.9733717502010185,
+    "precision": 0.06060606060606061,
+    "recall": 0.0054288816503800215,
+    "f1": 0.009965122072745391
+   },
+   "tgat": {
+    "tp": 4,
+    "fp": 161,
+    "tn": 72617,
+    "fn": 1838,
+    "accuracy": 0.9732109354060574,
+    "precision": 0.024242424242424242,
+    "recall": 0.002171552660152009,
+    "f1": 0.003986048829098156
+   },
+   "two_branch": {
+    "tp": 13,
+    "fp": 152,
+    "tn": 72626,
+    "fn": 1829,
+    "accuracy": 0.973452157598499,
+    "precision": 0.07878787878787878,
+    "recall": 0.007057546145494028,
+    "f1": 0.012954658694569009
+   },
+   "muted_graph": {
+    "tp": 9,
+    "fp": 156,
+    "tn": 72622,
+    "fn": 1833,
+    "accuracy": 0.9733449477351916,
+    "precision": 0.05454545454545454,
+    "recall": 0.004885993485342019,
+    "f1": 0.008968609865470852
+   },
+   "activity_only": {
+    "tp": 14,
+    "fp": 151,
+    "tn": 72627,
+    "fn": 1828,
+    "accuracy": 0.9734789600643259,
+    "precision": 0.08484848484848485,
+    "recall": 0.00760043431053203,
+    "f1": 0.013951170901843548
+   },
+   "graph_only": {
+    "tp": 10,
+    "fp": 155,
+    "tn": 72623,
+    "fn": 1832,
+    "accuracy": 0.9733717502010185,
+    "precision": 0.06060606060606061,
+    "recall": 0.0054288816503800215,
+    "f1": 0.009965122072745391
+   },
+   "reciprocal": {
+    "tp": 12,
+    "fp": 153,
+    "tn": 72625,
+    "fn": 1830,
+    "accuracy": 0.9734253551326723,
+    "precision": 0.07272727272727272,
+    "recall": 0.006514657980456026,
+    "f1": 0.01195814648729447
+   },
+   "interleaved": {
+    "tp": 18,
+    "fp": 147,
+    "tn": 72631,
+    "fn": 1824,
+    "accuracy": 0.9735861699276334,
+    "precision": 0.10909090909090909,
+    "recall": 0.009771986970684038,
+    "f1": 0.017937219730941704
+   },
+   "daily_tree": {
+    "tp": 16,
+    "fp": 149,
+    "tn": 72629,
+    "fn": 1826,
+    "accuracy": 0.9735325649959796,
+    "precision": 0.09696969696969697,
+    "recall": 0.008686210640608035,
+    "f1": 0.015944195316392625
+   },
+   "tree_cycle": {
+    "tp": 19,
+    "fp": 146,
+    "tn": 72632,
+    "fn": 1823,
+    "accuracy": 0.9736129723934602,
+    "precision": 0.11515151515151516,
+    "recall": 0.01031487513572204,
+    "f1": 0.018933731938216243
+   },
+   "tree_first": {
+    "tp": 15,
+    "fp": 150,
+    "tn": 72628,
+    "fn": 1827,
+    "accuracy": 0.9735057625301528,
+    "precision": 0.09090909090909091,
+    "recall": 0.008143322475570033,
+    "f1": 0.014947683109118086
+   },
+   "balanced_cycle": {
+    "tp": 17,
+    "fp": 148,
+    "tn": 72630,
+    "fn": 1825,
+    "accuracy": 0.9735593674618065,
+    "precision": 0.10303030303030303,
+    "recall": 0.009229098805646038,
+    "f1": 0.016940707523667164
+   },
+   "adaptive_cycle": {
+    "tp": 19,
+    "fp": 146,
+    "tn": 72632,
+    "fn": 1823,
+    "accuracy": 0.9736129723934602,
+    "precision": 0.11515151515151516,
+    "recall": 0.01031487513572204,
+    "f1": 0.018933731938216243
+   },
+   "density": {
+    "tp": 10,
+    "fp": 155,
+    "tn": 72623,
+    "fn": 1832,
+    "accuracy": 0.9733717502010185,
+    "precision": 0.06060606060606061,
+    "recall": 0.0054288816503800215,
+    "f1": 0.009965122072745391
+   },
+   "density_cycle": {
+    "tp": 18,
+    "fp": 147,
+    "tn": 72631,
+    "fn": 1824,
+    "accuracy": 0.9735861699276334,
+    "precision": 0.10909090909090909,
+    "recall": 0.009771986970684038,
+    "f1": 0.017937219730941704
+   },
+   "eligible_cycle": {
+    "tp": 16,
+    "fp": 149,
+    "tn": 72629,
+    "fn": 1826,
+    "accuracy": 0.9735325649959796,
+    "precision": 0.09696969696969697,
+    "recall": 0.008686210640608035,
+    "f1": 0.015944195316392625
+   },
+   "no_alerts": {
+    "tp": 0,
+    "fp": 0,
+    "tn": 72778,
+    "fn": 1842,
+    "accuracy": 0.9753149289734656,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   }
+  }
+ },
  "uncertainty": {
   "reference": "volume",
   "replicates": 2000,
@@ -6688,6 +8128,61 @@
      4.53206536665751
     ],
     "full_window_hits": 18
+   },
+   "tree_first": {
+    "both": 1,
+    "method_only": 14,
+    "volume_only": 6,
+    "difference_pp": 2.051282051282051,
+    "interval_pp": [
+     0.5897561226589834,
+     3.627178520960903
+    ],
+    "full_window_hits": 13
+   },
+   "balanced_cycle": {
+    "both": 1,
+    "method_only": 16,
+    "volume_only": 6,
+    "difference_pp": 2.5641025641025643,
+    "interval_pp": [
+     0.8796530990714657,
+     4.377880184331797
+    ],
+    "full_window_hits": 15
+   },
+   "adaptive_cycle": {
+    "both": 2,
+    "method_only": 17,
+    "volume_only": 5,
+    "difference_pp": 3.076923076923077,
+    "interval_pp": [
+     1.694711047580151,
+     4.53206536665751
+    ],
+    "full_window_hits": 18
+   },
+   "density": {
+    "both": 0,
+    "method_only": 10,
+    "volume_only": 7,
+    "difference_pp": 0.7692307692307693,
+    "interval_pp": [
+     0.0,
+     1.6812345376106617
+    ],
+    "full_window_hits": 9
+   },
+   "density_cycle": {
+    "both": 1,
+    "method_only": 17,
+    "volume_only": 6,
+    "difference_pp": 2.8205128205128207,
+    "interval_pp": [
+     1.256281407035176,
+     4.265719644169601
+    ],
+    "full_window_hits": 17
    },
    "eligible_cycle": {
     "both": 1,

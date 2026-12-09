@@ -128,7 +128,7 @@ def test_live_consensus_replays_its_own_archived_cooldown():
     from app.main import app
     client = TestClient(app)
     ledger = client.get("/phase1/phase2/development").json()
-    for method in ("interleaved", "reciprocal", "tree_cycle", "daily_tree", "eligible_cycle"):
+    for method in ("interleaved", "reciprocal", "tree_cycle", "daily_tree", "eligible_cycle", "adaptive_cycle", "tree_first", "balanced_cycle", "density", "density_cycle"):
         endpoint = f"/phase1/phase2/closing-replay?policy={method}"
         first = client.post(endpoint)
         first.raise_for_status()
@@ -157,3 +157,12 @@ def test_cooldown_is_checked_before_each_nominator_spends_its_turn():
     assert selected == [(1,"activity_only",2),(4,"two_branch",2),(2,"activity_only",3),
                         (3,"two_branch",3),(6,"daily_tree",1)]
     assert eligible_nominations(20,products,orders,dict.fromkeys(products,19)) == []
+
+def test_metrics_and_matured_schedule_cutoff():
+    from phase2.decision_metrics import confusion, choose_schedule
+    metrics = confusion(2,5,4,10)
+    assert (metrics["tp"],metrics["fp"],metrics["tn"],metrics["fn"]) == (2,3,3,2)
+    assert np.isclose(metrics["f1"],4/9) and metrics["accuracy"] == metrics["recall"] == .5
+    queues = {"tree_first":[(3,"x")]}
+    assert choose_schedule(10,queues,{"x":9})[0] == "tree_cycle"
+    assert choose_schedule(11,queues,{"x":9})[0] == "tree_first"
