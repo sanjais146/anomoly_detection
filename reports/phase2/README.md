@@ -1,6 +1,6 @@
 # Phase 2 review: forecasting Amazon recruitment campaigns
 
-Open [the standalone demonstration](review.html) in a browser. Compare the detectors, expand March 17, and reveal the following week. Product B084FDPJG6 entered the combined queue seven days before its March 24 recruitment record. Each daily decision exposes the raw rank and both signed branch outputs. Totals are computed before rounding. No server, cloud account or retraining is needed to inspect this development replay.
+Open [the standalone demonstration](review.html) in a browser. Choose **Replay March 17**, compare the activity-only queue, then select **Reveal the following week**. Replaying the case hides the outcome again. Product B084FDPJG6 entered the combined queue seven days before its March 24 recruitment record. Each daily decision exposes the raw rank and both signed branch outputs. Totals are computed before rounding. No server, cloud account or retraining is needed to inspect this development replay.
 
 ## Architecture
 

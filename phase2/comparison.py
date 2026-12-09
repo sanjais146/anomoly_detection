@@ -52,7 +52,7 @@ def render_comparison(report):
         groups.append(f"<details><summary>{title} ({len(cases)})</summary><table><thead><tr>"
                       "<th>Product</th><th>Recruitment post</th><th>Combined first alert</th>"
                       f"<th>Activity first alert</th></tr></thead><tbody>{rows}</tbody></table></details>")
-    return ("<section><h2>Which warnings changed when reviewer evidence was included?</h2>"
+    return ("<section id=changed-warnings><h2>Which warnings changed when reviewer evidence was included?</h2>"
             f"<p>The queues selected the same product on the same day in {audit['shared_slots']} of "
             f"{audit['issued']} slots per model. {audit['neither']} documented campaigns received "
             "no qualifying alert from either model.</p>"
