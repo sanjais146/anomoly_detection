@@ -89,14 +89,14 @@ def score_day(models,snapshot):
     return products,scores,contribution
 
 
-def allocate(day,products,ranking,last):
+def allocate(day,products,ranking,last,budget=BUDGET):
     selected = []
     for position,i in enumerate(ranking,1):
         p = products[i]
         if day-last.get(p,-100000) >= COOLDOWN:
             selected.append((i,position))
             last[p] = day
-            if len(selected) == BUDGET:
+            if len(selected) == budget:
                 break
     return selected
 

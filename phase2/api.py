@@ -17,6 +17,7 @@ from phase1.prepare import EPOCH, ROOT
 from phase1.early_warning import order_products, product_ties
 from phase1.rolling_forecast import allocate
 from phase2.decision_metrics import SCHEDULES
+from phase2.capacity import BUDGETS, POLICIES
 from phase2.consensus import consensus_orders, nominations, eligible_nominations
 from catboost import CatBoostRanker
 from phase2.experiment import ACTIVITY, GRAPH, OUT, Ranker, daily_inputs
@@ -83,7 +84,7 @@ def prepare_day(batch: Batch):
     return PreparedDay(batch.as_of,len(rows),product_ties(day, products),products,values,prior)
 
 
-Policy = Literal["two_branch", "interleaved", "reciprocal", "daily_tree", "tree_cycle", "eligible_cycle", "adaptive_cycle", "tree_first", "balanced_cycle", "density", "density_cycle"]
+Policy = Literal["activity_only", "two_branch", "interleaved", "reciprocal", "daily_tree", "tree_cycle", "eligible_cycle", "adaptive_cycle", "tree_first", "balanced_cycle", "density", "density_cycle"]
 
 
 @lru_cache(maxsize=1)
@@ -105,7 +106,14 @@ def density_model():
     return joblib.load(OUT/"density.joblib")
 
 
-def score_day(prepared: PreparedDay, policy: Policy = "two_branch"):
+def validate_budget(policy, budget):
+    if budget not in BUDGETS:
+        raise HTTPException(422, "Daily slots must be 1, 3, 5 or 10.")
+    if budget != 5 and policy not in POLICIES:
+        raise HTTPException(422, "Variable capacity is supported for three-model nominations and activity only.")
+
+
+def score_day(prepared: PreparedDay, policy: Policy = "two_branch", budget: int = 5):
     model, checkpoint = load_ranker()
     products, values = prepared.products, prepared.values
     result = dict(as_of=prepared.as_of, trained_through=date.fromisoformat(checkpoint["trained_through"]),
@@ -127,11 +135,13 @@ def score_day(prepared: PreparedDay, policy: Policy = "two_branch"):
     if schedule in (*SCHEDULES,"daily_tree","eligible_cycle","density_cycle"):
         tree_order = order_products(day, products, daily_ranker().predict(values,thread_count=1),prepared.ties)
         order = tree_order
-    if schedule in (*SCHEDULES,"interleaved","reciprocal","eligible_cycle","density_cycle"):
+    if schedule in (*SCHEDULES,"activity_only","interleaved","reciprocal","eligible_cycle","density_cycle"):
         with torch.inference_mode():
             activity_scores = activity_model()(torch.from_numpy(scaled)).numpy()
         activity_order = order_products(day, products, activity_scores,prepared.ties)
-        if schedule == "density_cycle":
+        if schedule == "activity_only":
+            order = activity_order
+        elif schedule == "density_cycle":
             order = nominations((activity_order,combined_order,tree_order,density_order),(0,1,3,1,2))
         elif schedule in (*SCHEDULES,"eligible_cycle"):
             order = nominations((activity_order,combined_order,tree_order),
@@ -146,7 +156,7 @@ def score_day(prepared: PreparedDay, policy: Policy = "two_branch"):
         chosen = [(i,raw_rank[i]) for i,_,_ in eligible]
         source_details = {i:dict(nominator=name,source_rank=rank) for i,name,rank in eligible}
     else:
-        chosen = allocate(day, products, order, prepared.prior.copy())
+        chosen = allocate(day, products, order, prepared.prior.copy(),budget=budget)
     result["queue"] = [dict(slot=slot, product=products[i], rank=rank, score=float(scores[i]),
                             activity=float(terms["activity"][i]), graph=float(terms["graph"][i]), **source_details.get(i,{}))
                        for slot,(i,rank) in enumerate(chosen,1)]
@@ -154,8 +164,9 @@ def score_day(prepared: PreparedDay, policy: Policy = "two_branch"):
 
 
 @router.post("/forecast")
-def forecast(batch: Batch, policy: Policy = "two_branch"):
-    return score_day(prepare_day(batch), policy)
+def forecast(batch: Batch, policy: Policy = "two_branch", budget: int = 5):
+    validate_budget(policy,budget)
+    return score_day(prepare_day(batch), policy,budget)
 
 
 @router.get("/development")
@@ -170,18 +181,19 @@ def closing_inputs():
 
 
 @router.post("/closing-replay")
-def closing_replay(policy: Policy = "two_branch"):
+def closing_replay(policy: Policy = "two_branch", budget: int = 5):
+    validate_budget(policy,budget)
     prepared = closing_inputs()
     if policy != "two_branch":
-        prepared = replace(prepared, prior=closing_prior(policy))
-    return score_day(prepared, policy)
+        prepared = replace(prepared, prior=closing_prior(policy,budget))
+    return score_day(prepared, policy,budget)
 
 
-@lru_cache(maxsize=10)
-def closing_prior(policy: Policy):
+@lru_cache(maxsize=24)
+def closing_prior(policy: Policy, budget: int = 5):
     report = json.loads((OUT/"development.json").read_text())
     return {p:(date.fromisoformat(row["day"])-EPOCH).days for row in report["days"][:-1]
-            for p in row["queues"][policy]}
+            for p in (row["queues"] if budget == 5 else row["capacity_queues"][str(budget)])[policy]}
 
 
 @lru_cache(maxsize=1)

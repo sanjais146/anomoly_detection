@@ -71,3 +71,16 @@ Every eligible product on every forecast day is one decision. Alerted products a
 The label-matured selector tied the incumbent at 19 hits; tree-first and balanced fixed schedules reached 15 and 17. The local-density model caught 10; the four-model cycle caught 18, including five missed by the incumbent and missing six it had caught. The four-model cycle had 1.794% F1, 97.359% accuracy and 0.977% recall. The paired difference in campaign capture was -0.26 percentage points (95% seven-day block interval -1.05 to +0.53). Neither challenger qualified for promotion. May remains reserved.
 
 The dashboard shows F1, accuracy, recall and four confusion counts for the selected comparator, the incumbent and a no-alert policy. Live batch inference supports the fixed and adaptive schedules and the local-density policies. The adaptive schedule uses the last fitted checkpoint's fold decision when serving new batches. The development ledger includes fold-by-fold matured hit counts and the selected schedules.
+
+## How investigation capacity changes outcomes
+
+Open Investigation capacity on the Phase 2 forecast tab. Select a daily budget to compare activity alone with three-model nominations, then inspect the two queues for the displayed date. Each budget gets its own cooldown history. The live panel and the forecast and closing-replay endpoints support budget=1, 3, 5 or 10 for policy=activity_only and tree_cycle. Supply prior alert dates from the same policy and capacity for new review batches. Other methods retain five slots per day.
+
+| Daily slots | Investigations | Three-model captures | Activity-only captures | Three-model F1 | Three-model product-day recall | Three-model accuracy |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 33 | 2 | 2 | 0.213% | 0.109% | 97.493% |
+| 3 | 99 | 11 | 12 | 1.133% | 0.597% | 97.428% |
+| 5 | 165 | 19 | 14 | 1.893% | 1.031% | 97.361% |
+| 10 | 330 | 25 | 20 | 2.302% | 1.357% | 97.156% |
+
+All comparisons cover the same 33 development dates, 390 campaign records and 74,620 eligible product-days. Doubling daily capacity from five to ten yielded six additional captures in aggregate at 165 additional investigations. This is a workload tradeoff; it does not establish a better five-slot model. Missing recruitment records remain unverified. May is still reserved.

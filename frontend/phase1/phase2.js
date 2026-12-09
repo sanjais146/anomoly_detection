@@ -20,7 +20,22 @@
                 (r.margin ?? r.score).toFixed(3)]));
     }
     function selectedDay() { return report.days.find(row=>row.day===dates.value); }
+    function showCapacity(){
+        const budget=$("p2-capacity").value, day=selectedDay();
+        const totals=report.capacity[budget], queues=day.capacity_queues[budget];
+        const percent=n=>(100*n).toFixed(3)+"%";
+        table("p2-cap-summary",["Policy","Investigations","Campaigns caught","Precision","Recall","F1","Accuracy"],
+            ["tree_cycle","activity_only"].map(name=>{
+                const m=totals[name];
+                return [labels[name],m.alerts,m.captured+" / "+m.campaigns,percent(m.precision),
+                        percent(m.recall),percent(m.f1),percent(m.accuracy)];
+            }));
+        $("p2-cap-day").textContent=day.day+" · "+budget+" daily slots";
+        table("p2-cap-queues",["Slot","Three-model nominations","Activity only"],
+            queues.tree_cycle.map((p,i)=>[i+1,p,queues.activity_only[i] || "—"]));
+    }
     function update() {
+        showCapacity();
         const row=selectedDay(), method=methods.value;
         scoreTable("p2-combined",row.contributions);
         if(method==="eligible_cycle"){
@@ -60,9 +75,16 @@
         $("p2-outcome").textContent="Combined queue: "+outcome("two_branch")+" | "+labels[methods.value]+": "+outcome(methods.value);
         reveal.setAttribute("aria-expanded","true");reveal.textContent="Hide following week";
     };
+    function syncLiveBudget(){
+        const variable=["tree_cycle","activity_only"].includes($("p2-policy").value);
+        if(!variable) $("p2-live-budget").value="5";
+        $("p2-live-budget").disabled=!variable;
+    }
+    $("p2-policy").onchange=syncLiveBudget;
+    syncLiveBudget();
     async function run(upload) {
         const status=$("p2-status");
-        $("p2-policy").disabled=true;
+        $("p2-policy").disabled=$("p2-live-budget").disabled=true;
         $("p2-run").disabled=$("p2-upload").disabled=true;
         $("p2-live").replaceChildren();status.textContent="Scoring reviewsâ€¦";
         try {
@@ -74,12 +96,12 @@
                 route="phase2/forecast";options={method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)};
             }
             const policy=$("p2-policy");
-            const result=await api(route+"?policy="+encodeURIComponent(policy.value),options);
+            const result=await api(route+"?policy="+encodeURIComponent(policy.value)+"&budget="+$("p2-live-budget").value,options);
             status.textContent=policy.selectedOptions[0].text+" Â· "+result.as_of+" Â· "+fmt(result.reviews_used)+" reviews Â· "+
                 fmt(result.eligible_products)+" eligible products Â· "+result.queue.length+" alerts";
             scoreTable("p2-live",result.queue);
         } catch(error){status.textContent=error.message;}
-        finally{$("p2-policy").disabled=false;$("p2-run").disabled=$("p2-upload").disabled=false;}
+        finally{$("p2-policy").disabled=false;syncLiveBudget();$("p2-run").disabled=$("p2-upload").disabled=false;}
     }
     $("p2-run").onclick=()=>run(false);$("p2-upload").onclick=()=>run(true);
     reveal.disabled=true;
@@ -88,6 +110,6 @@
         for(const row of data.days) dates.add(new Option(row.day,row.day));
         for(const [id,label] of Object.entries(labels)) methods.add(new Option(label,id));
         dates.value="2020-03-17";dates.onchange=methods.onchange=update;
-        reveal.disabled=false;update();
+        $("p2-capacity").onchange=showCapacity;reveal.disabled=false;update();
     }).catch(error=>{$("p2-combined").textContent=error.message;});
 })();

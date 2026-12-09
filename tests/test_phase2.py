@@ -166,3 +166,20 @@ def test_metrics_and_matured_schedule_cutoff():
     queues = {"tree_first":[(3,"x")]}
     assert choose_schedule(10,queues,{"x":9})[0] == "tree_cycle"
     assert choose_schedule(11,queues,{"x":9})[0] == "tree_first"
+
+def test_capacity_endpoints_use_matching_cooldown_histories():
+    from fastapi.testclient import TestClient
+    from app.main import app
+    client = TestClient(app)
+    report = client.get("/phase1/phase2/development").json()
+    for budget, policies in report["capacity"].items():
+        for policy, metrics in policies.items():
+            route = f"/phase1/phase2/closing-replay?policy={policy}&budget={budget}"
+            response = client.post(route)
+            response.raise_for_status()
+            assert [r["product"] for r in response.json()["queue"]] == report["days"][-1]["capacity_queues"][budget][policy]
+            assert metrics["alerts"] == len(report["days"])*int(budget)
+            if budget == "5":
+                assert metrics["f1"] == report["classification"]["methods"][policy]["f1"]
+    assert client.post("/phase1/phase2/closing-replay?policy=tree_cycle&budget=0").status_code == 422
+    assert client.post("/phase1/phase2/closing-replay?policy=daily_tree&budget=10").status_code == 422

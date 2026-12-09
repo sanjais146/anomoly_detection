@@ -8,6 +8,7 @@ import numpy as np
 import torch
 from torch import nn
 
+from phase2.capacity import CapacityReplay
 from phase2.consensus import consensus_orders, nominate, eligible_nominations
 import joblib
 from phase2.local_density import LocalDensity
@@ -96,6 +97,7 @@ def run(archive):
             for d in days}
     last = {name: {} for name in (*VARIANTS, "muted_graph", "reciprocal", "interleaved", "daily_tree", *SCHEDULES, "adaptive_cycle", "density", "density_cycle", "eligible_cycle")}
     alerts = defaultdict(list)
+    capacity = CapacityReplay()
     records, folds = [], []
     for block in BLOCKS:
         training = range(START, block[0]-7)
@@ -159,9 +161,13 @@ def run(archive):
             queues["eligible_cycle"] = [products[i] for i,_,_ in nominations]
             last["eligible_cycle"].update(dict.fromkeys(queues["eligible_cycle"],d))
             sources = [dict(product=products[i],nominator=name,source_rank=rank) for i,name,rank in nominations]
+            workload_queues = capacity.issue(d,products,dict(tree_cycle=policies["tree_cycle"],
+                                                           activity_only=orders["activity_only"]))
+            if any(queue != queues[name] for name,queue in workload_queues["5"].items()):
+                raise ValueError("Five-slot capacity replay diverged from reference policy")
             for name,queue in queues.items():
                 alerts[name].extend((d,p) for p in queue)
-            records.append(dict(day=iso(d), queues=queues, contributions=contributions, nominations=sources))
+            records.append(dict(day=iso(d), queues=queues, contributions=contributions, nominations=sources, capacity_queues=workload_queues))
     span = range(BLOCKS[0][0], BLOCKS[-1][-1]+1)
     results = {n:metrics(queue,posts,span) for n,queue in alerts.items()}
     if any(results[n] != original for n,original in reference["results"].items()):
@@ -170,6 +176,7 @@ def run(archive):
                   days=records,results=results,folds=folds,eligible=reference["eligible"],
                   reference_digest=reference["queue_sha256"])
     report["classification"] = classification(span,data,alerts,posts)
+    report["capacity"] = capacity.summary(span,posts,report["classification"])
     report["uncertainty"] = summarize(report)
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT/"development.json").write_text(json.dumps(report,allow_nan=False,indent=1))
