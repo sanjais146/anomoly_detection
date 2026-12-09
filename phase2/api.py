@@ -13,9 +13,9 @@ from fastapi.responses import FileResponse, RedirectResponse
 from pydantic import BaseModel, Field, StringConstraints
 
 from phase1.prepare import EPOCH, ROOT
-from phase1.early_warning import order_products
+from phase1.early_warning import order_products, product_ties
 from phase1.rolling_forecast import allocate
-from phase2.consensus import consensus_orders, nominate
+from phase2.consensus import consensus_orders, nominations, eligible_nominations
 from catboost import CatBoostRanker
 from phase2.experiment import ACTIVITY, GRAPH, OUT, Ranker, daily_inputs
 
@@ -60,6 +60,7 @@ def evaluation():
 class PreparedDay:
     as_of: date
     review_count: int
+    ties: list[bytes]
     products: list[str]
     values: np.ndarray
     prior: dict[str, int]
@@ -77,10 +78,10 @@ def prepare_day(batch: Batch):
                   for r in batch.reviews if 0 <= (batch.as_of-r.day).days < 28)
     products, values = daily_inputs(day, rows) if rows else ([], np.empty((0, len(ACTIVITY)+len(GRAPH))))
     prior = {p:(stamp-EPOCH).days for p,stamp in batch.last_alerts.items()}
-    return PreparedDay(batch.as_of,len(rows),products,values,prior)
+    return PreparedDay(batch.as_of,len(rows),product_ties(day, products),products,values,prior)
 
 
-Policy = Literal["two_branch", "interleaved", "reciprocal", "daily_tree", "tree_cycle"]
+Policy = Literal["two_branch", "interleaved", "reciprocal", "daily_tree", "tree_cycle", "eligible_cycle"]
 
 
 @lru_cache(maxsize=1)
@@ -110,22 +111,30 @@ def score_day(prepared: PreparedDay, policy: Policy = "two_branch"):
     with torch.inference_mode():
         terms = model.components(torch.from_numpy(scaled))
         scores = (terms["activity"]+terms["graph"]).numpy()
-    combined_order = order_products(day,products,scores)
+    combined_order = order_products(day,products,scores,prepared.ties)
     order = combined_order
-    if policy in ("daily_tree","tree_cycle"):
-        tree_order = order_products(day, products, daily_ranker().predict(values,thread_count=1))
+    if policy in ("daily_tree","tree_cycle","eligible_cycle"):
+        tree_order = order_products(day, products, daily_ranker().predict(values,thread_count=1),prepared.ties)
         order = tree_order
-    if policy in ("interleaved","reciprocal","tree_cycle"):
+    if policy in ("interleaved","reciprocal","tree_cycle","eligible_cycle"):
         with torch.inference_mode():
             activity_scores = activity_model()(torch.from_numpy(scaled)).numpy()
-        activity_order = order_products(day, products, activity_scores)
-        if policy == "tree_cycle":
-            order = nominate((activity_order,combined_order,tree_order),(0,1,0,1,2))
+        activity_order = order_products(day, products, activity_scores,prepared.ties)
+        if policy in ("tree_cycle","eligible_cycle"):
+            order = nominations((activity_order,combined_order,tree_order),(0,1,0,1,2))
         else:
             order = consensus_orders(day,products,activity_order,combined_order)[policy]
-    chosen = allocate(day, products, order, prepared.prior.copy())
+    source_details = {}
+    if policy == "eligible_cycle":
+        eligible = eligible_nominations(day,products,dict(activity_only=activity_order,
+            two_branch=combined_order,daily_tree=tree_order),prepared.prior)
+        raw_rank = {i:rank for rank,i in enumerate(order,1)}
+        chosen = [(i,raw_rank[i]) for i,_,_ in eligible]
+        source_details = {i:dict(nominator=name,source_rank=rank) for i,name,rank in eligible}
+    else:
+        chosen = allocate(day, products, order, prepared.prior.copy())
     result["queue"] = [dict(slot=slot, product=products[i], rank=rank, score=float(scores[i]),
-                            activity=float(terms["activity"][i]), graph=float(terms["graph"][i]))
+                            activity=float(terms["activity"][i]), graph=float(terms["graph"][i]), **source_details.get(i,{}))
                        for slot,(i,rank) in enumerate(chosen,1)]
     return result
 
@@ -154,7 +163,7 @@ def closing_replay(policy: Policy = "two_branch"):
     return score_day(prepared, policy)
 
 
-@lru_cache(maxsize=4)
+@lru_cache(maxsize=5)
 def closing_prior(policy: Policy):
     report = json.loads((OUT/"development.json").read_text())
     return {p:(date.fromisoformat(row["day"])-EPOCH).days for row in report["days"][:-1]

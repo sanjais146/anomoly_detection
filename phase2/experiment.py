@@ -8,7 +8,7 @@ import numpy as np
 import torch
 from torch import nn
 
-from phase2.consensus import consensus_orders, nominate
+from phase2.consensus import consensus_orders, nominate, eligible_nominations
 from phase2.boosted_rank import fit_ranker
 from phase1.campaign import START, Window, iso, read_archive
 from phase1.early_warning import snapshot, lead, metrics, order_products
@@ -91,7 +91,7 @@ def run(archive):
     days = range(START, BLOCKS[-1][-1] + 1)
     data = {d: daily_inputs(d, [row for k in range(d-27, d+1) for row in daily_events[k]])
             for d in days}
-    last = {name: {} for name in (*VARIANTS, "muted_graph", "reciprocal", "interleaved", "daily_tree", "tree_cycle")}
+    last = {name: {} for name in (*VARIANTS, "muted_graph", "reciprocal", "interleaved", "daily_tree", "tree_cycle", "eligible_cycle")}
     alerts = defaultdict(list)
     records, folds = [], []
     for block in BLOCKS:
@@ -144,9 +144,14 @@ def run(archive):
             for name, order in policies.items():
                 selected = allocate(d,products,order,last[name])
                 queues[name] = [products[i] for i,_ in selected]
+            nominations = eligible_nominations(d,products,dict(activity_only=orders["activity_only"],
+                two_branch=orders["two_branch"],daily_tree=policies["daily_tree"]),last["eligible_cycle"])
+            queues["eligible_cycle"] = [products[i] for i,_,_ in nominations]
+            last["eligible_cycle"].update(dict.fromkeys(queues["eligible_cycle"],d))
+            sources = [dict(product=products[i],nominator=name,source_rank=rank) for i,name,rank in nominations]
             for name,queue in queues.items():
                 alerts[name].extend((d,p) for p in queue)
-            records.append(dict(day=iso(d), queues=queues, contributions=contributions))
+            records.append(dict(day=iso(d), queues=queues, contributions=contributions, nominations=sources))
     span = range(BLOCKS[0][0], BLOCKS[-1][-1]+1)
     results = {n:metrics(queue,posts,span) for n,queue in alerts.items()}
     if any(results[n] != original for n,original in reference["results"].items()):

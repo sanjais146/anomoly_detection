@@ -52,8 +52,13 @@ def lead(day, product, posts):
     return delta if 1 <= delta <= 7 else None
 
 
-def order_products(day, products, scores):
-    ties = [hashlib.sha256(f"{day}|{p}".encode()).digest() for p in products]
+def product_ties(day, products):
+    return [hashlib.sha256(f"{day}|{p}".encode()).digest() for p in products]
+
+
+def order_products(day, products, scores, ties=None):
+    if ties is None:
+        ties = product_ties(day, products)
     return sorted(range(len(products)),key=lambda i:(-scores[i],ties[i]))
 
 

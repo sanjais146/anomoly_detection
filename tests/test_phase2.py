@@ -128,7 +128,7 @@ def test_live_consensus_replays_its_own_archived_cooldown():
     from app.main import app
     client = TestClient(app)
     ledger = client.get("/phase1/phase2/development").json()
-    for method in ("interleaved", "reciprocal", "tree_cycle", "daily_tree"):
+    for method in ("interleaved", "reciprocal", "tree_cycle", "daily_tree", "eligible_cycle"):
         endpoint = f"/phase1/phase2/closing-replay?policy={method}"
         first = client.post(endpoint)
         first.raise_for_status()
@@ -147,3 +147,13 @@ def test_boosted_pairs_share_dates_and_balance_repeated_positive_products():
         assert winner//3 == loser//3 and labels[winner] and not labels[loser]
         mass[products[winner%3]] += weight
     assert np.isclose(mass["positive"],mass["other"])
+
+def test_cooldown_is_checked_before_each_nominator_spends_its_turn():
+    from phase2.consensus import eligible_nominations
+    products = list("ABCDEFG")
+    orders = dict(activity_only=list(range(7)), two_branch=[0,4,3,2,1,5,6],
+                  daily_tree=[6,5,4,3,2,1,0])
+    selected = eligible_nominations(20,products,orders,dict(A=14,B=13))
+    assert selected == [(1,"activity_only",2),(4,"two_branch",2),(2,"activity_only",3),
+                        (3,"two_branch",3),(6,"daily_tree",1)]
+    assert eligible_nominations(20,products,orders,dict.fromkeys(products,19)) == []

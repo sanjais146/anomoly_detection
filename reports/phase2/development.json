@@ -501,6 +501,13 @@
      "B07VRLMVY2",
      "B081J1MB4Z",
      "B07XCCCFRF"
+    ],
+    "eligible_cycle": [
+     "B082YYTJXW",
+     "B07BRQ15GW",
+     "B07VRLMVY2",
+     "B081J1MB4Z",
+     "B07XCCCFRF"
     ]
    },
    "contributions": [
@@ -538,6 +545,33 @@
      "margin": 1.1199201345443726,
      "activity": 0.5310695171356201,
      "graph": 0.5888506174087524
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B082YYTJXW",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B07BRQ15GW",
+     "nominator": "two_branch",
+     "source_rank": 1
+    },
+    {
+     "product": "B07VRLMVY2",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B081J1MB4Z",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B07XCCCFRF",
+     "nominator": "daily_tree",
+     "source_rank": 1
     }
    ]
   },
@@ -648,6 +682,13 @@
      "B084ZDPNTT",
      "B079N6RW4P",
      "B084FDPJG6"
+    ],
+    "eligible_cycle": [
+     "B07RQXQNGN",
+     "B07HG456JN",
+     "B0836T7F6Y",
+     "B084ZDPNTT",
+     "B079N6RW4P"
     ]
    },
    "contributions": [
@@ -685,6 +726,33 @@
      "margin": 1.072029709815979,
      "activity": 0.8523088693618774,
      "graph": 0.21972087025642395
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07RQXQNGN",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B07HG456JN",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B0836T7F6Y",
+     "nominator": "activity_only",
+     "source_rank": 4
+    },
+    {
+     "product": "B084ZDPNTT",
+     "nominator": "two_branch",
+     "source_rank": 3
+    },
+    {
+     "product": "B079N6RW4P",
+     "nominator": "daily_tree",
+     "source_rank": 1
     }
    ]
   },
@@ -795,6 +863,13 @@
      "B072FS9MC8",
      "B083KB1WSP",
      "B082X185SF"
+    ],
+    "eligible_cycle": [
+     "B083JT72XG",
+     "B084FDPJG6",
+     "B083KB1WSP",
+     "B083DR7XFB",
+     "B072FS9MC8"
     ]
    },
    "contributions": [
@@ -832,6 +907,33 @@
      "margin": 0.9935231804847717,
      "activity": 0.6417809128761292,
      "graph": 0.3517422676086426
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B083JT72XG",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B084FDPJG6",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B083KB1WSP",
+     "nominator": "activity_only",
+     "source_rank": 4
+    },
+    {
+     "product": "B083DR7XFB",
+     "nominator": "two_branch",
+     "source_rank": 4
+    },
+    {
+     "product": "B072FS9MC8",
+     "nominator": "daily_tree",
+     "source_rank": 1
     }
    ]
   },
@@ -942,6 +1044,13 @@
      "B07SQXTJBR",
      "B07TS4NZT7",
      "B083J36134"
+    ],
+    "eligible_cycle": [
+     "B07TS4NZT7",
+     "B07SLR4SKQ",
+     "B083J36134",
+     "B07SQYCQL4",
+     "B07SQXTJBR"
     ]
    },
    "contributions": [
@@ -979,6 +1088,33 @@
      "margin": 0.9238961935043335,
      "activity": 0.8057597875595093,
      "graph": 0.11813642829656601
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07TS4NZT7",
+     "nominator": "activity_only",
+     "source_rank": 3
+    },
+    {
+     "product": "B07SLR4SKQ",
+     "nominator": "two_branch",
+     "source_rank": 1
+    },
+    {
+     "product": "B083J36134",
+     "nominator": "activity_only",
+     "source_rank": 4
+    },
+    {
+     "product": "B07SQYCQL4",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B07SQXTJBR",
+     "nominator": "daily_tree",
+     "source_rank": 1
     }
    ]
   },
@@ -1089,6 +1225,13 @@
      "B083FQR6B8",
      "B07SJWB7SF",
      "B083J75P7F"
+    ],
+    "eligible_cycle": [
+     "B07SJWB7SF",
+     "B07ZH4PT1G",
+     "B082X185SF",
+     "B07RJT3TK1",
+     "B0812GK8NB"
     ]
    },
    "contributions": [
@@ -1126,6 +1269,33 @@
      "margin": 0.9249227046966553,
      "activity": 0.5980445146560669,
      "graph": 0.326878160238266
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07SJWB7SF",
+     "nominator": "activity_only",
+     "source_rank": 5
+    },
+    {
+     "product": "B07ZH4PT1G",
+     "nominator": "two_branch",
+     "source_rank": 1
+    },
+    {
+     "product": "B082X185SF",
+     "nominator": "activity_only",
+     "source_rank": 6
+    },
+    {
+     "product": "B07RJT3TK1",
+     "nominator": "two_branch",
+     "source_rank": 3
+    },
+    {
+     "product": "B0812GK8NB",
+     "nominator": "daily_tree",
+     "source_rank": 3
     }
    ]
   },
@@ -1236,6 +1406,13 @@
      "B07WW339NR",
      "B0828Q2J4B",
      "B084MJHV34"
+    ],
+    "eligible_cycle": [
+     "B083TL8RPJ",
+     "B083J75P7F",
+     "B07WW339NR",
+     "B0828Q2J4B",
+     "B07P83NM96"
     ]
    },
    "contributions": [
@@ -1273,6 +1450,33 @@
      "margin": 0.8775889873504639,
      "activity": 0.5869574546813965,
      "graph": 0.2906315326690674
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B083TL8RPJ",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B083J75P7F",
+     "nominator": "two_branch",
+     "source_rank": 3
+    },
+    {
+     "product": "B07WW339NR",
+     "nominator": "activity_only",
+     "source_rank": 4
+    },
+    {
+     "product": "B0828Q2J4B",
+     "nominator": "two_branch",
+     "source_rank": 4
+    },
+    {
+     "product": "B07P83NM96",
+     "nominator": "daily_tree",
+     "source_rank": 1
     }
    ]
   },
@@ -1383,6 +1587,13 @@
      "B07W8F3X8W",
      "B083NT36M2",
      "B07S62B96W"
+    ],
+    "eligible_cycle": [
+     "B07JVH4CQ2",
+     "B00CXAEX5I",
+     "B07Y26BQDC",
+     "B083NT36M2",
+     "B07W8F3X8W"
     ]
    },
    "contributions": [
@@ -1420,6 +1631,33 @@
      "margin": 0.9017577171325684,
      "activity": 0.32616838812828064,
      "graph": 0.5755892992019653
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07JVH4CQ2",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B00CXAEX5I",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B07Y26BQDC",
+     "nominator": "activity_only",
+     "source_rank": 7
+    },
+    {
+     "product": "B083NT36M2",
+     "nominator": "two_branch",
+     "source_rank": 4
+    },
+    {
+     "product": "B07W8F3X8W",
+     "nominator": "daily_tree",
+     "source_rank": 1
     }
    ]
   },
@@ -1530,6 +1768,13 @@
      "B085ZXJTWC",
      "B07WV6LT2X",
      "B07VW62TLT"
+    ],
+    "eligible_cycle": [
+     "B084TGMTCQ",
+     "B083TFPP2M",
+     "B083HXSFBD",
+     "B085ZXJTWC",
+     "B07WV6LT2X"
     ]
    },
    "contributions": [
@@ -1567,6 +1812,33 @@
      "margin": 1.275585412979126,
      "activity": 0.9925822019577026,
      "graph": 0.2830032408237457
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B084TGMTCQ",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B083TFPP2M",
+     "nominator": "two_branch",
+     "source_rank": 1
+    },
+    {
+     "product": "B083HXSFBD",
+     "nominator": "activity_only",
+     "source_rank": 5
+    },
+    {
+     "product": "B085ZXJTWC",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B07WV6LT2X",
+     "nominator": "daily_tree",
+     "source_rank": 1
     }
    ]
   },
@@ -1677,6 +1949,13 @@
      "B07C25P924",
      "B084FDPJG6",
      "B07ZP1Z5LW"
+    ],
+    "eligible_cycle": [
+     "B07QVXT98X",
+     "B07VW62TLT",
+     "B0832Y71J5",
+     "B07C25P924",
+     "B07RZ44W7X"
     ]
    },
    "contributions": [
@@ -1714,6 +1993,33 @@
      "margin": 1.3323320150375366,
      "activity": 1.070242166519165,
      "graph": 0.26208987832069397
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07QVXT98X",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B07VW62TLT",
+     "nominator": "two_branch",
+     "source_rank": 1
+    },
+    {
+     "product": "B0832Y71J5",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B07C25P924",
+     "nominator": "two_branch",
+     "source_rank": 3
+    },
+    {
+     "product": "B07RZ44W7X",
+     "nominator": "daily_tree",
+     "source_rank": 2
     }
    ]
   },
@@ -1824,6 +2130,13 @@
      "B07V8GSY9X",
      "B073HBKS4W",
      "B08351RD5W"
+    ],
+    "eligible_cycle": [
+     "B07ZNDCF8W",
+     "B07WHGCT5Q",
+     "B07V8GSY9X",
+     "B073HBKS4W",
+     "B084FDPJG6"
     ]
    },
    "contributions": [
@@ -1861,6 +2174,33 @@
      "margin": 1.2708320617675781,
      "activity": 1.2961219549179077,
      "graph": -0.025289854034781456
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07ZNDCF8W",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B07WHGCT5Q",
+     "nominator": "two_branch",
+     "source_rank": 1
+    },
+    {
+     "product": "B07V8GSY9X",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B073HBKS4W",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B084FDPJG6",
+     "nominator": "daily_tree",
+     "source_rank": 3
     }
    ]
   },
@@ -1971,6 +2311,13 @@
      "B07RZ44W7X",
      "B015TJ56EG",
      "B07M6R3CPB"
+    ],
+    "eligible_cycle": [
+     "B07ZKS153H",
+     "B07DKVZD3H",
+     "B07ZP1Z5LW",
+     "B08351RD5W",
+     "B07M6R3CPB"
     ]
    },
    "contributions": [
@@ -2008,6 +2355,33 @@
      "margin": 1.227569818496704,
      "activity": 1.2082595825195312,
      "graph": 0.019310230389237404
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07ZKS153H",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B07DKVZD3H",
+     "nominator": "two_branch",
+     "source_rank": 1
+    },
+    {
+     "product": "B07ZP1Z5LW",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B08351RD5W",
+     "nominator": "two_branch",
+     "source_rank": 4
+    },
+    {
+     "product": "B07M6R3CPB",
+     "nominator": "daily_tree",
+     "source_rank": 2
     }
    ]
   },
@@ -2118,6 +2492,13 @@
      "B07QNHQ6Y4",
      "B07WC8TH8T",
      "B082NLS4HQ"
+    ],
+    "eligible_cycle": [
+     "B07WYYWDTW",
+     "B07QNHQ6Y4",
+     "B0836QMWFM",
+     "B07WC8TH8T",
+     "B083KB1WSP"
     ]
    },
    "contributions": [
@@ -2155,6 +2536,33 @@
      "margin": 1.3140536546707153,
      "activity": 1.2588125467300415,
      "graph": 0.05524114519357681
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07WYYWDTW",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B07QNHQ6Y4",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B0836QMWFM",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B07WC8TH8T",
+     "nominator": "two_branch",
+     "source_rank": 3
+    },
+    {
+     "product": "B083KB1WSP",
+     "nominator": "daily_tree",
+     "source_rank": 2
     }
    ]
   },
@@ -2265,6 +2673,13 @@
      "B08111WW8Z",
      "B08572LXLQ",
      "B07VGJS45M"
+    ],
+    "eligible_cycle": [
+     "B082YZLNVD",
+     "B07ZVFHHJY",
+     "B08111WW8Z",
+     "B08572LXLQ",
+     "B08353DNT3"
     ]
    },
    "contributions": [
@@ -2302,6 +2717,33 @@
      "margin": 1.3501462936401367,
      "activity": 1.0582226514816284,
      "graph": 0.2919236421585083
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B082YZLNVD",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B07ZVFHHJY",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B08111WW8Z",
+     "nominator": "activity_only",
+     "source_rank": 3
+    },
+    {
+     "product": "B08572LXLQ",
+     "nominator": "two_branch",
+     "source_rank": 3
+    },
+    {
+     "product": "B08353DNT3",
+     "nominator": "daily_tree",
+     "source_rank": 2
     }
    ]
   },
@@ -2412,6 +2854,13 @@
      "B082YYTJXW",
      "B081SZTDN2",
      "B07ZF5X3KQ"
+    ],
+    "eligible_cycle": [
+     "B082YYTJXW",
+     "B07R7KKWVH",
+     "B081SZTDN2",
+     "B07VGJS45M",
+     "B07ZCVYB82"
     ]
    },
    "contributions": [
@@ -2449,6 +2898,33 @@
      "margin": 1.3609943389892578,
      "activity": 1.212684988975525,
      "graph": 0.14830940961837769
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B082YYTJXW",
+     "nominator": "activity_only",
+     "source_rank": 4
+    },
+    {
+     "product": "B07R7KKWVH",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B081SZTDN2",
+     "nominator": "activity_only",
+     "source_rank": 6
+    },
+    {
+     "product": "B07VGJS45M",
+     "nominator": "two_branch",
+     "source_rank": 3
+    },
+    {
+     "product": "B07ZCVYB82",
+     "nominator": "daily_tree",
+     "source_rank": 1
     }
    ]
   },
@@ -2559,6 +3035,13 @@
      "B0859Y883G",
      "B07CFWQ5SC",
      "B084P9RXC6"
+    ],
+    "eligible_cycle": [
+     "B081JWR53P",
+     "B07SX8JJF5",
+     "B0859Y883G",
+     "B07CFWQ5SC",
+     "B084P9RXC6"
     ]
    },
    "contributions": [
@@ -2596,6 +3079,33 @@
      "margin": 2.044501304626465,
      "activity": 1.664069652557373,
      "graph": 0.38043153285980225
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B081JWR53P",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B07SX8JJF5",
+     "nominator": "two_branch",
+     "source_rank": 1
+    },
+    {
+     "product": "B0859Y883G",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B07CFWQ5SC",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B084P9RXC6",
+     "nominator": "daily_tree",
+     "source_rank": 1
     }
    ]
   },
@@ -2706,6 +3216,13 @@
      "B07WD9RG5D",
      "B083H5Y773",
      "B082G62FQ7"
+    ],
+    "eligible_cycle": [
+     "B07Y18V991",
+     "B082G62FQ7",
+     "B07VGDXW81",
+     "B083HY668N",
+     "B07WD9RG5D"
     ]
    },
    "contributions": [
@@ -2743,6 +3260,33 @@
      "margin": 1.9453167915344238,
      "activity": 1.3491220474243164,
      "graph": 0.5961947441101074
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07Y18V991",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B082G62FQ7",
+     "nominator": "two_branch",
+     "source_rank": 3
+    },
+    {
+     "product": "B07VGDXW81",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B083HY668N",
+     "nominator": "two_branch",
+     "source_rank": 6
+    },
+    {
+     "product": "B07WD9RG5D",
+     "nominator": "daily_tree",
+     "source_rank": 1
     }
    ]
   },
@@ -2853,6 +3397,13 @@
      "B08139F9HH",
      "B07VW62TLT",
      "B07YZHPHLD"
+    ],
+    "eligible_cycle": [
+     "B07XG6HQT3",
+     "B07YZHPHLD",
+     "B083H5Y773",
+     "B07MH4YCHZ",
+     "B082KBBF9Q"
     ]
    },
    "contributions": [
@@ -2890,6 +3441,33 @@
      "margin": 1.919262170791626,
      "activity": 1.373075008392334,
      "graph": 0.546187162399292
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07XG6HQT3",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B07YZHPHLD",
+     "nominator": "two_branch",
+     "source_rank": 5
+    },
+    {
+     "product": "B083H5Y773",
+     "nominator": "activity_only",
+     "source_rank": 3
+    },
+    {
+     "product": "B07MH4YCHZ",
+     "nominator": "two_branch",
+     "source_rank": 6
+    },
+    {
+     "product": "B082KBBF9Q",
+     "nominator": "daily_tree",
+     "source_rank": 1
     }
    ]
   },
@@ -3000,6 +3578,13 @@
      "B085SV9B13",
      "B006RQ8UNA",
      "B085G32TXW"
+    ],
+    "eligible_cycle": [
+     "B07G4RJVGD",
+     "B085G32TXW",
+     "B082X1R8RT",
+     "B085SV9B13",
+     "B07Q9KF5PH"
     ]
    },
    "contributions": [
@@ -3037,6 +3622,33 @@
      "margin": 1.9298001527786255,
      "activity": 1.2947165966033936,
      "graph": 0.6350835561752319
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07G4RJVGD",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B085G32TXW",
+     "nominator": "two_branch",
+     "source_rank": 3
+    },
+    {
+     "product": "B082X1R8RT",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B085SV9B13",
+     "nominator": "two_branch",
+     "source_rank": 5
+    },
+    {
+     "product": "B07Q9KF5PH",
+     "nominator": "daily_tree",
+     "source_rank": 2
     }
    ]
   },
@@ -3147,6 +3759,13 @@
      "B082YD2CYZ",
      "B083FQR6B8",
      "B081V8788F"
+    ],
+    "eligible_cycle": [
+     "B08545TNCX",
+     "B082YD2CYZ",
+     "B006RQ8UNA",
+     "B07ZLW8ST3",
+     "B083DFWPBY"
     ]
    },
    "contributions": [
@@ -3184,6 +3803,33 @@
      "margin": 1.8485751152038574,
      "activity": 1.719853401184082,
      "graph": 0.128721684217453
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B08545TNCX",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B082YD2CYZ",
+     "nominator": "two_branch",
+     "source_rank": 4
+    },
+    {
+     "product": "B006RQ8UNA",
+     "nominator": "activity_only",
+     "source_rank": 4
+    },
+    {
+     "product": "B07ZLW8ST3",
+     "nominator": "two_branch",
+     "source_rank": 8
+    },
+    {
+     "product": "B083DFWPBY",
+     "nominator": "daily_tree",
+     "source_rank": 1
     }
    ]
   },
@@ -3294,6 +3940,13 @@
      "B07Z7WMQ59",
      "B07HGTG6L5",
      "B00PH1MQV8"
+    ],
+    "eligible_cycle": [
+     "B082Q1N3ZG",
+     "B07PXGL587",
+     "B07HGTG6L5",
+     "B00PH1MQV8",
+     "B07Z7WMQ59"
     ]
    },
    "contributions": [
@@ -3331,6 +3984,33 @@
      "margin": 1.8326492309570312,
      "activity": 1.6239317655563354,
      "graph": 0.20871742069721222
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B082Q1N3ZG",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B07PXGL587",
+     "nominator": "two_branch",
+     "source_rank": 1
+    },
+    {
+     "product": "B07HGTG6L5",
+     "nominator": "activity_only",
+     "source_rank": 3
+    },
+    {
+     "product": "B00PH1MQV8",
+     "nominator": "two_branch",
+     "source_rank": 4
+    },
+    {
+     "product": "B07Z7WMQ59",
+     "nominator": "daily_tree",
+     "source_rank": 1
     }
    ]
   },
@@ -3441,6 +4121,13 @@
      "B07QVXT98X",
      "B07YHZJ72K",
      "B082PPNWZN"
+    ],
+    "eligible_cycle": [
+     "B07DDDLSRL",
+     "B07QVXT98X",
+     "B07KXFBTSM",
+     "B082F5XNSH",
+     "B082PPNWZN"
     ]
    },
    "contributions": [
@@ -3478,6 +4165,33 @@
      "margin": 1.8135435581207275,
      "activity": 1.7108194828033447,
      "graph": 0.1027241200208664
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07DDDLSRL",
+     "nominator": "activity_only",
+     "source_rank": 3
+    },
+    {
+     "product": "B07QVXT98X",
+     "nominator": "two_branch",
+     "source_rank": 4
+    },
+    {
+     "product": "B07KXFBTSM",
+     "nominator": "activity_only",
+     "source_rank": 4
+    },
+    {
+     "product": "B082F5XNSH",
+     "nominator": "two_branch",
+     "source_rank": 8
+    },
+    {
+     "product": "B082PPNWZN",
+     "nominator": "daily_tree",
+     "source_rank": 4
     }
    ]
   },
@@ -3588,6 +4302,13 @@
      "B07RXQ8ZCB",
      "B083M7HJTR",
      "B0856Y98MS"
+    ],
+    "eligible_cycle": [
+     "B081V8788F",
+     "B07RXQ8ZCB",
+     "B07PG6X3C4",
+     "B0856Y98MS",
+     "B085FS84CX"
     ]
    },
    "contributions": [
@@ -3625,6 +4346,33 @@
      "margin": 1.865107774734497,
      "activity": 1.5933034420013428,
      "graph": 0.2718043923377991
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B081V8788F",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B07RXQ8ZCB",
+     "nominator": "two_branch",
+     "source_rank": 3
+    },
+    {
+     "product": "B07PG6X3C4",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B0856Y98MS",
+     "nominator": "two_branch",
+     "source_rank": 4
+    },
+    {
+     "product": "B085FS84CX",
+     "nominator": "daily_tree",
+     "source_rank": 1
     }
    ]
   },
@@ -3735,6 +4483,13 @@
      "B07JMNFM2J",
      "B07YG3G924",
      "B07ZCVMPK8"
+    ],
+    "eligible_cycle": [
+     "B07JR4YPLG",
+     "B07JMNFM2J",
+     "B07MVTCW4B",
+     "B07V7CRTTR",
+     "B082BCYXKT"
     ]
    },
    "contributions": [
@@ -3772,6 +4527,33 @@
      "margin": 1.8871042728424072,
      "activity": 1.6624481678009033,
      "graph": 0.2246561348438263
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07JR4YPLG",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B07JMNFM2J",
+     "nominator": "two_branch",
+     "source_rank": 5
+    },
+    {
+     "product": "B07MVTCW4B",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B07V7CRTTR",
+     "nominator": "two_branch",
+     "source_rank": 10
+    },
+    {
+     "product": "B082BCYXKT",
+     "nominator": "daily_tree",
+     "source_rank": 6
     }
    ]
   },
@@ -3882,6 +4664,13 @@
      "B082F5XNSH",
      "B081JWR53P",
      "B083V2XVX2"
+    ],
+    "eligible_cycle": [
+     "B07RYQ2DD7",
+     "B083V2XVX2",
+     "B083M7HJTR",
+     "B07V9L6FBC",
+     "B08546GWF4"
     ]
    },
    "contributions": [
@@ -3919,6 +4708,33 @@
      "margin": 1.8887641429901123,
      "activity": 1.2574851512908936,
      "graph": 0.6312789916992188
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07RYQ2DD7",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B083V2XVX2",
+     "nominator": "two_branch",
+     "source_rank": 7
+    },
+    {
+     "product": "B083M7HJTR",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B07V9L6FBC",
+     "nominator": "two_branch",
+     "source_rank": 9
+    },
+    {
+     "product": "B08546GWF4",
+     "nominator": "daily_tree",
+     "source_rank": 5
     }
    ]
   },
@@ -4029,6 +4845,13 @@
      "B083BC2VWW",
      "B07TJY3TPX",
      "B085FZ3YV5"
+    ],
+    "eligible_cycle": [
+     "B081JWR53P",
+     "B07RS2NV9J",
+     "B08395B6RB",
+     "B07TJY3TPX",
+     "B083HHLQQY"
     ]
    },
    "contributions": [
@@ -4066,6 +4889,33 @@
      "margin": 1.8461904525756836,
      "activity": 1.603752851486206,
      "graph": 0.24243766069412231
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B081JWR53P",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B07RS2NV9J",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B08395B6RB",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B07TJY3TPX",
+     "nominator": "two_branch",
+     "source_rank": 5
+    },
+    {
+     "product": "B083HHLQQY",
+     "nominator": "daily_tree",
+     "source_rank": 3
     }
    ]
   },
@@ -4176,6 +5026,13 @@
      "B07T59SVVS",
      "B07SKNGJR7",
      "B084JQ67MM"
+    ],
+    "eligible_cycle": [
+     "B082SD8WP4",
+     "B081LTLK3F",
+     "B07SKNGJR7",
+     "B085FZ3YV5",
+     "B07T59SVVS"
     ]
    },
    "contributions": [
@@ -4213,6 +5070,33 @@
      "margin": 1.9051439762115479,
      "activity": 1.603752851486206,
      "graph": 0.3013911545276642
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B082SD8WP4",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B081LTLK3F",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B07SKNGJR7",
+     "nominator": "activity_only",
+     "source_rank": 3
+    },
+    {
+     "product": "B085FZ3YV5",
+     "nominator": "two_branch",
+     "source_rank": 5
+    },
+    {
+     "product": "B07T59SVVS",
+     "nominator": "daily_tree",
+     "source_rank": 1
     }
    ]
   },
@@ -4323,6 +5207,13 @@
      "B07WQX47YJ",
      "B07RQ44ZTX",
      "B07PXGL587"
+    ],
+    "eligible_cycle": [
+     "B0836QMWFM",
+     "B07YW3NSW8",
+     "B07WQX47YJ",
+     "B07PXGL587",
+     "B0863NBY2V"
     ]
    },
    "contributions": [
@@ -4360,6 +5251,33 @@
      "margin": 1.898903489112854,
      "activity": 1.2422233819961548,
      "graph": 0.6566801071166992
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B0836QMWFM",
+     "nominator": "activity_only",
+     "source_rank": 3
+    },
+    {
+     "product": "B07YW3NSW8",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B07WQX47YJ",
+     "nominator": "activity_only",
+     "source_rank": 4
+    },
+    {
+     "product": "B07PXGL587",
+     "nominator": "two_branch",
+     "source_rank": 6
+    },
+    {
+     "product": "B0863NBY2V",
+     "nominator": "daily_tree",
+     "source_rank": 5
     }
    ]
   },
@@ -4470,6 +5388,13 @@
      "B0833ZCKPQ",
      "B0851XGQ9F",
      "B084X19WC6"
+    ],
+    "eligible_cycle": [
+     "B084JQ67MM",
+     "B07Z5ZQBTY",
+     "B0833ZCKPQ",
+     "B07YDH4PHL",
+     "B07XKJ3L59"
     ]
    },
    "contributions": [
@@ -4507,6 +5432,33 @@
      "margin": 1.8152658939361572,
      "activity": 1.5280567407608032,
      "graph": 0.2872091829776764
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B084JQ67MM",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B07Z5ZQBTY",
+     "nominator": "two_branch",
+     "source_rank": 1
+    },
+    {
+     "product": "B0833ZCKPQ",
+     "nominator": "activity_only",
+     "source_rank": 3
+    },
+    {
+     "product": "B07YDH4PHL",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B07XKJ3L59",
+     "nominator": "daily_tree",
+     "source_rank": 5
     }
    ]
   },
@@ -4617,6 +5569,13 @@
      "B083WDPP6K",
      "B07WTPCVH2",
      "B07XJ42NRV"
+    ],
+    "eligible_cycle": [
+     "B07KXFBTSM",
+     "B083WDPP6K",
+     "B07NTRN8WG",
+     "B07XJ42NRV",
+     "B081C2SS98"
     ]
    },
    "contributions": [
@@ -4654,6 +5613,33 @@
      "margin": 1.9714438915252686,
      "activity": 0.8810691237449646,
      "graph": 1.0903747081756592
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07KXFBTSM",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B083WDPP6K",
+     "nominator": "two_branch",
+     "source_rank": 3
+    },
+    {
+     "product": "B07NTRN8WG",
+     "nominator": "activity_only",
+     "source_rank": 3
+    },
+    {
+     "product": "B07XJ42NRV",
+     "nominator": "two_branch",
+     "source_rank": 4
+    },
+    {
+     "product": "B081C2SS98",
+     "nominator": "daily_tree",
+     "source_rank": 3
     }
    ]
   },
@@ -4764,6 +5750,13 @@
      "B083XMWFKZ",
      "B082KFVZLK",
      "B01D6R8PSW"
+    ],
+    "eligible_cycle": [
+     "B07ZKS153H",
+     "B07VLG7LRV",
+     "B07WTPCVH2",
+     "B082KFVZLK",
+     "B01D6R8PSW"
     ]
    },
    "contributions": [
@@ -4801,6 +5794,33 @@
      "margin": 1.9197250604629517,
      "activity": 1.0498814582824707,
      "graph": 0.869843602180481
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07ZKS153H",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B07VLG7LRV",
+     "nominator": "two_branch",
+     "source_rank": 1
+    },
+    {
+     "product": "B07WTPCVH2",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B082KFVZLK",
+     "nominator": "two_branch",
+     "source_rank": 3
+    },
+    {
+     "product": "B01D6R8PSW",
+     "nominator": "daily_tree",
+     "source_rank": 2
     }
    ]
   },
@@ -4911,6 +5931,13 @@
      "B07ZDJ7YRZ",
      "B07XCCCFRF",
      "B07Z8ZWQYV"
+    ],
+    "eligible_cycle": [
+     "B081CM6B5F",
+     "B0827LDCBN",
+     "B07XCCCFRF",
+     "B083BDDY85",
+     "B07ZDJ7YRZ"
     ]
    },
    "contributions": [
@@ -4948,6 +5975,33 @@
      "margin": 1.9042186737060547,
      "activity": 1.263700008392334,
      "graph": 0.6405186653137207
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B081CM6B5F",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B0827LDCBN",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B07XCCCFRF",
+     "nominator": "activity_only",
+     "source_rank": 3
+    },
+    {
+     "product": "B083BDDY85",
+     "nominator": "two_branch",
+     "source_rank": 4
+    },
+    {
+     "product": "B07ZDJ7YRZ",
+     "nominator": "daily_tree",
+     "source_rank": 1
     }
    ]
   },
@@ -5058,6 +6112,13 @@
      "B07VFLM1N8",
      "B086D7PJNN",
      "B082MK5JVC"
+    ],
+    "eligible_cycle": [
+     "B07XP1MN29",
+     "B07VFLM1N8",
+     "B084L86VTX",
+     "B086D7PJNN",
+     "B082MK5JVC"
     ]
    },
    "contributions": [
@@ -5095,6 +6156,33 @@
      "margin": 1.9084734916687012,
      "activity": 1.3972413539886475,
      "graph": 0.5112321972846985
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07XP1MN29",
+     "nominator": "activity_only",
+     "source_rank": 1
+    },
+    {
+     "product": "B07VFLM1N8",
+     "nominator": "two_branch",
+     "source_rank": 3
+    },
+    {
+     "product": "B084L86VTX",
+     "nominator": "activity_only",
+     "source_rank": 2
+    },
+    {
+     "product": "B086D7PJNN",
+     "nominator": "two_branch",
+     "source_rank": 5
+    },
+    {
+     "product": "B082MK5JVC",
+     "nominator": "daily_tree",
+     "source_rank": 2
     }
    ]
   },
@@ -5205,6 +6293,13 @@
      "B083V3FVHP",
      "B0839CMX9X",
      "B07YWRR2S5"
+    ],
+    "eligible_cycle": [
+     "B07YWRR2S5",
+     "B07KXZ6CPT",
+     "B084RRCXDB",
+     "B083FY4ZDB",
+     "B083V3FVHP"
     ]
    },
    "contributions": [
@@ -5242,6 +6337,33 @@
      "margin": 1.8191205263137817,
      "activity": 1.3508799076080322,
      "graph": 0.4682406485080719
+    }
+   ],
+   "nominations": [
+    {
+     "product": "B07YWRR2S5",
+     "nominator": "activity_only",
+     "source_rank": 6
+    },
+    {
+     "product": "B07KXZ6CPT",
+     "nominator": "two_branch",
+     "source_rank": 2
+    },
+    {
+     "product": "B084RRCXDB",
+     "nominator": "activity_only",
+     "source_rank": 9
+    },
+    {
+     "product": "B083FY4ZDB",
+     "nominator": "two_branch",
+     "source_rank": 5
+    },
+    {
+     "product": "B083V3FVHP",
+     "nominator": "daily_tree",
+     "source_rank": 2
     }
    ]
   }
@@ -5350,6 +6472,13 @@
    "captured": 19,
    "missed": 371,
    "median_lead": 3,
+   "alerts": 165
+  },
+  "eligible_cycle": {
+   "campaigns": 390,
+   "captured": 16,
+   "missed": 374,
+   "median_lead": 2.5,
    "alerts": 165
   }
  },
@@ -5559,6 +6688,17 @@
      4.53206536665751
     ],
     "full_window_hits": 18
+   },
+   "eligible_cycle": {
+    "both": 1,
+    "method_only": 15,
+    "volume_only": 6,
+    "difference_pp": 2.3076923076923075,
+    "interval_pp": [
+     0.7281553398058253,
+     4.24944246880839
+    ],
+    "full_window_hits": 15
    }
   }
  }
