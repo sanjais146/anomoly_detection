@@ -72,3 +72,28 @@ def test_muted_graph_control_has_independent_cooldown_and_equal_workload():
             assert stamp - last.get(product, 0) >= 7
             last[product] = stamp
     assert report["results"]["muted_graph"]["captured"] == 9
+
+def test_batch_inference_routes_and_chronology():
+    from fastapi.testclient import TestClient
+    from app.main import app
+    client = TestClient(app)
+    assert "Run forecast" in client.get("/phase2/").text
+    assert "Performance at equal workload" in client.get("/phase2/evaluation").text
+    batch = dict(as_of="2020-04-17", reviews=[
+        dict(day="2020-04-17", reviewer="shared", product=f"P{i}", stars=4) for i in range(7)])
+    def post(data):
+        return client.post("/phase2/forecast", json=data)
+    initial = post(batch).json()
+    assert initial["eligible_products"] == 7 and len(initial["queue"]) == 5
+    product = initial["queue"][0]["product"]
+    assert abs(initial["queue"][0]["score"] - initial["queue"][0]["activity"] -
+               initial["queue"][0]["graph"]) < 1e-5
+    later = dict(day="2020-04-18", reviewer="future", product="future", stars=1)
+    stale = dict(later, day="2020-03-20")
+    assert post(dict(batch,reviews=[later,stale,*reversed(batch["reviews"])] )).json() == initial
+    assert post(dict(batch,reviews=[])).json()["queue"] == []
+    recent = post(dict(batch,last_alerts={product:"2020-04-11"})).json()
+    assert product not in [row["product"] for row in recent["queue"]]
+    assert post(dict(batch,last_alerts={product:"2020-04-10"})).json() == initial
+    assert post(dict(batch,as_of="2020-04-05")).status_code == 422
+    assert post(dict(batch,last_alerts={product:"2020-04-17"})).status_code == 422

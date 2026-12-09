@@ -33,3 +33,9 @@ The paired capture-rate difference for combined minus activity alone is -0.26 pe
 
 The post-hoc fixed-weight control keeps both fitted networks and preprocessing intact and ranks each product by the combined network's activity term alone. Its separate five-slot daily queue caught nine campaigns. Restoring the graph term raised capture by four campaigns (1.03 percentage points, paired 95% interval -0.86 to +3.79). The independently trained activity-only network caught 14. Muting an input at inference and training a model without that input answer different questions. All ten original detectors reproduced every archived queue and result when the eleventh control was added. The earlier report checksum above refers to the ten-detector checkpoint.
 The extended checkpoint passed all 43 repository tests on the local CPU environment.
+
+## Score a new batch in the application
+
+Launch start-phase2.cmd from this checkout or run python -m uvicorn app.main:app --host 127.0.0.1 --port 8002. Open http://127.0.0.1:8002/phase2/ and edit the example or select a JSON file. POST /phase2/forecast accepts the same input. Include as_of (UTC date), reviews (day, reviewer, product, stars), and optionally last_alerts (product to its most recent prior alert date). The caller supplies the available catalog's reviews and alert history for each request. Missing alert history starts a fresh queue. The endpoint uses the final trained checkpoint and accepts decision dates from April 6, 2020. It filters to the 28-day window, reports coverage and returns up to five ranked investigations with separate activity and graph contributions.
+
+A live HTTP replay of April 17 used 16,035 reviews across 2,237 products. All five selected products, their raw ranks and their ranking margins matched the archived experiment (score tolerance 0.00001). The full test suite passed 44 tests. These checks verify inference consistency; the development capture estimates are unchanged.

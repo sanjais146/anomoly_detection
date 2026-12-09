@@ -1,5 +1,7 @@
 # E-commerce anomaly detection · Phase 1
 
+Run **start-phase2.cmd** on Windows and open http://127.0.0.1:8002/phase2/ to score a JSON batch with the saved two-branch network. The page links to the historical evaluation and Phase 1 dashboard.
+
 Phase 2: open the [campaign forecast demonstration](reports/phase2/review.html) locally or read the [experiment and reproduction guide](reports/phase2/README.md).
 
 This version scores an Amazon reviewer–product link using earlier review history. Use the tagged Phase 1 release for review. The upstream application and its historical metrics are preserved at `baseline/upstream-fdac653`. The Phase 1 dashboard also exposes the upstream application at `/legacy` when using the combined entry point.

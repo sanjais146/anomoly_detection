@@ -22,6 +22,7 @@ import os
 import json
 import time
 import uvicorn
+from phase2.api import router as phase2_router
 from typing import Optional
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
@@ -68,6 +69,7 @@ def read_root():
     return RedirectResponse("/phase1/")
 
 app.mount("/phase1", phase1_app)
+app.include_router(phase2_router)
 
 @app.get("/legacy")
 def legacy_dashboard():
