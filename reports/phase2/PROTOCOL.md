@@ -31,3 +31,7 @@ Before evaluating, specify three nomination schedules over the existing activity
 ### Follow-up after the adaptive schedule tied
 
 Test a local-density classifier separately. Use the existing fold-standardized inputs, retain all matured positive rows and draw up to four times as many uniform background rows without replacement (seed 13). Compare distances to the eighth nearest positive and eighth nearest background neighbor, scaled by the class sample sizes. Rank by log density ratio up to a constant; no product identity or future label enters the features. Test it alone and as a replacement for the second activity nomination in A,C,A,C,T (new cycle A,C,L,C,T). No further tuning on these dates. Promote the four-model policy only if F1, recall and accuracy all strictly exceed the incumbent; report all outcomes.
+
+## Phase 2 investigation capacity
+
+Run independent chronological queues at 1, 3, 5 and 10 daily slots for both the three-model policy and the independently fitted activity-only network. Preserve each queue's own seven-day cooldown across fold refits. Use the same candidate sets, models, outcome windows and development dates. Report investigations, campaign captures, precision, product-day recall, F1 and accuracy. Cross-budget differences measure a change in workload. Compare algorithms only at equal capacity. The five-slot default remains fixed and May remains reserved.
