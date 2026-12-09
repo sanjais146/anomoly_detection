@@ -113,3 +113,25 @@ def test_integrated_dashboard_rebuilds_closing_queue():
     for got, expected in zip(live["queue"], archive["contributions"], strict=True):
         assert (got["product"], got["rank"]) == (expected["product"], expected["rank"])
         assert abs(got["score"]-expected["margin"]) < 1e-5
+
+def test_consensus_order_alternates_distinct_nominations():
+    from phase2.consensus import consensus_orders
+    products = list("ABCDE")
+    orders = consensus_orders(1, products, [0,1,2,3,4], [0,4,3,2,1])
+    assert orders["interleaved"] == [0,4,1,3,2]
+    assert sorted(orders["reciprocal"]) == list(range(5))
+    assert orders["reciprocal"][0] == 0
+
+
+def test_live_consensus_replays_its_own_archived_cooldown():
+    from fastapi.testclient import TestClient
+    from app.main import app
+    client = TestClient(app)
+    ledger = client.get("/phase1/phase2/development").json()
+    for method in ("interleaved", "reciprocal"):
+        endpoint = f"/phase1/phase2/closing-replay?policy={method}"
+        first = client.post(endpoint)
+        first.raise_for_status()
+        assert first.json() == client.post(endpoint).json()
+        assert [r["product"] for r in first.json()["queue"]] == ledger["days"][-1]["queues"][method]
+    assert client.post("/phase1/phase2/closing-replay?policy=unknown").status_code == 422

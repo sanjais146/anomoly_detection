@@ -8,6 +8,7 @@ import numpy as np
 import torch
 from torch import nn
 
+from phase2.consensus import consensus_orders
 from phase1.campaign import START, Window, iso, read_archive
 from phase1.early_warning import snapshot, lead, metrics, order_products
 from phase1.forecast_api import candidate_index
@@ -89,7 +90,7 @@ def run(archive):
     days = range(START, BLOCKS[-1][-1] + 1)
     data = {d: daily_inputs(d, [row for k in range(d-27, d+1) for row in daily_events[k]])
             for d in days}
-    last = {name: {} for name in (*VARIANTS, "muted_graph")}
+    last = {name: {} for name in (*VARIANTS, "muted_graph", "reciprocal", "interleaved")}
     alerts = defaultdict(list)
     records, folds = [], []
     for block in BLOCKS:
@@ -118,12 +119,14 @@ def run(archive):
             if iso(d) != baseline["day"] or products != expected:
                 raise ValueError("Phase 2 candidate population differs from Phase 1")
             queues = dict(baseline["queues"])
+            orders = {}
             contributions = []
             with torch.no_grad():
                 for name, model in models.items():
                     terms = model.components(transform(values))
                     scores = sum(terms.values()).numpy()
-                    selected = allocate(d, products, order_products(d,products,scores), last[name])
+                    orders[name] = order_products(d,products,scores)
+                    selected = allocate(d, products, orders[name], last[name])
                     queues[name] = [products[i] for i,_ in selected]
                     if name == "two_branch":
                         muted_order = order_products(d, products, terms["activity"].numpy())
@@ -132,6 +135,9 @@ def run(archive):
                         contributions = [dict(product=products[i],rank=rank,margin=float(scores[i]),
                                               **{k:float(v[i]) for k,v in terms.items()})
                                          for i,rank in selected]
+            for name, order in consensus_orders(d, products, orders["activity_only"], orders["two_branch"]).items():
+                selected = allocate(d,products,order,last[name])
+                queues[name] = [products[i] for i,_ in selected]
             for name,queue in queues.items():
                 alerts[name].extend((d,p) for p in queue)
             records.append(dict(day=iso(d), queues=queues, contributions=contributions))
@@ -148,6 +154,7 @@ def run(archive):
     torch.save(dict(state=models["two_branch"].state_dict(),fields=ACTIVITY+GRAPH,
                     median=torch.tensor(median), mean=torch.tensor(mean),scale=torch.tensor(scale),
                     trained_through=folds[-1]["trained_through"]), OUT/"two-branch.pt")
+    torch.save(models["activity_only"].state_dict(), OUT/"activity-only.pt")
     return report
 
 

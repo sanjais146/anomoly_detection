@@ -1,6 +1,7 @@
 "use strict";
 (() => {
     const labels = {
+        interleaved:"Phase 2 · Alternating nominations", reciprocal:"Phase 2 · Reciprocal-rank fusion",
         pointwise:"Phase 1 · Pointwise logistic", boosted:"Phase 1 · Boosted trees",
         pairwise:"Phase 1 · Pairwise logistic", volume:"Phase 1 · Volume", tgat:"Phase 1 · TGAT",
         overlap:"Phase 1 · Reviewer overlap", fusion:"Phase 1 · Rank fusion",
@@ -39,6 +40,7 @@
     };
     async function run(upload) {
         const status=$("p2-status");
+        $("p2-policy").disabled=true;
         $("p2-run").disabled=$("p2-upload").disabled=true;
         $("p2-live").replaceChildren();status.textContent="Scoring reviews…";
         try {
@@ -49,12 +51,13 @@
                 const payload=JSON.parse(await file.text());
                 route="phase2/forecast";options={method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)};
             }
-            const result=await api(route,options);
-            status.textContent=result.as_of+" · "+fmt(result.reviews_used)+" reviews · "+
+            const policy=$("p2-policy");
+            const result=await api(route+"?policy="+encodeURIComponent(policy.value),options);
+            status.textContent=policy.selectedOptions[0].text+" · "+result.as_of+" · "+fmt(result.reviews_used)+" reviews · "+
                 fmt(result.eligible_products)+" eligible products · "+result.queue.length+" alerts";
             scoreTable("p2-live",result.queue);
         } catch(error){status.textContent=error.message;}
-        finally{$("p2-run").disabled=$("p2-upload").disabled=false;}
+        finally{$("p2-policy").disabled=false;$("p2-run").disabled=$("p2-upload").disabled=false;}
     }
     $("p2-run").onclick=()=>run(false);$("p2-upload").onclick=()=>run(true);
     reveal.disabled=true;

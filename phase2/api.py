@@ -1,8 +1,10 @@
 """Serve the final Phase 2 checkpoint on caller-supplied Amazon review batches."""
 import gzip
+import json
+from dataclasses import dataclass, replace
 from datetime import date
 from functools import lru_cache
-from typing import Annotated
+from typing import Annotated, Literal
 
 import numpy as np
 import torch
@@ -13,6 +15,7 @@ from pydantic import BaseModel, Field, StringConstraints
 from phase1.prepare import EPOCH, ROOT
 from phase1.early_warning import order_products
 from phase1.rolling_forecast import allocate
+from phase2.consensus import consensus_orders
 from phase2.experiment import ACTIVITY, GRAPH, OUT, Ranker, daily_inputs
 
 router = APIRouter(prefix="/phase2", tags=["Phase 2"])
@@ -52,9 +55,17 @@ def evaluation():
     return FileResponse(OUT/"review.html")
 
 
-@router.post("/forecast")
-def forecast(batch: Batch):
-    model, checkpoint = load_ranker()
+@dataclass(frozen=True)
+class PreparedDay:
+    as_of: date
+    review_count: int
+    products: list[str]
+    values: np.ndarray
+    prior: dict[str, int]
+
+
+def prepare_day(batch: Batch):
+    _, checkpoint = load_ranker()
     train_day = date.fromisoformat(checkpoint["trained_through"])
     if (batch.as_of - train_day).days < 8:
         raise HTTPException(422, "Forecast date must follow the checkpoint's seven-day label window.")
@@ -63,23 +74,51 @@ def forecast(batch: Batch):
     day = (batch.as_of - EPOCH).days
     rows = sorted(((r.day-EPOCH).days, r.reviewer, r.product, r.stars)
                   for r in batch.reviews if 0 <= (batch.as_of-r.day).days < 28)
-    result = dict(as_of=batch.as_of, trained_through=train_day, reviews_used=len(rows),
-                  eligible_products=0, queue=[])
-    if not rows:
+    products, values = daily_inputs(day, rows) if rows else ([], np.empty((0, len(ACTIVITY)+len(GRAPH))))
+    prior = {p:(stamp-EPOCH).days for p,stamp in batch.last_alerts.items()}
+    return PreparedDay(batch.as_of,len(rows),products,values,prior)
+
+
+Policy = Literal["two_branch", "interleaved", "reciprocal"]
+
+
+@lru_cache(maxsize=1)
+def activity_model():
+    model = Ranker(("activity",))
+    model.load_state_dict(torch.load(OUT/"activity-only.pt", map_location="cpu", weights_only=True))
+    return model.eval()
+
+
+def score_day(prepared: PreparedDay, policy: Policy = "two_branch"):
+    model, checkpoint = load_ranker()
+    products, values = prepared.products, prepared.values
+    result = dict(as_of=prepared.as_of, trained_through=date.fromisoformat(checkpoint["trained_through"]),
+                  reviews_used=prepared.review_count, eligible_products=len(products), queue=[])
+    if not products:
         return result
-    products, values = daily_inputs(day, rows)
+    day = (prepared.as_of-EPOCH).days
     filled = np.where(np.isfinite(values), values, checkpoint["median"].numpy())
     scaled = ((filled-checkpoint["mean"].numpy())/checkpoint["scale"].numpy()).astype("float32")
     with torch.inference_mode():
         terms = model.components(torch.from_numpy(scaled))
         scores = (terms["activity"]+terms["graph"]).numpy()
-    prior = {p:(stamp-EPOCH).days for p,stamp in batch.last_alerts.items()}
-    chosen = allocate(day, products, order_products(day,products,scores), prior)
-    result["eligible_products"] = len(products)
+    combined_order = order_products(day,products,scores)
+    order = combined_order
+    if policy != "two_branch":
+        with torch.inference_mode():
+            activity_scores = activity_model()(torch.from_numpy(scaled)).numpy()
+        activity_order = order_products(day, products, activity_scores)
+        order = consensus_orders(day,products,activity_order,combined_order)[policy]
+    chosen = allocate(day, products, order, prepared.prior.copy())
     result["queue"] = [dict(slot=slot, product=products[i], rank=rank, score=float(scores[i]),
                             activity=float(terms["activity"][i]), graph=float(terms["graph"][i]))
                        for slot,(i,rank) in enumerate(chosen,1)]
     return result
+
+
+@router.post("/forecast")
+def forecast(batch: Batch, policy: Policy = "two_branch"):
+    return score_day(prepare_day(batch), policy)
 
 
 @router.get("/development")
@@ -87,7 +126,22 @@ def development():
     return FileResponse(OUT/"development.json", media_type="application/json")
 
 
-@router.post("/closing-replay")
-def closing_replay():
+@lru_cache(maxsize=1)
+def closing_inputs():
     with gzip.open(OUT/"closing-batch.json.gz", "rb") as source:
-        return forecast(Batch.model_validate_json(source.read()))
+        return prepare_day(Batch.model_validate_json(source.read()))
+
+
+@router.post("/closing-replay")
+def closing_replay(policy: Policy = "two_branch"):
+    prepared = closing_inputs()
+    if policy != "two_branch":
+        prepared = replace(prepared, prior=closing_prior(policy))
+    return score_day(prepared, policy)
+
+
+@lru_cache(maxsize=2)
+def closing_prior(policy: Policy):
+    report = json.loads((OUT/"development.json").read_text())
+    return {p:(date.fromisoformat(row["day"])-EPOCH).days for row in report["days"][:-1]
+            for p in row["queues"][policy]}

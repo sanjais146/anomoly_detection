@@ -6,7 +6,7 @@ from phase1.prepare import ROOT
 from phase2.comparison import render_comparison
 
 OUT = ROOT / "reports/phase2"
-NAMES = {"two_branch":"Activity + reviewer graph", "activity_only":"Activity only",
+NAMES = {"interleaved":"Alternating nominations", "reciprocal":"Reciprocal-rank fusion", "two_branch":"Activity + reviewer graph", "activity_only":"Activity only",
          "muted_graph":"Combined weights, graph score muted",
          "graph_only":"Reviewer graph only", "pairwise":"Phase 1 pairwise logistic",
          "pointwise":"Phase 1 pointwise logistic", "boosted":"Phase 1 boosted trees",
