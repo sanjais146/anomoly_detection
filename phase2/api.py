@@ -1,4 +1,5 @@
 """Serve the final Phase 2 checkpoint on caller-supplied Amazon review batches."""
+import gzip
 from datetime import date
 from functools import lru_cache
 from typing import Annotated
@@ -6,7 +7,7 @@ from typing import Annotated
 import numpy as np
 import torch
 from fastapi import APIRouter, HTTPException
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, RedirectResponse
 from pydantic import BaseModel, Field, StringConstraints
 
 from phase1.prepare import EPOCH, ROOT
@@ -43,7 +44,7 @@ def load_ranker():
 
 @router.get("/", include_in_schema=False)
 def workspace():
-    return FileResponse(ROOT/"frontend/phase2/index.html")
+    return RedirectResponse("/phase1/#campaign-forecast")
 
 
 @router.get("/evaluation", include_in_schema=False)
@@ -79,3 +80,14 @@ def forecast(batch: Batch):
                             activity=float(terms["activity"][i]), graph=float(terms["graph"][i]))
                        for slot,(i,rank) in enumerate(chosen,1)]
     return result
+
+
+@router.get("/development")
+def development():
+    return FileResponse(OUT/"development.json", media_type="application/json")
+
+
+@router.post("/closing-replay")
+def closing_replay():
+    with gzip.open(OUT/"closing-batch.json.gz", "rb") as source:
+        return forecast(Batch.model_validate_json(source.read()))

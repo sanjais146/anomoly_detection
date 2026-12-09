@@ -77,7 +77,7 @@ def test_batch_inference_routes_and_chronology():
     from fastapi.testclient import TestClient
     from app.main import app
     client = TestClient(app)
-    assert "Run forecast" in client.get("/phase2/").text
+    assert "Phase 2 investigation queue" in client.get("/phase2/").text
     assert "Performance at equal workload" in client.get("/phase2/evaluation").text
     batch = dict(as_of="2020-04-17", reviews=[
         dict(day="2020-04-17", reviewer="shared", product=f"P{i}", stars=4) for i in range(7)])
@@ -97,3 +97,19 @@ def test_batch_inference_routes_and_chronology():
     assert post(dict(batch,last_alerts={product:"2020-04-10"})).json() == initial
     assert post(dict(batch,as_of="2020-04-05")).status_code == 422
     assert post(dict(batch,last_alerts={product:"2020-04-17"})).status_code == 422
+
+def test_integrated_dashboard_rebuilds_closing_queue():
+    from fastapi.testclient import TestClient
+    from app.main import app
+    client = TestClient(app)
+    entry = client.get("/phase2/", follow_redirects=False)
+    assert entry.headers["location"] == "/phase1/#campaign-forecast"
+    assert "Score April 17 reviews" in client.get("/phase1/").text
+    archive = client.get("/phase1/phase2/development").json()["days"][-1]
+    response = client.post("/phase1/phase2/closing-replay")
+    response.raise_for_status()
+    live = response.json()
+    assert (live["reviews_used"], live["eligible_products"]) == (16035, 2237)
+    for got, expected in zip(live["queue"], archive["contributions"], strict=True):
+        assert (got["product"], got["rank"]) == (expected["product"], expected["rank"])
+        assert abs(got["score"]-expected["margin"]) < 1e-5

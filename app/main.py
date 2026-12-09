@@ -66,7 +66,7 @@ class AmazonInteractionInput(BaseModel):
 
 @app.get("/")
 def read_root():
-    return RedirectResponse("/phase1/")
+    return RedirectResponse("/phase1/#campaign-forecast")
 
 app.mount("/phase1", phase1_app)
 app.include_router(phase2_router)
