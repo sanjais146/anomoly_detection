@@ -70,4 +70,3 @@ def closing_replay():
         products = replay["products"].tolist()
         return issue(int(replay["day"]),products,replay["values"],
                      dict(zip(products,replay["previous"].tolist())),checkpoint())
-

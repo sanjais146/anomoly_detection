@@ -24,4 +24,3 @@ def test_selection_maximizes_worst_period_gain_and_ties_in_list_order():
         return {"results":{k:{"captured":n} for k,n in zip(("tree_cycle",*CANDIDATES),counts)}}
     reports = [make((10,30,12,12,11)),make((10,9,12,12,13))]
     assert choose(reports) == "trajectory_logistic"
-

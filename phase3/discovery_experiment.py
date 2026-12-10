@@ -98,4 +98,3 @@ if __name__ == "__main__":
     torch.set_num_threads(1)
     with threadpool_limits(limits=1):
         run(args.archive,args.period)
-

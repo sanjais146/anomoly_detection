@@ -86,4 +86,3 @@ def closing_replay(policy: Policy="three_state"):
         cases = {p for p,known in zip(products,replay["cases"]) if known}
         return forecast(int(replay["day"]),products,replay["values"],
                         dict(zip(products,replay[policy].tolist())),cases,policy)
-

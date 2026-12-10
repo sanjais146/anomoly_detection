@@ -48,4 +48,3 @@ def issue(day,products,rankings,last,policy,known_cases):
     if policy.startswith("registry_"):
         ranking = (i for i in ranking if products[i] not in known_cases)
     return allocate(day,products,ranking,last)
-

@@ -85,4 +85,3 @@ def predict(models, raw, names):
         scores["trajectory_fusion"] = (rankdata(scores["trajectory_tree"])+
                                        rankdata(scores["trajectory_logistic"]))/(2*len(raw))
     return {name:scores[name] for name in names}
-

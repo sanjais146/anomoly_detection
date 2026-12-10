@@ -55,5 +55,6 @@ From this checkout, install the pinned Phase 1 requirements and supply the origi
     python -m phase3.discovery_experiment PATH_TO_ARCHIVE winter
     python -m pytest tests -q
 
-Every March–April and May incumbent queue is checked against the original Phase 2 predictions. The packaged discovery reports include every queue, fold, mature-label cutoff, confusion count and paired comparison. On Windows the winter JSON report has SHA-256 `168f6c3609bf2eaec56da2eabf80f4bade075dbf8ae30e11f559ced9c9c0dd51` with CRLF line endings. Local Git may normalize line endings on other platforms.
+Every March–April and May incumbent queue is checked against the original Phase 2 predictions. The packaged discovery reports include every queue, fold, mature-label cutoff, confusion count and paired comparison. A second CPU run reproduced the winter report byte for byte. Its Windows SHA-256 is `168f6c3609bf2eaec56da2eabf80f4bade075dbf8ae30e11f559ced9c9c0dd51` with CRLF line endings. Local Git may normalize line endings on other platforms.
 
+All 63 regression tests passed from the attached checkout. A real browser connected to the local HTTP service and exercised the dated winter queues, outcome reveal, registry comparison, study switch and saved-model scoring.

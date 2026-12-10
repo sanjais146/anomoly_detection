@@ -80,4 +80,3 @@ def test_archived_discovery_queues_obey_budget_cooldown_and_metric_definitions()
             assert m["tp"] == positives
             assert m["recall"] == positives/c["labeled_positive_days"]
             assert m["f1"] == 2*positives/(summary["alerts"]+c["labeled_positive_days"])
-

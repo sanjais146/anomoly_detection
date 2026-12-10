@@ -91,4 +91,3 @@
     window.addEventListener("hashchange",enter);
     enter();
 })();
-

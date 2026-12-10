@@ -24,13 +24,11 @@ Under matched optimization, activity alone captured 11 campaigns, activity plus 
 
 Five campaigns unique to each primary queue show that similar aggregate metrics can conceal material differences in investigation decisions. Combining these discoveries retrospectively would exceed the prespecified decision policy. Seventy-five documented campaigns offered no eligible warning opportunity; even a perfect ranking of the available products could not capture them. Incomplete recruitment records prevent direct estimation of the proportion of innocent products among unmatched alerts. Day-level timestamps, one marketplace archive, a short holdout and few captures limit generalization. Establishing whether the complementary alerts can be exploited requires a separately trained and prospectively validated policy with the same investigation capacity.
 
-## Reproducibility
-
-### Subsequent first-campaign analysis
+## Subsequent first-campaign analysis
 
 A second model separated upcoming, historical and unrecorded recruitment in its training targets and combined its ordering with the incumbent queue. A prespecified retrospective winter replay gave 12 captures versus nine for the incumbent in 240 investigations, with recall of 1.206% versus 0.905% and F1 of 1.943% versus 1.457%. The paired capture-rate interval included zero. The review-only model lost on March–April and May. A simulated case registry increased captures for the incumbent in all three periods, including 24 versus 14 in May. A separate trajectory fusion lost on the remaining six forward dates. The [full comparison](FIRST-CAMPAIGN-RESULTS.md) reports both information conditions and all evaluation periods.
 
-### Original temporal path experiment
+## Reproducibility
 
 The protocol and model were committed separately before the May comparison. Seed 13, all input specifications, CPU runtime requirements, run commands and fold-level results are included in this branch. The archived development replay reproduces the served checkpoint. The accompanying technical report supplies the comparison table, exposure denominators and demonstration instructions. Author identities, venue formatting, dataset redistribution terms and co-author approval remain editorial tasks before submission.
 
