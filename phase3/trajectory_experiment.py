@@ -30,7 +30,7 @@ FRESH = MAY + 30
 BASE = "tree_cycle"
 
 
-def read_period(archive, end, start=START):
+def read_period(archive, end, start=START, include_earlier_cases=False):
     with archive.open("rb") as stream:
         if hashlib.file_digest(stream,"sha256").hexdigest() != CAMPAIGN_HASH:
             raise ValueError("Unexpected archive checksum")
@@ -46,7 +46,7 @@ def read_period(archive, end, start=START):
                 record = row["fake_review_campaign_start_date"]
                 if record:
                     last_post = max(last_post or record,record)
-                    if iso(start) <= record <= iso(end+7):
+                    if record <= iso(end+7) and (include_earlier_cases or iso(start) <= record):
                         d = (date.fromisoformat(record)-EPOCH).days
                         if posts.setdefault(row["asin"],d) != d:
                             raise ValueError("Inconsistent recruitment record")
