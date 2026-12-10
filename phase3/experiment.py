@@ -159,7 +159,7 @@ def run(path, period):
                       training_end=folds[-1]["train_end"],variant="paths")
     torch.save(checkpoint,OUT/f"{period}.pt")
     destination = OUT/f"{period}.json"
-    destination.write_text(json.dumps(report,indent=1,allow_nan=False))
+    destination.write_text(json.dumps(report,indent=1,allow_nan=False,sort_keys=True))
     print(period, {k:v["captured"] for k,v in report["results"].items()}, flush=True)
     print(f"Total {perf_counter()-started:.1f}s; median path inference and ranking {np.median(latency):.1f} ms")
 

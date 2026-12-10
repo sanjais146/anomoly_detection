@@ -16,6 +16,7 @@
             
             <nav class="sidebar-nav" aria-label="Main navigation">
 <p class="nav-group">Campaign workspace</p>
+<a class="nav-item" data-tab="phase3" href="#phase3"><i class="icon" aria-hidden="true">&#xf080;</i>Phase 3 validation</a>
 <a class="nav-item" data-tab="campaign-forecast" href="#campaign-forecast"><i class="icon" aria-hidden="true">&#xf201;</i>Phase 2 forecasts</a>
 <a class="nav-item" data-tab="overview" href="#overview"><i class="icon" aria-hidden="true">&#xf84c;</i>Overview</a>
 <a class="nav-item" data-tab="early-warning" href="#early-warning"><i class="icon" aria-hidden="true">&#xf017;</i>Seven-day watchlist</a>
@@ -56,6 +57,16 @@
             </header>
 
             <div class="content-scroll">
+<script defer src="./assets/phase1/phase3.js"></script>
+<section class="tab-content" id="tab-phase3">
+<div class="investigation-head"><div><h2>Temporal coordination evidence</h2><p>Compare the Phase 2 investigation queue with a model that follows dated reviewer links between products.</p></div></div>
+<article class="card"><div class="card-body"><label>Evaluation period <select id="p3-period"><option value="may">May temporal holdout</option><option value="development">March–April development</option></select></label>
+<label>Forecast date <select id="p3-day"></select></label><p id="p3-status" role="status"></p></div></article>
+<div class="pair"><article class="card"><div class="card-header"><h3>Phase 2 nominations</h3></div><div class="card-body"><ol id="p3-tree_cycle"></ol></div></article>
+<article class="card"><div class="card-header"><h3>Temporal path model</h3></div><div class="card-body"><ol id="p3-paths"></ol></div></article></div>
+<button type="button" class="btn btn-outline" id="p3-reveal" disabled>Reveal following week</button>
+<p class="note">Each path links two products through one reviewer. Counts describe the evidence available on the forecast date. Each model receives five slots per day.</p>
+</section>
 <p id="error" role="alert"></p><section class="tab-content" id="tab-campaign-forecast">
 <div class="investigation-head"><div><h2>Campaign early warnings</h2><p>Compare five daily investigation slots from the two-branch model and the Phase 1 baselines.</p></div></div>
 <div class="pair"><article class="card"><div class="card-header"><h3>Phase 2 investigation queue</h3></div><div class="card-body">

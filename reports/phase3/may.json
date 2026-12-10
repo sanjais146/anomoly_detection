@@ -1,0 +1,3600 @@
+{
+ "archive_sha256": "d8021fa8adb8664324eee2645d14a740e182ec778ef2be423f804a5fa4c5e7a8",
+ "classification": {
+  "labeled_positive_days": 1007,
+  "methods": {
+   "activity": {
+    "accuracy": 0.9805830360751375,
+    "f1": 0.019520851818988466,
+    "fn": 996,
+    "fp": 109,
+    "precision": 0.09166666666666666,
+    "recall": 0.010923535253227408,
+    "tn": 55793,
+    "tp": 11
+   },
+   "boosted": {
+    "accuracy": 0.9805478922490292,
+    "f1": 0.01774622892635315,
+    "fn": 997,
+    "fp": 110,
+    "precision": 0.08333333333333333,
+    "recall": 0.009930486593843098,
+    "tn": 55792,
+    "tp": 10
+   },
+   "no_alerts": {
+    "accuracy": 0.9823050835544466,
+    "f1": 0.0,
+    "fn": 1007,
+    "fp": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tn": 55902,
+    "tp": 0
+   },
+   "paths": {
+    "accuracy": 0.9806884675534625,
+    "f1": 0.024844720496894408,
+    "fn": 993,
+    "fp": 106,
+    "precision": 0.11666666666666667,
+    "recall": 0.013902681231380337,
+    "tn": 55796,
+    "tp": 14
+   },
+   "pointwise": {
+    "accuracy": 0.9807236113795709,
+    "f1": 0.026619343389529725,
+    "fn": 992,
+    "fp": 105,
+    "precision": 0.125,
+    "recall": 0.014895729890764648,
+    "tn": 55797,
+    "tp": 15
+   },
+   "summaries": {
+    "accuracy": 0.9807587552056792,
+    "f1": 0.02839396628216504,
+    "fn": 991,
+    "fp": 104,
+    "precision": 0.13333333333333333,
+    "recall": 0.015888778550148957,
+    "tn": 55798,
+    "tp": 16
+   },
+   "tgat": {
+    "accuracy": 0.9803018854662707,
+    "f1": 0.005323868677905945,
+    "fn": 1004,
+    "fp": 117,
+    "precision": 0.025,
+    "recall": 0.0029791459781529296,
+    "tn": 55785,
+    "tp": 3
+   },
+   "tree_cycle": {
+    "accuracy": 0.9806884675534625,
+    "f1": 0.024844720496894408,
+    "fn": 993,
+    "fp": 106,
+    "precision": 0.11666666666666667,
+    "recall": 0.013902681231380337,
+    "tn": 55796,
+    "tp": 14
+   },
+   "without_degree": {
+    "accuracy": 0.9805830360751375,
+    "f1": 0.019520851818988466,
+    "fn": 996,
+    "fp": 109,
+    "precision": 0.09166666666666666,
+    "recall": 0.010923535253227408,
+    "tn": 55793,
+    "tp": 11
+   },
+   "without_time": {
+    "accuracy": 0.9806181799012459,
+    "f1": 0.02129547471162378,
+    "fn": 995,
+    "fp": 108,
+    "precision": 0.1,
+    "recall": 0.011916583912611719,
+    "tn": 55794,
+    "tp": 12
+   }
+  },
+  "product_days": 56909
+ },
+ "days": [
+  {
+   "day": "2020-05-01",
+   "evidence": {
+    "B07528KCYM": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 14
+    },
+    "B07HCKN29G": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 2
+    },
+    "B07W5VC5S2": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 7,
+     "reviews": 4
+    },
+    "B0834C14VP": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 5,
+     "reviews": 4
+    },
+    "B085FSYS9R": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 4
+    },
+    "B085VVXHQD": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 47
+    },
+    "B085ZRJFQ8": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 14
+    },
+    "B086PHBYVX": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 32
+    },
+    "B086YM6F4X": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 5,
+     "reviews": 1
+    }
+   },
+   "queues": {
+    "activity": [
+     "B086PHBYVX",
+     "B085ZRJFQ8",
+     "B085VVXHQD",
+     "B082PPNWZN",
+     "B083DL4N93"
+    ],
+    "boosted": [
+     "B07TYZRGHF",
+     "B07KXFBTSM",
+     "B07ZT5BNCR",
+     "B085G32TXW",
+     "B07SX8JJF5"
+    ],
+    "paths": [
+     "B07528KCYM",
+     "B085FSYS9R",
+     "B07W5VC5S2",
+     "B0834C14VP",
+     "B086YM6F4X"
+    ],
+    "pointwise": [
+     "B07TYZRGHF",
+     "B083NPW1LF",
+     "B07XYYTM6L",
+     "B07XR1HZDP",
+     "B086YM6F4X"
+    ],
+    "summaries": [
+     "B07HCKN29G",
+     "B085FSYS9R",
+     "B07W5VC5S2",
+     "B07FP8PG9N",
+     "B082YCTHK1"
+    ],
+    "tgat": [
+     "B07YHQ5H98",
+     "B07D6M5Y31",
+     "B07GQF718S",
+     "B082Q1XVZR",
+     "B07T7D2ZX5"
+    ],
+    "tree_cycle": [
+     "B086PHBYVX",
+     "B085ZRJFQ8",
+     "B085VVXHQD",
+     "B07HCKN29G",
+     "B086YM6F4X"
+    ],
+    "without_degree": [
+     "B07RLYF79G",
+     "B085ZRJFQ8",
+     "B082PPNWZN",
+     "B0834C14VP",
+     "B083NPW1LF"
+    ],
+    "without_time": [
+     "B085FSYS9R",
+     "B083DL4N93",
+     "B07528KCYM",
+     "B081NG6661",
+     "B07WCW92Y6"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-02",
+   "evidence": {
+    "B07D278QQC": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 2,
+     "reviews": 4
+    },
+    "B07VJ5VX3S": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 6,
+     "reviews": 2
+    },
+    "B07ZQD24KF": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 10,
+     "reviews": 12
+    },
+    "B082G62FQ7": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 33
+    },
+    "B082HQVZW2": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 41
+    },
+    "B0834KGYGX": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 5,
+     "reviews": 4
+    },
+    "B083Y4XHPY": {
+     "days_to_record": 6,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 1
+    }
+   },
+   "queues": {
+    "activity": [
+     "B082G62FQ7",
+     "B082HQVZW2",
+     "B07PMW61SG",
+     "B07XP1MN29",
+     "B082H9YFD6"
+    ],
+    "boosted": [
+     "B083GL9H6S",
+     "B083BBNH87",
+     "B0834KGYGX",
+     "B07CXL3KYB",
+     "B07Y5SX5DG"
+    ],
+    "paths": [
+     "B083Y4XHPY",
+     "B07VJ5VX3S",
+     "B0834KGYGX",
+     "B082HQVZW2",
+     "B07ZQD24KF"
+    ],
+    "pointwise": [
+     "B083Y4XHPY",
+     "B0869MCRPS",
+     "B085VDTZDD",
+     "B0838GQFNP",
+     "B07VLG7LRV"
+    ],
+    "summaries": [
+     "B0834KGYGX",
+     "B07YXRXX86",
+     "B083Y4XHPY",
+     "B07VJ5VX3S",
+     "B084MJHV34"
+    ],
+    "tgat": [
+     "B06XBZQ3HX",
+     "B07PHRJD6F",
+     "B01CCGRJVC",
+     "B07W8FH6X6",
+     "B07THJ5FQS"
+    ],
+    "tree_cycle": [
+     "B0834KGYGX",
+     "B07VJ5VX3S",
+     "B083Y4XHPY",
+     "B082G62FQ7",
+     "B07D278QQC"
+    ],
+    "without_degree": [
+     "B07ZQD24KF",
+     "B07PMW61SG",
+     "B07CXL3KYB",
+     "B0855KPPDC",
+     "B084MJHV34"
+    ],
+    "without_time": [
+     "B083Y4XHPY",
+     "B07YXRXX86",
+     "B0867XC94S",
+     "B07VLG7LRV",
+     "B082YCTHK1"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-03",
+   "evidence": {
+    "B07SX8JJF5": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 4
+    },
+    "B07XP1MN29": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 46
+    },
+    "B07ZP1Z5LW": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 7,
+     "reviews": 5
+    },
+    "B08127CGGM": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 2,
+     "reviews": 2
+    },
+    "B0823VR4HR": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 4
+    },
+    "B082Q1N3ZG": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 10,
+     "reviews": 15
+    },
+    "B0837138KB": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 5
+    },
+    "B083TMHQL5": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 8,
+     "reviews": 6
+    },
+    "B08592TYRJ": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 12
+    },
+    "B0867XC94S": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 8
+    }
+   },
+   "queues": {
+    "activity": [
+     "B082Q1N3ZG",
+     "B083TMHQL5",
+     "B085PYNY1Z",
+     "B084M9W9GJ",
+     "B0837138KB"
+    ],
+    "boosted": [
+     "B07D278QQC",
+     "B0834C14VP",
+     "B081H23N2T",
+     "B07ZP1Z5LW",
+     "B085RB9WFW"
+    ],
+    "paths": [
+     "B0837138KB",
+     "B08592TYRJ",
+     "B07SX8JJF5",
+     "B0823VR4HR",
+     "B07ZP1Z5LW"
+    ],
+    "pointwise": [
+     "B07W5VC5S2",
+     "B07VL2RJ27",
+     "B082ZH7PDV",
+     "B081175GPQ",
+     "B08127CGGM"
+    ],
+    "summaries": [
+     "B0867XC94S",
+     "B08127CGGM",
+     "B083FXWBZF",
+     "B07Z6BGJS5",
+     "B07VC83MX1"
+    ],
+    "tgat": [
+     "B07MD73G9G",
+     "B07XG2XNP8",
+     "B015G0U4RM",
+     "B07XYYTM6L",
+     "B07RF8PQ1R"
+    ],
+    "tree_cycle": [
+     "B07XP1MN29",
+     "B083TMHQL5",
+     "B0867XC94S",
+     "B08127CGGM",
+     "B082Q1N3ZG"
+    ],
+    "without_degree": [
+     "B07ZP1Z5LW",
+     "B0837138KB",
+     "B08127CGGM",
+     "B07528KCYM",
+     "B07W5VC5S2"
+    ],
+    "without_time": [
+     "B07SX8JJF5",
+     "B07XXSV7XP",
+     "B083TMHQL5",
+     "B07W5VC5S2",
+     "B07KXVLQK3"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-04",
+   "evidence": {
+    "B07Z9X33MG": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 2
+    },
+    "B07ZT2ZN5R": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 5,
+     "reviews": 5
+    },
+    "B081175GPQ": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 2,
+     "reviews": 3
+    },
+    "B081J1MB4Z": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 4,
+     "reviews": 2
+    },
+    "B082HTYTTX": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 2,
+     "reviews": 5
+    },
+    "B082M1X1XT": {
+     "days_to_record": null,
+     "highest_shared_count": 3,
+     "paths_used": 11,
+     "reviews": 12
+    },
+    "B084V22XBD": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 11,
+     "reviews": 11
+    }
+   },
+   "queues": {
+    "activity": [
+     "B082M1X1XT",
+     "B0851GJS2G",
+     "B07SX8JJF5",
+     "B081Q2FSR8",
+     "B07ZRGT8LR"
+    ],
+    "boosted": [
+     "B07HH5RCHF",
+     "B07ZHZ3PVL",
+     "B0869379NP",
+     "B07T3D3TQR",
+     "B07Y18V991"
+    ],
+    "paths": [
+     "B07Z9X33MG",
+     "B081J1MB4Z",
+     "B07ZT2ZN5R",
+     "B082HTYTTX",
+     "B084V22XBD"
+    ],
+    "pointwise": [
+     "B00NMEWBQM",
+     "B082SPYF1S",
+     "B07YTQ7ZXW",
+     "B07K3G5M46",
+     "B081GVKXLN"
+    ],
+    "summaries": [
+     "B07Z9X33MG",
+     "B07YDH4PHL",
+     "B07RQ44ZTX",
+     "B07D278QQC",
+     "B07SX8JJF5"
+    ],
+    "tgat": [
+     "B07Z9X33MG",
+     "B07YTQ7ZXW",
+     "B07Y3DC9M5",
+     "B07HRW65V9",
+     "B00AFWPVUC"
+    ],
+    "tree_cycle": [
+     "B07Z9X33MG",
+     "B081175GPQ",
+     "B082HTYTTX",
+     "B082M1X1XT",
+     "B07ZT2ZN5R"
+    ],
+    "without_degree": [
+     "B082HTYTTX",
+     "B081J1MB4Z",
+     "B081MT6Y5B",
+     "B081YFMLGQ",
+     "B082Q1N3ZG"
+    ],
+    "without_time": [
+     "B07Z6BGJS5",
+     "B07Z9X33MG",
+     "B07ZRGT8LR",
+     "B082Q1N3ZG",
+     "B07VC83MX1"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-05",
+   "evidence": {
+    "B07RL3SY2K": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 2,
+     "reviews": 4
+    },
+    "B07RLYF79G": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 4,
+     "reviews": 4
+    },
+    "B07ZP1Z5LW": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 6,
+     "reviews": 8
+    },
+    "B07ZQD24KF": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 14
+    },
+    "B082SPXD5Z": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 6,
+     "reviews": 3
+    },
+    "B0838GQFNP": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 6,
+     "reviews": 5
+    },
+    "B083TMHQL5": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 8
+    },
+    "B084VGN1CQ": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 3,
+     "reviews": 3
+    },
+    "B0866J3BC4": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 5,
+     "reviews": 2
+    },
+    "B0869379NP": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 4,
+     "reviews": 4
+    }
+   },
+   "queues": {
+    "activity": [
+     "B07ZQD24KF",
+     "B0838GQFNP",
+     "B07ZP1Z5LW",
+     "B081H23N2T",
+     "B07W5VC5S2"
+    ],
+    "boosted": [
+     "B07SLR4SKQ",
+     "B083471WYM",
+     "B0838GQFNP",
+     "B085FSYS9R",
+     "B07ZF4KXK1"
+    ],
+    "paths": [
+     "B0838GQFNP",
+     "B07RLYF79G",
+     "B0866J3BC4",
+     "B082SPXD5Z",
+     "B083TMHQL5"
+    ],
+    "pointwise": [
+     "B07Z6CWBCQ",
+     "B07WJ7S74Q",
+     "B0869379NP",
+     "B07YDH4PHL",
+     "B085T5NH38"
+    ],
+    "summaries": [
+     "B085PNQ32B",
+     "B0869379NP",
+     "B081175GPQ",
+     "B07XQ67WBS",
+     "B07ZP1Z5LW"
+    ],
+    "tgat": [
+     "B07DZX78TV",
+     "B07RLGFHF1",
+     "B07KPJ3DQP",
+     "B073WN96RQ",
+     "B01D6R8PSW"
+    ],
+    "tree_cycle": [
+     "B0869379NP",
+     "B07RL3SY2K",
+     "B07ZP1Z5LW",
+     "B07ZQD24KF",
+     "B084VGN1CQ"
+    ],
+    "without_degree": [
+     "B0838GQFNP",
+     "B07XQ67WBS",
+     "B07DZX78TV",
+     "B082H9YFD6",
+     "B085VDTZDD"
+    ],
+    "without_time": [
+     "B07ZQD24KF",
+     "B07YDH4PHL",
+     "B07ZB8779X",
+     "B082X185SF",
+     "B0838GQFNP"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-06",
+   "evidence": {
+    "B07PMW61SG": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 4,
+     "reviews": 8
+    },
+    "B07RV1CB6L": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 6,
+     "reviews": 8
+    },
+    "B07VGJS45M": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 2,
+     "reviews": 1
+    },
+    "B07ZB8779X": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 16
+    },
+    "B07ZH4PT1G": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 7,
+     "reviews": 9
+    },
+    "B081H23N2T": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 7,
+     "reviews": 8
+    },
+    "B085VDTZDD": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 4,
+     "reviews": 3
+    },
+    "B0866J3BC4": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 11,
+     "reviews": 3
+    },
+    "B0869MCRPS": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 4
+    }
+   },
+   "queues": {
+    "activity": [
+     "B0836T33H6",
+     "B0869379NP",
+     "B07ZH4PT1G",
+     "B07WC8TH8T",
+     "B0869MCRPS"
+    ],
+    "boosted": [
+     "B084M9W9GJ",
+     "B07RLYF79G",
+     "B081175GPQ",
+     "B0869MCRPS",
+     "B07XR1HZDP"
+    ],
+    "paths": [
+     "B07ZB8779X",
+     "B085VDTZDD",
+     "B07PMW61SG",
+     "B0869MCRPS",
+     "B07VGJS45M"
+    ],
+    "pointwise": [
+     "B0866J3BC4",
+     "B07VGJS45M",
+     "B085NFHS9R",
+     "B07GQPFLFZ",
+     "B08341H284"
+    ],
+    "summaries": [
+     "B0866J3BC4",
+     "B07ZH4PT1G",
+     "B0827LDCBN",
+     "B07JLZ193V",
+     "B082SPXD5Z"
+    ],
+    "tgat": [
+     "B07JLZ193V",
+     "B00BXKFAJ2",
+     "B07TCS6PSY",
+     "B07M84B75J",
+     "B07PV7LG9C"
+    ],
+    "tree_cycle": [
+     "B07ZH4PT1G",
+     "B07RV1CB6L",
+     "B081H23N2T",
+     "B0866J3BC4",
+     "B07PMW61SG"
+    ],
+    "without_degree": [
+     "B0869379NP",
+     "B07ZH4PT1G",
+     "B07VGJS45M",
+     "B07VTPJRGS",
+     "B07PYTGL23"
+    ],
+    "without_time": [
+     "B0869MCRPS",
+     "B07WC8TH8T",
+     "B0837138KB",
+     "B07ZH4PT1G",
+     "B07XR1HZDP"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-07",
+   "evidence": {
+    "B07P72V1BJ": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 8,
+     "reviews": 3
+    },
+    "B07YXRXX86": {
+     "days_to_record": 7,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 7
+    },
+    "B082CZZ1TM": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 3,
+     "reviews": 4
+    },
+    "B082WBDLQR": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 8,
+     "reviews": 5
+    },
+    "B082X1R8RT": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 7,
+     "reviews": 8
+    },
+    "B083FLFFL9": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 3,
+     "reviews": 5
+    },
+    "B0861JTTY1": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 2
+    },
+    "B0867XC94S": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 9
+    },
+    "B0869MCRPS": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 5
+    }
+   },
+   "queues": {
+    "activity": [
+     "B083471WYM",
+     "B07ZPSXT5L",
+     "B083K51HYD",
+     "B07WK85KSW",
+     "B085PS1MHM"
+    ],
+    "boosted": [
+     "B07XXSV7XP",
+     "B07TF8N6GH",
+     "B083BDDY85",
+     "B085VDTZDD",
+     "B082WBDLQR"
+    ],
+    "paths": [
+     "B082WBDLQR",
+     "B0861JTTY1",
+     "B0867XC94S",
+     "B07P72V1BJ",
+     "B07YXRXX86"
+    ],
+    "pointwise": [
+     "B0758TGQ1M",
+     "B0861JTTY1",
+     "B081H23N2T",
+     "B07ZP1Z5LW",
+     "B0851CL9HM"
+    ],
+    "summaries": [
+     "B07P72V1BJ",
+     "B082CZZ1TM",
+     "B083FLFFL9",
+     "B07SZLT23D",
+     "B07CXL3KYB"
+    ],
+    "tgat": [
+     "B07VBHQ8P6",
+     "B078WMYWSD",
+     "B074HX6VKV",
+     "B077PF4HNT",
+     "B01LXR0B8Q"
+    ],
+    "tree_cycle": [
+     "B083FLFFL9",
+     "B082CZZ1TM",
+     "B0869MCRPS",
+     "B07P72V1BJ",
+     "B082X1R8RT"
+    ],
+    "without_degree": [
+     "B081H23N2T",
+     "B082WBDLQR",
+     "B086YM6F4X",
+     "B07RSRWVX9",
+     "B07WQX47YJ"
+    ],
+    "without_time": [
+     "B0861JTTY1",
+     "B07SZLT23D",
+     "B081H23N2T",
+     "B086YM6F4X",
+     "B085PS1MHM"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-08",
+   "evidence": {
+    "B07Q1L783P": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 3,
+     "reviews": 13
+    },
+    "B07WYYWDTW": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 25
+    },
+    "B07YKSC5CQ": {
+     "days_to_record": 7,
+     "highest_shared_count": 1,
+     "paths_used": 2,
+     "reviews": 3
+    },
+    "B07ZPSXT5L": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 35
+    },
+    "B082SPXD5Z": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 4
+    },
+    "B082X185SF": {
+     "days_to_record": 5,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 31
+    },
+    "B085NFHS9R": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 4
+    },
+    "B0869379NP": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 7
+    }
+   },
+   "queues": {
+    "activity": [
+     "B07Q1L783P",
+     "B07L4L5KQH",
+     "B085NFHS9R",
+     "B07Y3YR4TT",
+     "B085VVXHQD"
+    ],
+    "boosted": [
+     "B07TYZRGHF",
+     "B08127CGGM",
+     "B082CZZ1TM",
+     "B082WSQXDM",
+     "B085NFHS9R"
+    ],
+    "paths": [
+     "B085NFHS9R",
+     "B07WYYWDTW",
+     "B0869379NP",
+     "B07YKSC5CQ",
+     "B082X185SF"
+    ],
+    "pointwise": [
+     "B07YXRXX86",
+     "B07TYZRGHF",
+     "B07ZF4TYDD",
+     "B07ZQL15NZ",
+     "B083XBG1L9"
+    ],
+    "summaries": [
+     "B085NFHS9R",
+     "B085QHDXX8",
+     "B07YKSC5CQ",
+     "B085RTJ8VJ",
+     "B082X1R8RT"
+    ],
+    "tgat": [
+     "B07YHQ5H98",
+     "B07D6M5Y31",
+     "B07GQF718S",
+     "B082Q1XVZR",
+     "B07T7D2ZX5"
+    ],
+    "tree_cycle": [
+     "B085NFHS9R",
+     "B07YKSC5CQ",
+     "B07ZPSXT5L",
+     "B082SPXD5Z",
+     "B07Q1L783P"
+    ],
+    "without_degree": [
+     "B07WYYWDTW",
+     "B085NFHS9R",
+     "B07YKSC5CQ",
+     "B085ZFM484",
+     "B07WK85KSW"
+    ],
+    "without_time": [
+     "B082SPXD5Z",
+     "B0869379NP",
+     "B085NFHS9R",
+     "B085FSYS9R",
+     "B08592TYRJ"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-09",
+   "evidence": {
+    "B07JLZ193V": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 8
+    },
+    "B07WQX47YJ": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 4,
+     "reviews": 7
+    },
+    "B07X42FKBZ": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 12
+    },
+    "B07ZF4KXK1": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 6
+    },
+    "B081GVKXLN": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 5
+    },
+    "B083V2XVX2": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 2,
+     "reviews": 2
+    },
+    "B08592TYRJ": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 18
+    },
+    "B085PS1MHM": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 11
+    }
+   },
+   "queues": {
+    "activity": [
+     "B081GVKXLN",
+     "B07X42FKBZ",
+     "B07XP1MN29",
+     "B083J36134",
+     "B07ZF4KXK1"
+    ],
+    "boosted": [
+     "B07Y5SX5DG",
+     "B07YKSC5CQ",
+     "B082SPXD5Z",
+     "B081GVKXLN",
+     "B08543PZ9X"
+    ],
+    "paths": [
+     "B081GVKXLN",
+     "B083V2XVX2",
+     "B07JLZ193V",
+     "B07WQX47YJ",
+     "B07ZF4KXK1"
+    ],
+    "pointwise": [
+     "B082PXTFLC",
+     "B083V2XVX2",
+     "B07JLZ193V",
+     "B07YKSC5CQ",
+     "B081KWBMZ4"
+    ],
+    "summaries": [
+     "B081GVKXLN",
+     "B07YXRXX86",
+     "B07ZF4KXK1",
+     "B083V2XVX2",
+     "B085FSYS9R"
+    ],
+    "tgat": [
+     "B06XBZQ3HX",
+     "B07PHRJD6F",
+     "B07YQNYSZ5",
+     "B07YFGYYVQ",
+     "B07ZR9JM9N"
+    ],
+    "tree_cycle": [
+     "B07JLZ193V",
+     "B081GVKXLN",
+     "B08592TYRJ",
+     "B085PS1MHM",
+     "B07X42FKBZ"
+    ],
+    "without_degree": [
+     "B081GVKXLN",
+     "B083V2XVX2",
+     "B08572LXLQ",
+     "B0863NBY2V",
+     "B07WJ7S74Q"
+    ],
+    "without_time": [
+     "B07YXRXX86",
+     "B081GVKXLN",
+     "B07JLZ193V",
+     "B0827LDCBN",
+     "B07X42FKBZ"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-10",
+   "evidence": {
+    "B07L4L5KQH": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 7
+    },
+    "B07WJ7S74Q": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 8,
+     "reviews": 3
+    },
+    "B07XP1MN29": {
+     "days_to_record": null,
+     "highest_shared_count": 3,
+     "paths_used": 12,
+     "reviews": 62
+    },
+    "B07YXRXX86": {
+     "days_to_record": 4,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 11
+    },
+    "B081KWBMZ4": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 5,
+     "reviews": 6
+    },
+    "B082YX9523": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 6,
+     "reviews": 2
+    },
+    "B083BKJF5P": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 5,
+     "reviews": 1
+    },
+    "B0852YMHKP": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 10,
+     "reviews": 6
+    },
+    "B085DZDQ6F": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 5
+    },
+    "B0861BK98Y": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 8
+    }
+   },
+   "queues": {
+    "activity": [
+     "B081KWBMZ4",
+     "B07YG3G924",
+     "B083DL4N93",
+     "B086S5K6GQ",
+     "B07RZW8B2F"
+    ],
+    "boosted": [
+     "B084P9RXC6",
+     "B083V2XVX2",
+     "B07WJ7S74Q",
+     "B0851CL9HM",
+     "B07CXP59Y9"
+    ],
+    "paths": [
+     "B081KWBMZ4",
+     "B082YX9523",
+     "B085DZDQ6F",
+     "B07WJ7S74Q",
+     "B0861BK98Y"
+    ],
+    "pointwise": [
+     "B085ZGJJKD",
+     "B07TLCBKJK",
+     "B083BKJF5P",
+     "B0838GQFNP",
+     "B082YX9523"
+    ],
+    "summaries": [
+     "B0852YMHKP",
+     "B082YX9523",
+     "B083BKJF5P",
+     "B0861BK98Y",
+     "B085DZDQ6F"
+    ],
+    "tgat": [
+     "B07MD73G9G",
+     "B015G0U4RM",
+     "B07XYYTM6L",
+     "B01ABYSY34",
+     "B07Z1K1XWX"
+    ],
+    "tree_cycle": [
+     "B083BKJF5P",
+     "B07L4L5KQH",
+     "B07YXRXX86",
+     "B07XP1MN29",
+     "B0852YMHKP"
+    ],
+    "without_degree": [
+     "B081KWBMZ4",
+     "B07CXL3KYB",
+     "B07V26RPFV",
+     "B083L468HG",
+     "B082WSQXDM"
+    ],
+    "without_time": [
+     "B083TMHQL5",
+     "B07RZW8B2F",
+     "B085RB9WFW",
+     "B07YG3G924",
+     "B0861TKFDH"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-11",
+   "evidence": {
+    "B07TLCBKJK": {
+     "days_to_record": 2,
+     "highest_shared_count": 1,
+     "paths_used": 6,
+     "reviews": 3
+    },
+    "B07ZB8779X": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 22
+    },
+    "B08121CC2G": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 7,
+     "reviews": 1
+    },
+    "B0838GQFNP": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 11
+    },
+    "B085CD2KBM": {
+     "days_to_record": 5,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 25
+    },
+    "B085RTJ8VJ": {
+     "days_to_record": 2,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 6
+    },
+    "B086YM6F4X": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 4
+    },
+    "B087N632XG": {
+     "days_to_record": 7,
+     "highest_shared_count": 1,
+     "paths_used": 10,
+     "reviews": 2
+    }
+   },
+   "queues": {
+    "activity": [
+     "B07ZB8779X",
+     "B07NY9H3GP",
+     "B07SL4NSS1",
+     "B07WT8HYNR",
+     "B085ZFM484"
+    ],
+    "boosted": [
+     "B07TLCBKJK",
+     "B07WT8HYNR",
+     "B086YM6F4X",
+     "B083FLFFL9",
+     "B085DK5P5D"
+    ],
+    "paths": [
+     "B087N632XG",
+     "B08121CC2G",
+     "B07TLCBKJK",
+     "B086YM6F4X",
+     "B085CD2KBM"
+    ],
+    "pointwise": [
+     "B08121CC2G",
+     "B087N632XG",
+     "B07WT8HYNR",
+     "B086YM6F4X",
+     "B083NPW1LF"
+    ],
+    "summaries": [
+     "B087N632XG",
+     "B07TLCBKJK",
+     "B07YYCCNY9",
+     "B086YM6F4X",
+     "B08121CC2G"
+    ],
+    "tgat": [
+     "B07Z9X33MG",
+     "B07PMVD7DY",
+     "B07YTQ7ZXW",
+     "B07Y3DC9M5",
+     "B07HRW65V9"
+    ],
+    "tree_cycle": [
+     "B07ZB8779X",
+     "B087N632XG",
+     "B07TLCBKJK",
+     "B0838GQFNP",
+     "B085RTJ8VJ"
+    ],
+    "without_degree": [
+     "B07Q1L783P",
+     "B085CD2KBM",
+     "B07TLCBKJK",
+     "B07SD3L9HR",
+     "B087N632XG"
+    ],
+    "without_time": [
+     "B087N632XG",
+     "B0861BK98Y",
+     "B085RTJ8VJ",
+     "B07NNWRX76",
+     "B08121CC2G"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-12",
+   "evidence": {
+    "B07NY9H3GP": {
+     "days_to_record": 2,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 22
+    },
+    "B07RF8PQ1R": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 3
+    },
+    "B07SL4NSS1": {
+     "days_to_record": 1,
+     "highest_shared_count": 3,
+     "paths_used": 8,
+     "reviews": 11
+    },
+    "B081KWBMZ4": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 4,
+     "reviews": 7
+    },
+    "B08341H284": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 3
+    },
+    "B085RTJ8VJ": {
+     "days_to_record": 1,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 7
+    },
+    "B085ZGJJKD": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 5,
+     "reviews": 2
+    }
+   },
+   "queues": {
+    "activity": [
+     "B0863NBY2V",
+     "B07YWZ8TB9",
+     "B07QZX67RX",
+     "B07SD3L9HR",
+     "B085RTJ8VJ"
+    ],
+    "boosted": [
+     "B083NPW1LF",
+     "B07GMRMCJ5",
+     "B085RTJ8VJ",
+     "B081KWBMZ4",
+     "B07T82MYZY"
+    ],
+    "paths": [
+     "B07RF8PQ1R",
+     "B08341H284",
+     "B085RTJ8VJ",
+     "B07SL4NSS1",
+     "B085ZGJJKD"
+    ],
+    "pointwise": [
+     "B0868PYN2Q",
+     "B07W4H5116",
+     "B07GMRMCJ5",
+     "B0869379NP",
+     "B07RF8PQ1R"
+    ],
+    "summaries": [
+     "B085ZGJJKD",
+     "B07RF8PQ1R",
+     "B08341H284",
+     "B07GMRMCJ5",
+     "B07W4H5116"
+    ],
+    "tgat": [
+     "B07W5HMSG3",
+     "B07D3BZLSJ",
+     "B07DZX78TV",
+     "B07RLGFHF1",
+     "B00AFWPVUC"
+    ],
+    "tree_cycle": [
+     "B07SL4NSS1",
+     "B085ZGJJKD",
+     "B081KWBMZ4",
+     "B07RF8PQ1R",
+     "B07NY9H3GP"
+    ],
+    "without_degree": [
+     "B07SL4NSS1",
+     "B082G7FKJ3",
+     "B07WFS7MJG",
+     "B07GMRMCJ5",
+     "B07DKVZD3H"
+    ],
+    "without_time": [
+     "B07RF8PQ1R",
+     "B08341H284",
+     "B07FP8PG9N",
+     "B07TLCBKJK",
+     "B085D7XSCC"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-13",
+   "evidence": {
+    "B07PMW61SG": {
+     "days_to_record": 1,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 19
+    },
+    "B07RZW8B2F": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 35
+    },
+    "B07TJDS27J": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 2,
+     "reviews": 1
+    },
+    "B07ZGBKCHJ": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 2
+    },
+    "B082SPXD5Z": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 5
+    },
+    "B082YX9523": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 7,
+     "reviews": 3
+    },
+    "B083FLFFL9": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 6,
+     "reviews": 8
+    },
+    "B0852YMHKP": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 8
+    },
+    "B085ZFM484": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 6,
+     "reviews": 15
+    },
+    "B0863NBY2V": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 20
+    }
+   },
+   "queues": {
+    "activity": [
+     "B07PMW61SG",
+     "B07WQX47YJ",
+     "B07V26RPFV",
+     "B082Q1N3ZG",
+     "B07XJ42NRV"
+    ],
+    "boosted": [
+     "B087N632XG",
+     "B07VD5VCJW",
+     "B0861TKFDH",
+     "B083HHLQQY",
+     "B082YZLNVD"
+    ],
+    "paths": [
+     "B07ZGBKCHJ",
+     "B082SPXD5Z",
+     "B083FLFFL9",
+     "B0852YMHKP",
+     "B085ZFM484"
+    ],
+    "pointwise": [
+     "B01FFEQ6K8",
+     "B07PFNC92M",
+     "B07WVWFJFM",
+     "B07HT3SLV2",
+     "B07TJDS27J"
+    ],
+    "summaries": [
+     "B07ZGBKCHJ",
+     "B07MG3JS3W",
+     "B082SPXD5Z",
+     "B07JLZ193V",
+     "B07XJ42NRV"
+    ],
+    "tgat": [
+     "B07TJDS27J",
+     "B07BLL8W3W",
+     "B07FKLP2K5",
+     "B073H8QN22",
+     "B07DVL7F9M"
+    ],
+    "tree_cycle": [
+     "B07RZW8B2F",
+     "B082YX9523",
+     "B07PMW61SG",
+     "B07TJDS27J",
+     "B0863NBY2V"
+    ],
+    "without_degree": [
+     "B081MT6Y5B",
+     "B083FLFFL9",
+     "B07YG3G924",
+     "B08127CGGM",
+     "B085RTJ8VJ"
+    ],
+    "without_time": [
+     "B07ZGBKCHJ",
+     "B07XJ42NRV",
+     "B0852YMHKP",
+     "B082YX9523",
+     "B07PBV3GWC"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-14",
+   "evidence": {
+    "B07JB48B6K": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 6,
+     "reviews": 1
+    },
+    "B07QVXT98X": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 2
+    },
+    "B07VFH641Z": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 4
+    },
+    "B07W4H5116": {
+     "days_to_record": 2,
+     "highest_shared_count": 1,
+     "paths_used": 6,
+     "reviews": 5
+    },
+    "B07YWZ8TB9": {
+     "days_to_record": null,
+     "highest_shared_count": 5,
+     "paths_used": 12,
+     "reviews": 57
+    },
+    "B082227JPK": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 8,
+     "reviews": 4
+    },
+    "B085D7XSCC": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 9,
+     "reviews": 9
+    }
+   },
+   "queues": {
+    "activity": [
+     "B085D7XSCC",
+     "B085ZRJFQ8",
+     "B086PHBYVX",
+     "B0852YMHKP",
+     "B07Z64CSTJ"
+    ],
+    "boosted": [
+     "B07W4H5116",
+     "B0819VTCKM",
+     "B08575F91W",
+     "B085D7XSCC",
+     "B0852YMHKP"
+    ],
+    "paths": [
+     "B07VFH641Z",
+     "B082227JPK",
+     "B07QVXT98X",
+     "B07W4H5116",
+     "B07JB48B6K"
+    ],
+    "pointwise": [
+     "B085TL541Z",
+     "B07JB48B6K",
+     "B07Q9L8DL4",
+     "B0829RVK1Z",
+     "B07WJ7S74Q"
+    ],
+    "summaries": [
+     "B07VFH641Z",
+     "B07QVXT98X",
+     "B07JB48B6K",
+     "B07HCKN29G",
+     "B083NPT362"
+    ],
+    "tgat": [
+     "B07JB48B6K",
+     "B00DXYPF9Q",
+     "B00151U4DG",
+     "B07KPJ3DQP",
+     "B06XBTWPH4"
+    ],
+    "tree_cycle": [
+     "B07VFH641Z",
+     "B085D7XSCC",
+     "B07QVXT98X",
+     "B07JB48B6K",
+     "B07YWZ8TB9"
+    ],
+    "without_degree": [
+     "B07W4H5116",
+     "B085D7XSCC",
+     "B081CM6B5F",
+     "B085TL541Z",
+     "B082227JPK"
+    ],
+    "without_time": [
+     "B07VFH641Z",
+     "B07QVXT98X",
+     "B07WJ7S74Q",
+     "B0833ZCKPQ",
+     "B082227JPK"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-15",
+   "evidence": {
+    "B07V26RPFV": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 19
+    },
+    "B07V7CRTTR": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 6,
+     "reviews": 3
+    },
+    "B07ZGBKCHJ": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 3
+    },
+    "B0833ZCKPQ": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 17
+    },
+    "B08395B6RB": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 9
+    },
+    "B083WLVZB1": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 4,
+     "reviews": 1
+    },
+    "B083XBG1L9": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 3
+    },
+    "B085TL541Z": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 1,
+     "reviews": 2
+    }
+   },
+   "queues": {
+    "activity": [
+     "B087N632XG",
+     "B07TLCBKJK",
+     "B0833ZCKPQ",
+     "B07WJ7S74Q",
+     "B07P17XB12"
+    ],
+    "boosted": [
+     "B07ZGBKCHJ",
+     "B07V7CRTTR",
+     "B07Z218KGM",
+     "B07RJT3TK1",
+     "B083V1BK2V"
+    ],
+    "paths": [
+     "B083XBG1L9",
+     "B085TL541Z",
+     "B07V7CRTTR",
+     "B083WLVZB1",
+     "B08395B6RB"
+    ],
+    "pointwise": [
+     "B085XGNS15",
+     "B083WLVZB1",
+     "B07Y3TR6QP",
+     "B07ZGBKCHJ",
+     "B07V7CRTTR"
+    ],
+    "summaries": [
+     "B083XBG1L9",
+     "B085RTJ8VJ",
+     "B0833ZCKPQ",
+     "B07MFD73GW",
+     "B07WJ7S74Q"
+    ],
+    "tgat": [
+     "B07YHQ5H98",
+     "B07D6M5Y31",
+     "B07GQF718S",
+     "B082Q1XVZR",
+     "B073WN96RQ"
+    ],
+    "tree_cycle": [
+     "B07ZGBKCHJ",
+     "B083WLVZB1",
+     "B07V26RPFV",
+     "B083XBG1L9",
+     "B0833ZCKPQ"
+    ],
+    "without_degree": [
+     "B0836BHNWJ",
+     "B08395B6RB",
+     "B07ZGBKCHJ",
+     "B07V7CRTTR",
+     "B07JB48B6K"
+    ],
+    "without_time": [
+     "B083XBG1L9",
+     "B07W4H5116",
+     "B07V7CRTTR",
+     "B081KWBMZ4",
+     "B085NFHS9R"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-16",
+   "evidence": {
+    "B07H317VXD": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 6,
+     "reviews": 4
+    },
+    "B07N1GBV55": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 5,
+     "reviews": 3
+    },
+    "B07RWZ6GHP": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 5,
+     "reviews": 1
+    },
+    "B07WT8HYNR": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 4,
+     "reviews": 6
+    },
+    "B07Y18V991": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 8,
+     "reviews": 11
+    },
+    "B08127CGGM": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 10
+    },
+    "B083Y4XHPY": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 2
+    },
+    "B0868PYN2Q": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 2
+    }
+   },
+   "queues": {
+    "activity": [
+     "B07Y18V991",
+     "B08127CGGM",
+     "B07YG6MDZ9",
+     "B07W11GTYF",
+     "B07Y3TH1HR"
+    ],
+    "boosted": [
+     "B07Y5SX5DG",
+     "B08341H284",
+     "B083XBG1L9",
+     "B085X8MZXG",
+     "B07PG6X3C4"
+    ],
+    "paths": [
+     "B083Y4XHPY",
+     "B07RWZ6GHP",
+     "B08127CGGM",
+     "B07H317VXD",
+     "B0868PYN2Q"
+    ],
+    "pointwise": [
+     "B07XKRMTCM",
+     "B07RWZ6GHP",
+     "B083XVQYS8",
+     "B07W6XQN7Z",
+     "B085NFHS9R"
+    ],
+    "summaries": [
+     "B08127CGGM",
+     "B083Y4XHPY",
+     "B07N1GBV55",
+     "B07RWZ6GHP",
+     "B07ZH4PT1G"
+    ],
+    "tgat": [
+     "B06XBZQ3HX",
+     "B07PHRJD6F",
+     "B00OT6YUIY",
+     "B07X1GYDVR",
+     "B07TCS6PSY"
+    ],
+    "tree_cycle": [
+     "B07RWZ6GHP",
+     "B07WT8HYNR",
+     "B07Y18V991",
+     "B083Y4XHPY",
+     "B07N1GBV55"
+    ],
+    "without_degree": [
+     "B07RWZ6GHP",
+     "B07ZT8D5PN",
+     "B07VF89949",
+     "B07WYXMMMC",
+     "B0868PYN2Q"
+    ],
+    "without_time": [
+     "B083Y4XHPY",
+     "B08127CGGM",
+     "B085X8MZXG",
+     "B085FSYS9R",
+     "B0868PYN2Q"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-17",
+   "evidence": {
+    "B074HX6VKV": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 6,
+     "reviews": 4
+    },
+    "B07SVT5NMQ": {
+     "days_to_record": 4,
+     "highest_shared_count": 1,
+     "paths_used": 9,
+     "reviews": 1
+    },
+    "B07V7CRTTR": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 4
+    },
+    "B083TL8RPJ": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 5
+    },
+    "B083V1BK2V": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 3,
+     "reviews": 7
+    },
+    "B0861BK98Y": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 15
+    },
+    "B086MCNT4L": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 1
+    }
+   },
+   "queues": {
+    "activity": [
+     "B083V1BK2V",
+     "B07ZGBKCHJ",
+     "B07V7CRTTR",
+     "B07VFH641Z",
+     "B07TH3NCT9"
+    ],
+    "boosted": [
+     "B0868PYN2Q",
+     "B07S1W15YD",
+     "B07VFH641Z",
+     "B085FYK1YN",
+     "B07ZT2ZN5R"
+    ],
+    "paths": [
+     "B086MCNT4L",
+     "B07SVT5NMQ",
+     "B074HX6VKV",
+     "B083TL8RPJ",
+     "B0861BK98Y"
+    ],
+    "pointwise": [
+     "B085WJ1KPR",
+     "B0811Z4DQS",
+     "B07SVT5NMQ",
+     "B087QMK4SR",
+     "B086V3FMCL"
+    ],
+    "summaries": [
+     "B074HX6VKV",
+     "B07V7CRTTR",
+     "B07SVT5NMQ",
+     "B086MCNT4L",
+     "B07GKY6N3Q"
+    ],
+    "tgat": [
+     "B07MD73G9G",
+     "B07W9K6SZD",
+     "B015G0U4RM",
+     "B07XYYTM6L",
+     "B082LT16GZ"
+    ],
+    "tree_cycle": [
+     "B083V1BK2V",
+     "B07SVT5NMQ",
+     "B074HX6VKV",
+     "B07V7CRTTR",
+     "B086MCNT4L"
+    ],
+    "without_degree": [
+     "B0811Z4DQS",
+     "B07PMW61SG",
+     "B07QLTYKDW",
+     "B086MCNT4L",
+     "B07QLQDWCH"
+    ],
+    "without_time": [
+     "B086MCNT4L",
+     "B07SVT5NMQ",
+     "B074HX6VKV",
+     "B07PMW61SG",
+     "B084FDVBJB"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-18",
+   "evidence": {
+    "B07PG6X3C4": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 5,
+     "reviews": 8
+    },
+    "B0833ZCKPQ": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 19
+    },
+    "B083JZVL7H": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 7,
+     "reviews": 2
+    },
+    "B085VWWQV3": {
+     "days_to_record": null,
+     "highest_shared_count": 3,
+     "paths_used": 11,
+     "reviews": 13
+    },
+    "B086V3FMCL": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 2
+    },
+    "B087BZYG1L": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 10,
+     "reviews": 2
+    },
+    "B087C16GBG": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 1,
+     "reviews": 4
+    },
+    "B087N632XG": {
+     "days_to_record": null,
+     "highest_shared_count": 3,
+     "paths_used": 12,
+     "reviews": 13
+    }
+   },
+   "queues": {
+    "activity": [
+     "B087C16GBG",
+     "B07PG6X3C4",
+     "B085VWWQV3",
+     "B07SX8JJF5",
+     "B085X8MZXG"
+    ],
+    "boosted": [
+     "B085WJ1KPR",
+     "B07TYM9573",
+     "B07WF779F6",
+     "B087BT3VGR",
+     "B07QVXT98X"
+    ],
+    "paths": [
+     "B087BZYG1L",
+     "B086V3FMCL",
+     "B087N632XG",
+     "B0833ZCKPQ",
+     "B083JZVL7H"
+    ],
+    "pointwise": [
+     "B087N632XG",
+     "B07ZVCSMQD",
+     "B07X1RV55D",
+     "B07FFSL9G2",
+     "B07ZF8X26C"
+    ],
+    "summaries": [
+     "B087BZYG1L",
+     "B087N632XG",
+     "B083XG2KGZ",
+     "B086V3FMCL",
+     "B085D7XSCC"
+    ],
+    "tgat": [
+     "B07SB59XYZ",
+     "B07R8T1DFH",
+     "B081T1TQYG",
+     "B07HRW65V9",
+     "B07FN6B533"
+    ],
+    "tree_cycle": [
+     "B087N632XG",
+     "B087BZYG1L",
+     "B087C16GBG",
+     "B07PG6X3C4",
+     "B085VWWQV3"
+    ],
+    "without_degree": [
+     "B087N632XG",
+     "B07ZF8X26C",
+     "B085WJ1KPR",
+     "B087BZYG1L",
+     "B07RS2NV9J"
+    ],
+    "without_time": [
+     "B087N632XG",
+     "B086V3FMCL",
+     "B087BZYG1L",
+     "B0861BK98Y",
+     "B07ZKS153H"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-19",
+   "evidence": {
+    "B07QK4ZPS6": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 2,
+     "reviews": 1
+    },
+    "B07WFV59WD": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 10,
+     "reviews": 6
+    },
+    "B07ZKS153H": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 14
+    },
+    "B081V8788F": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 8
+    },
+    "B0839B6FCL": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 1
+    },
+    "B085WJ1KPR": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 2,
+     "reviews": 4
+    },
+    "B086WXBHM5": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 5
+    },
+    "B087C16GBG": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 4,
+     "reviews": 6
+    }
+   },
+   "queues": {
+    "activity": [
+     "B081V8788F",
+     "B07ZKS153H",
+     "B085WJ1KPR",
+     "B07RWZ6GHP",
+     "B07WFV59WD"
+    ],
+    "boosted": [
+     "B07YKGBZ11",
+     "B087BZYG1L",
+     "B08572YYLX",
+     "B086V3FMCL",
+     "B086JY9ZQG"
+    ],
+    "paths": [
+     "B086WXBHM5",
+     "B0839B6FCL",
+     "B087C16GBG",
+     "B07WFV59WD",
+     "B085WJ1KPR"
+    ],
+    "pointwise": [
+     "B0868PYN2Q",
+     "B085TCLTH1",
+     "B07QK4ZPS6",
+     "B0839B6FCL",
+     "B086BWLX7W"
+    ],
+    "summaries": [
+     "B0839B6FCL",
+     "B07Z6BGJS5",
+     "B087C16GBG",
+     "B07TLCBKJK",
+     "B085WJ1KPR"
+    ],
+    "tgat": [
+     "B075TGT3MP",
+     "B07F9TK8VC",
+     "B07V2KRF49",
+     "B07DZX78TV",
+     "B00AFWPVUC"
+    ],
+    "tree_cycle": [
+     "B0839B6FCL",
+     "B07QK4ZPS6",
+     "B081V8788F",
+     "B07ZKS153H",
+     "B085WJ1KPR"
+    ],
+    "without_degree": [
+     "B07WFV59WD",
+     "B07ZZ4Z88L",
+     "B086WXBHM5",
+     "B087C16GBG",
+     "B08572YYLX"
+    ],
+    "without_time": [
+     "B0839B6FCL",
+     "B086WXBHM5",
+     "B087C16GBG",
+     "B07PS9JDNX",
+     "B07RWZ6GHP"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-20",
+   "evidence": {
+    "B01DNMRUIQ": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 4,
+     "reviews": 1
+    },
+    "B07RS2NV9J": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 13
+    },
+    "B0812GK8NB": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 5,
+     "reviews": 7
+    },
+    "B08341H284": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 7
+    },
+    "B084FDVBJB": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 5
+    },
+    "B0851XGQ9F": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 4,
+     "reviews": 3
+    },
+    "B085NFHS9R": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 27
+    },
+    "B086BDYJDX": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 10,
+     "reviews": 3
+    }
+   },
+   "queues": {
+    "activity": [
+     "B084FDVBJB",
+     "B0812GK8NB",
+     "B07P396KTC",
+     "B083LZY5CB",
+     "B087BT3VGR"
+    ],
+    "boosted": [
+     "B087QMK4SR",
+     "B086BDYJDX",
+     "B087N632XG",
+     "B0832SN86Z",
+     "B083Y4XHPY"
+    ],
+    "paths": [
+     "B086BDYJDX",
+     "B07RS2NV9J",
+     "B085NFHS9R",
+     "B01DNMRUIQ",
+     "B08341H284"
+    ],
+    "pointwise": [
+     "B07VFH641Z",
+     "B01DNMRUIQ",
+     "B07CNXP9S4",
+     "B085TMKZGF",
+     "B081JQHGGQ"
+    ],
+    "summaries": [
+     "B086BDYJDX",
+     "B07RS2NV9J",
+     "B07ZGBKCHJ",
+     "B082DC526F",
+     "B082D7FK4L"
+    ],
+    "tgat": [
+     "B07YXXFKCY",
+     "B07BLL8W3W",
+     "B07TJDS27J",
+     "B07257DJPM",
+     "B082FTCFHN"
+    ],
+    "tree_cycle": [
+     "B086BDYJDX",
+     "B01DNMRUIQ",
+     "B084FDVBJB",
+     "B0812GK8NB",
+     "B0851XGQ9F"
+    ],
+    "without_degree": [
+     "B086BDYJDX",
+     "B085TMKZGF",
+     "B085NFHS9R",
+     "B087QMK4SR",
+     "B01DNMRUIQ"
+    ],
+    "without_time": [
+     "B07RS2NV9J",
+     "B086BDYJDX",
+     "B08341H284",
+     "B07ZGBKCHJ",
+     "B085WJ1KPR"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-21",
+   "evidence": {
+    "B07PMZV12M": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 10,
+     "reviews": 12
+    },
+    "B07QVXT98X": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 4
+    },
+    "B07RLYF79G": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 6,
+     "reviews": 8
+    },
+    "B07VFH641Z": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 6
+    },
+    "B07XQZ4TF3": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 9,
+     "reviews": 1
+    },
+    "B07ZF8X26C": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 7,
+     "reviews": 2
+    },
+    "B085TCLTH1": {
+     "days_to_record": 7,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 2
+    }
+   },
+   "queues": {
+    "activity": [
+     "B07PMZV12M",
+     "B07RLYF79G",
+     "B087BZYG1L",
+     "B07ZT8D5PN",
+     "B07W4H5116"
+    ],
+    "boosted": [
+     "B07WPX8TTC",
+     "B07X1RV55D",
+     "B07SB59XYZ",
+     "B0816SM731",
+     "B08121CC2G"
+    ],
+    "paths": [
+     "B085TCLTH1",
+     "B07XQZ4TF3",
+     "B07QVXT98X",
+     "B07ZF8X26C",
+     "B07VFH641Z"
+    ],
+    "pointwise": [
+     "B087JCH3WL",
+     "B07XQZ4TF3",
+     "B07GJF3XLQ",
+     "B087BZYG1L",
+     "B07WPX8TTC"
+    ],
+    "summaries": [
+     "B07QVXT98X",
+     "B07VFH641Z",
+     "B07ZF8X26C",
+     "B085TCLTH1",
+     "B086WXBHM5"
+    ],
+    "tgat": [
+     "B07JB48B6K",
+     "B0881K1K7Q",
+     "B07PDQSKM4",
+     "B07PMKCTDG",
+     "B00DXYPF9Q"
+    ],
+    "tree_cycle": [
+     "B07PMZV12M",
+     "B07RLYF79G",
+     "B07XQZ4TF3",
+     "B07ZF8X26C",
+     "B07QVXT98X"
+    ],
+    "without_degree": [
+     "B085TCLTH1",
+     "B07W4H5116",
+     "B07XQZ4TF3",
+     "B07GKY6N3Q",
+     "B083WLVZB1"
+    ],
+    "without_time": [
+     "B07QVXT98X",
+     "B07VFH641Z",
+     "B085TCLTH1",
+     "B07ZF8X26C",
+     "B07XQZ4TF3"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-22",
+   "evidence": {
+    "B01MTLEKNA": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 2,
+     "reviews": 1
+    },
+    "B0714J2X7T": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 12
+    },
+    "B07VFH641Z": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 6
+    },
+    "B07VL7GNL4": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 10,
+     "reviews": 5
+    },
+    "B08127CGGM": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 19
+    },
+    "B0832SN86Z": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 7
+    },
+    "B0836VV4J5": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 2,
+     "reviews": 1
+    },
+    "B085X8MZXG": {
+     "days_to_record": 4,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 6
+    },
+    "B0881K1K7Q": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 3
+    }
+   },
+   "queues": {
+    "activity": [
+     "B086BDYJDX",
+     "B087N632XG",
+     "B07ZZ4Z88L",
+     "B087QMK4SR",
+     "B083Y4XHPY"
+    ],
+    "boosted": [
+     "B083BDDY85",
+     "B07DJ6BG3T",
+     "B07Z3KBWRW",
+     "B082D7FK4L",
+     "B083GNJ6R1"
+    ],
+    "paths": [
+     "B0881K1K7Q",
+     "B0836VV4J5",
+     "B07VL7GNL4",
+     "B0714J2X7T",
+     "B0832SN86Z"
+    ],
+    "pointwise": [
+     "B01MTLEKNA",
+     "B0836VV4J5",
+     "B086BDYJDX",
+     "B085X8MZXG",
+     "B000WHYB1A"
+    ],
+    "summaries": [
+     "B0881K1K7Q",
+     "B085X8MZXG",
+     "B0833ZCKPQ",
+     "B0851XGQ9F",
+     "B07DJ6BG3T"
+    ],
+    "tgat": [
+     "B07GQF718S",
+     "B082Q1XVZR",
+     "B01MTLEKNA",
+     "B0711576G9",
+     "B07KFKCJ5C"
+    ],
+    "tree_cycle": [
+     "B01MTLEKNA",
+     "B08127CGGM",
+     "B0836VV4J5",
+     "B085X8MZXG",
+     "B07VFH641Z"
+    ],
+    "without_degree": [
+     "B0836VV4J5",
+     "B07WFS7MJG",
+     "B0881K1K7Q",
+     "B07ZR9S9X6",
+     "B07PS9JDNX"
+    ],
+    "without_time": [
+     "B0881K1K7Q",
+     "B07TS5RYML",
+     "B07V7CRTTR",
+     "B0851XGQ9F",
+     "B082D7FK4L"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-23",
+   "evidence": {
+    "B07DJ6BG3T": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 6
+    },
+    "B07RS2NV9J": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 15
+    },
+    "B07VRLMVY2": {
+     "days_to_record": 7,
+     "highest_shared_count": 1,
+     "paths_used": 4,
+     "reviews": 8
+    },
+    "B082CZZ1TM": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 12,
+     "reviews": 8
+    },
+    "B083DFWPBY": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 7,
+     "reviews": 4
+    },
+    "B083XYXFV6": {
+     "days_to_record": 5,
+     "highest_shared_count": 1,
+     "paths_used": 8,
+     "reviews": 2
+    },
+    "B083Y4XHPY": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 5
+    },
+    "B086BWLX7W": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 3,
+     "reviews": 5
+    },
+    "B086WXBHM5": {
+     "days_to_record": null,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 9
+    }
+   },
+   "queues": {
+    "activity": [
+     "B07VRLMVY2",
+     "B086BWLX7W",
+     "B07Z8ZWQYV",
+     "B08127CGGM",
+     "B0868PYN2Q"
+    ],
+    "boosted": [
+     "B081NGYJQQ",
+     "B083DFWPBY",
+     "B07VW62TLT",
+     "B086BWLX7W",
+     "B0881K1K7Q"
+    ],
+    "paths": [
+     "B083XYXFV6",
+     "B083Y4XHPY",
+     "B07DJ6BG3T",
+     "B082CZZ1TM",
+     "B083DFWPBY"
+    ],
+    "pointwise": [
+     "B07SZLZC3G",
+     "B086WXBHM5",
+     "B083XYXFV6",
+     "B083DFWPBY",
+     "B07VW62TLT"
+    ],
+    "summaries": [
+     "B083XYXFV6",
+     "B0714J2X7T",
+     "B07VRLMVY2",
+     "B07XCBLMXR",
+     "B07VL7GNL4"
+    ],
+    "tgat": [
+     "B06XBZQ3HX",
+     "B07PHRJD6F",
+     "B06XXDFR5D",
+     "B07924DKXQ",
+     "B00OT6YUIY"
+    ],
+    "tree_cycle": [
+     "B083XYXFV6",
+     "B086WXBHM5",
+     "B07VRLMVY2",
+     "B086BWLX7W",
+     "B07RS2NV9J"
+    ],
+    "without_degree": [
+     "B082CZZ1TM",
+     "B07VRLMVY2",
+     "B07Z2VQSBR",
+     "B082SVF8SB",
+     "B086V3FMCL"
+    ],
+    "without_time": [
+     "B083Y4XHPY",
+     "B0868PYN2Q",
+     "B083XYXFV6",
+     "B07DJ6BG3T",
+     "B087BT3VGR"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-24",
+   "evidence": {
+    "B07R3CPJR9": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 4,
+     "reviews": 2
+    },
+    "B082CXYD36": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 1,
+     "reviews": 1
+    },
+    "B083LN47G5": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 10,
+     "reviews": 1
+    },
+    "B085L37PN4": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 7,
+     "reviews": 7
+    },
+    "B085ZYRGHR": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 1,
+     "reviews": 1
+    },
+    "B0868PYN2Q": {
+     "days_to_record": 6,
+     "highest_shared_count": 2,
+     "paths_used": 12,
+     "reviews": 17
+    },
+    "B086BWLX7W": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 9,
+     "reviews": 8
+    },
+    "B086MCNT4L": {
+     "days_to_record": 6,
+     "highest_shared_count": 1,
+     "paths_used": 11,
+     "reviews": 7
+    },
+    "B087JCH3WL": {
+     "days_to_record": null,
+     "highest_shared_count": 1,
+     "paths_used": 3,
+     "reviews": 5
+    }
+   },
+   "queues": {
+    "activity": [
+     "B087JCH3WL",
+     "B07VW62TLT",
+     "B081NGYJQQ",
+     "B07DJ6BG3T",
+     "B07TKLMJ2X"
+    ],
+    "boosted": [
+     "B084FDVBJB",
+     "B07XQZ4TF3",
+     "B087JCH3WL",
+     "B07ZVM9FBH",
+     "B085VD1G4T"
+    ],
+    "paths": [
+     "B083LN47G5",
+     "B086MCNT4L",
+     "B07R3CPJR9",
+     "B086BWLX7W",
+     "B085L37PN4"
+    ],
+    "pointwise": [
+     "B082CXYD36",
+     "B085ZYRGHR",
+     "B07WPBD5PQ",
+     "B07R3CPJR9",
+     "B085VD1G4T"
+    ],
+    "summaries": [
+     "B07R3CPJR9",
+     "B083Y4XHPY",
+     "B086MCNT4L",
+     "B07XQZ4TF3",
+     "B07SVT5NMQ"
+    ],
+    "tgat": [
+     "B07MD73G9G",
+     "B07XT7YFMS",
+     "B00ZAXMWIA",
+     "B07GJ88YVV",
+     "B071F4DZM8"
+    ],
+    "tree_cycle": [
+     "B07R3CPJR9",
+     "B082CXYD36",
+     "B087JCH3WL",
+     "B085ZYRGHR",
+     "B0868PYN2Q"
+    ],
+    "without_degree": [
+     "B086BWLX7W",
+     "B07RJT3TK1",
+     "B082CXYD36",
+     "B0829V8FYJ",
+     "B07R3CPJR9"
+    ],
+    "without_time": [
+     "B086MCNT4L",
+     "B083LN47G5",
+     "B07355RRNY",
+     "B082DC526F",
+     "B081NGYJQQ"
+    ]
+   }
+  }
+ ],
+ "eligible_campaigns": 217,
+ "end": "2020-05-24",
+ "folds": [
+  {
+   "first": "2020-05-01",
+   "last": "2020-05-07",
+   "matured_through": "2020-04-30",
+   "train_end": "2020-04-23",
+   "training_rows": 122520
+  },
+  {
+   "first": "2020-05-08",
+   "last": "2020-05-14",
+   "matured_through": "2020-05-07",
+   "train_end": "2020-04-30",
+   "training_rows": 138483
+  },
+  {
+   "first": "2020-05-15",
+   "last": "2020-05-21",
+   "matured_through": "2020-05-14",
+   "train_end": "2020-05-07",
+   "training_rows": 154715
+  },
+  {
+   "first": "2020-05-22",
+   "last": "2020-05-24",
+   "matured_through": "2020-05-21",
+   "train_end": "2020-05-14",
+   "training_rows": 171141
+  }
+ ],
+ "low_history": {
+  "labeled_positive_days": 344,
+  "methods": {
+   "activity": {
+    "accuracy": 0.9822506578607915,
+    "f1": 0.0,
+    "fn": 344,
+    "fp": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tn": 19037,
+    "tp": 0
+   },
+   "boosted": {
+    "accuracy": 0.9822506578607915,
+    "f1": 0.0,
+    "fn": 344,
+    "fp": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tn": 19037,
+    "tp": 0
+   },
+   "no_alerts": {
+    "accuracy": 0.9822506578607915,
+    "f1": 0.0,
+    "fn": 344,
+    "fp": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tn": 19037,
+    "tp": 0
+   },
+   "paths": {
+    "accuracy": 0.9809607347402095,
+    "f1": 0.026385224274406333,
+    "fn": 339,
+    "fp": 30,
+    "precision": 0.14285714285714285,
+    "recall": 0.014534883720930232,
+    "tn": 19007,
+    "tp": 5
+   },
+   "pointwise": {
+    "accuracy": 0.9791032454465713,
+    "f1": 0.047058823529411764,
+    "fn": 334,
+    "fp": 71,
+    "precision": 0.12345679012345678,
+    "recall": 0.029069767441860465,
+    "tn": 18966,
+    "tp": 10
+   },
+   "summaries": {
+    "accuracy": 0.9812703162891492,
+    "f1": 0.032,
+    "fn": 338,
+    "fp": 25,
+    "precision": 0.1935483870967742,
+    "recall": 0.01744186046511628,
+    "tn": 19012,
+    "tp": 6
+   },
+   "tgat": {
+    "accuracy": 0.9766781899798772,
+    "f1": 0.013100436681222707,
+    "fn": 341,
+    "fp": 111,
+    "precision": 0.02631578947368421,
+    "recall": 0.00872093023255814,
+    "tn": 18926,
+    "tp": 3
+   },
+   "tree_cycle": {
+    "accuracy": 0.9811671224395027,
+    "f1": 0.021447721179624665,
+    "fn": 340,
+    "fp": 25,
+    "precision": 0.13793103448275862,
+    "recall": 0.011627906976744186,
+    "tn": 19012,
+    "tp": 4
+   },
+   "without_degree": {
+    "accuracy": 0.981063928589856,
+    "f1": 0.01078167115902965,
+    "fn": 342,
+    "fp": 25,
+    "precision": 0.07407407407407407,
+    "recall": 0.005813953488372093,
+    "tn": 19012,
+    "tp": 2
+   },
+   "without_time": {
+    "accuracy": 0.9817346886125586,
+    "f1": 0.027472527472527472,
+    "fn": 339,
+    "fp": 15,
+    "precision": 0.25,
+    "recall": 0.014534883720930232,
+    "tn": 19022,
+    "tp": 5
+   }
+  },
+  "product_days": 19381
+ },
+ "outcomes": {
+  "B01G4NMIZG": "2020-05-14",
+  "B01HCKQG7G": "2020-05-15",
+  "B06XBZQ3HX": "2020-05-11",
+  "B0714J2X7T": "2020-05-30",
+  "B074Y1TCJK": "2020-05-07",
+  "B075GGR33H": "2020-05-29",
+  "B07CPQ39R8": "2020-05-21",
+  "B07CR7Z7KG": "2020-05-07",
+  "B07DKDNMS3": "2020-05-02",
+  "B07DVL7F9M": "2020-05-19",
+  "B07F59HQRC": "2020-05-03",
+  "B07FCNYND8": "2020-05-02",
+  "B07FFSL9G2": "2020-05-06",
+  "B07FP8PG9N": "2020-05-03",
+  "B07G8WC2QF": "2020-05-20",
+  "B07GZ8HQZD": "2020-05-07",
+  "B07HHXDT1N": "2020-05-02",
+  "B07KBWN8L1": "2020-05-19",
+  "B07KC7D7S4": "2020-05-14",
+  "B07MGRDDR2": "2020-05-29",
+  "B07MGYP8TK": "2020-05-30",
+  "B07MPMRN8V": "2020-05-23",
+  "B07MSFS3P5": "2020-05-30",
+  "B07NL2YQSN": "2020-05-07",
+  "B07NQJQZND": "2020-05-15",
+  "B07NWCRBFQ": "2020-05-07",
+  "B07NY9H3GP": "2020-05-14",
+  "B07P396KTC": "2020-05-07",
+  "B07P994BB2": "2020-05-30",
+  "B07PDQSKM4": "2020-05-15",
+  "B07PFNC92M": "2020-05-08",
+  "B07PMKCTDG": "2020-05-07",
+  "B07PMW61SG": "2020-05-14",
+  "B07PXGL587": "2020-05-02",
+  "B07Q9L8DL4": "2020-05-07",
+  "B07QGVZXQF": "2020-05-09",
+  "B07QH46GXD": "2020-05-07",
+  "B07QK4ZPS6": "2020-05-08",
+  "B07QP6ZX55": "2020-05-13",
+  "B07QR5YKW4": "2020-05-29",
+  "B07QVXT98X": "2020-05-13",
+  "B07QZC83GS": "2020-05-16",
+  "B07QZPDRW8": "2020-05-07",
+  "B07R65Q9X7": "2020-05-02",
+  "B07RF8PQ1R": "2020-05-02",
+  "B07RJT3TK1": "2020-05-23",
+  "B07RL3SY2K": "2020-05-02",
+  "B07RLYF79G": "2020-05-13",
+  "B07RS2NV9J": "2020-05-13",
+  "B07RTWKQ7P": "2020-05-30",
+  "B07RWZ6GHP": "2020-05-08",
+  "B07RZ3VDBV": "2020-05-30",
+  "B07S7WCN2J": "2020-05-16",
+  "B07SBM5TZH": "2020-05-08",
+  "B07SL4NSS1": "2020-05-13",
+  "B07SLQ4DM5": "2020-05-06",
+  "B07SLR4SKQ": "2020-05-02",
+  "B07SV5MGDB": "2020-05-29",
+  "B07SVT5NMQ": "2020-05-21",
+  "B07SX6GSM7": "2020-05-12",
+  "B07SX8JJF5": "2020-05-16",
+  "B07T1Q5KRD": "2020-05-02",
+  "B07T326DPF": "2020-05-30",
+  "B07TC3JFJB": "2020-05-19",
+  "B07TD4NX6G": "2020-05-23",
+  "B07TF8N6GH": "2020-05-02",
+  "B07TLCBKJK": "2020-05-13",
+  "B07TS5RYML": "2020-05-18",
+  "B07TXF6CGB": "2020-05-23",
+  "B07TXNL5VH": "2020-05-16",
+  "B07TZ4FL9Z": "2020-05-02",
+  "B07V26RPFV": "2020-05-02",
+  "B07V2MLVQH": "2020-05-21",
+  "B07V6X7DW1": "2020-05-07",
+  "B07V7CRTTR": "2020-05-05",
+  "B07VC83MX1": "2020-05-02",
+  "B07VK5J944": "2020-05-07",
+  "B07VL1668Q": "2020-05-23",
+  "B07VQ7VT28": "2020-05-02",
+  "B07VR45Y4N": "2020-05-07",
+  "B07VRLMVY2": "2020-05-30",
+  "B07VVFWT1M": "2020-05-07",
+  "B07W4H5116": "2020-05-16",
+  "B07W8TQ2QL": "2020-05-23",
+  "B07WFS7MJG": "2020-05-13",
+  "B07WFXVPZC": "2020-05-26",
+  "B07WK85KSW": "2020-05-02",
+  "B07WKDQHVQ": "2020-05-12",
+  "B07WMQ39W1": "2020-05-07",
+  "B07WNFM8LS": "2020-05-07",
+  "B07WPX8TTC": "2020-05-21",
+  "B07WRVKCVV": "2020-05-02",
+  "B07WS4XS76": "2020-05-30",
+  "B07WT8HYNR": "2020-05-13",
+  "B07WTCS9VK": "2020-05-20",
+  "B07WYXMMMC": "2020-05-16",
+  "B07X9TNKQP": "2020-05-16",
+  "B07XCBLMXR": "2020-05-30",
+  "B07XCWRF4S": "2020-05-11",
+  "B07XCWST8Q": "2020-05-12",
+  "B07XD7M544": "2020-05-29",
+  "B07XDBLQJ2": "2020-05-23",
+  "B07XLMKXLM": "2020-05-29",
+  "B07XNVL96M": "2020-05-16",
+  "B07XP7G4X7": "2020-05-16",
+  "B07XXXRMKX": "2020-05-08",
+  "B07Y18V991": "2020-05-16",
+  "B07Y1VYMHH": "2020-05-30",
+  "B07YHB9T41": "2020-05-13",
+  "B07YHHVXZ3": "2020-05-07",
+  "B07YKSC5CQ": "2020-05-15",
+  "B07YWZ8TB9": "2020-05-02",
+  "B07YXRXX86": "2020-05-14",
+  "B07YY7ZDTG": "2020-05-21",
+  "B07Z3R9KLD": "2020-05-22",
+  "B07Z61L7QN": "2020-05-18",
+  "B07Z8WQ7DN": "2020-05-23",
+  "B07ZF4TYDD": "2020-05-23",
+  "B07ZFSBRSK": "2020-05-20",
+  "B07ZGBKCHJ": "2020-05-28",
+  "B07ZHN8YRZ": "2020-05-03",
+  "B07ZHZ3PVL": "2020-05-23",
+  "B07ZLNGJB9": "2020-05-16",
+  "B07ZLW1KGD": "2020-05-30",
+  "B07ZLW8ST3": "2020-05-30",
+  "B07ZPYS51Z": "2020-05-02",
+  "B07ZT8D5PN": "2020-05-23",
+  "B07ZVCSMQD": "2020-05-21",
+  "B07ZVM9FBH": "2020-05-13",
+  "B07ZWY6R4V": "2020-05-02",
+  "B08111WW8Z": "2020-05-30",
+  "B0811YRCHJ": "2020-05-02",
+  "B0811Z4DQS": "2020-05-07",
+  "B08127CGGM": "2020-05-16",
+  "B0815RBFHH": "2020-05-16",
+  "B0815TCBTV": "2020-05-16",
+  "B0817XB869": "2020-05-29",
+  "B0819JXL7X": "2020-05-30",
+  "B081CFP46Z": "2020-05-26",
+  "B081JQHGGQ": "2020-05-30",
+  "B081KWBMZ4": "2020-05-02",
+  "B081NG6661": "2020-05-16",
+  "B081SK57DP": "2020-05-13",
+  "B081T1TQYG": "2020-05-20",
+  "B081T898X9": "2020-05-16",
+  "B081YFLF22": "2020-05-30",
+  "B081YQYVS3": "2020-05-16",
+  "B081ZT3Q77": "2020-05-30",
+  "B0821DPRS7": "2020-05-30",
+  "B082227JPK": "2020-05-07",
+  "B0829V8FYJ": "2020-05-13",
+  "B082D7FK4L": "2020-05-13",
+  "B082DC526F": "2020-05-30",
+  "B082F4MFJP": "2020-05-07",
+  "B082F65KF8": "2020-05-16",
+  "B082GSZ14L": "2020-05-02",
+  "B082HTYTTX": "2020-05-20",
+  "B082KFWHS4": "2020-05-05",
+  "B082M1KR67": "2020-05-23",
+  "B082NRC1W6": "2020-05-04",
+  "B082SPYF1S": "2020-05-08",
+  "B082VT4BST": "2020-05-19",
+  "B082WBDLQR": "2020-05-02",
+  "B082WSQXDM": "2020-05-07",
+  "B082X185SF": "2020-05-13",
+  "B082X6L813": "2020-05-22",
+  "B082YX9523": "2020-05-30",
+  "B082Z8RX98": "2020-05-20",
+  "B0832Q1FSQ": "2020-05-16",
+  "B0832SN86Z": "2020-05-20",
+  "B0833379F6": "2020-05-02",
+  "B0834XC5CW": "2020-05-15",
+  "B08353DNT3": "2020-05-28",
+  "B0836CH7TG": "2020-05-08",
+  "B0836QVLD3": "2020-05-30",
+  "B0836VV4J5": "2020-05-15",
+  "B0837THTX1": "2020-05-20",
+  "B0838WY6VP": "2020-05-07",
+  "B0839B6FCL": "2020-05-10",
+  "B0839CMX9X": "2020-05-22",
+  "B0839DT54C": "2020-05-16",
+  "B0839DX9T4": "2020-05-15",
+  "B083BKJF5P": "2020-05-22",
+  "B083DFWPBY": "2020-05-07",
+  "B083FW3RWJ": "2020-05-20",
+  "B083GNJ6R1": "2020-05-08",
+  "B083HBCVKL": "2020-05-07",
+  "B083HY668N": "2020-05-08",
+  "B083JZ9PJL": "2020-05-02",
+  "B083K9Q6TT": "2020-05-14",
+  "B083LN47G5": "2020-05-20",
+  "B083LYCB4H": "2020-05-20",
+  "B083LZY5CB": "2020-05-30",
+  "B083M7HJTR": "2020-05-28",
+  "B083NJ1XS3": "2020-05-30",
+  "B083NPT362": "2020-05-07",
+  "B083NPW1LF": "2020-05-23",
+  "B083P6HPKT": "2020-05-27",
+  "B083PYLWKZ": "2020-05-22",
+  "B083Q83TJQ": "2020-05-19",
+  "B083SJBJ42": "2020-05-13",
+  "B083SQSLBJ": "2020-05-02",
+  "B083TLJH5L": "2020-05-16",
+  "B083V1BK2V": "2020-05-16",
+  "B083WLVZB1": "2020-05-14",
+  "B083XYXFV6": "2020-05-28",
+  "B083Y4XHPY": "2020-05-08",
+  "B084FDVBJB": "2020-05-30",
+  "B084P98MT9": "2020-05-15",
+  "B084SSWJ4Q": "2020-05-07",
+  "B084WSXBP9": "2020-05-16",
+  "B084X7F8R5": "2020-05-16",
+  "B0851XGQ9F": "2020-05-07",
+  "B0852XKR41": "2020-05-26",
+  "B08543PZ9X": "2020-05-16",
+  "B08546GWF4": "2020-05-30",
+  "B085473SY2": "2020-05-21",
+  "B0855KPPDC": "2020-05-20",
+  "B0856Y2JRR": "2020-05-12",
+  "B08571QG5L": "2020-05-17",
+  "B08572YYLX": "2020-05-07",
+  "B08592QLPB": "2020-05-22",
+  "B085CD2KBM": "2020-05-16",
+  "B085D7XSCC": "2020-05-07",
+  "B085DLTPQQ": "2020-05-30",
+  "B085F2D1W8": "2020-05-29",
+  "B085G943DR": "2020-05-13",
+  "B085HLN497": "2020-05-20",
+  "B085L6HT76": "2020-05-30",
+  "B085L85HNY": "2020-05-12",
+  "B085M6YP2F": "2020-05-21",
+  "B085NFHS9R": "2020-05-30",
+  "B085NG77D6": "2020-05-30",
+  "B085NGY4BG": "2020-05-30",
+  "B085PS1MHM": "2020-05-03",
+  "B085RJ5VXF": "2020-05-30",
+  "B085RTJ8VJ": "2020-05-13",
+  "B085RYJJV8": "2020-05-27",
+  "B085RZ62K8": "2020-05-22",
+  "B085S7S2N6": "2020-05-30",
+  "B085T5NH38": "2020-05-02",
+  "B085TCLTH1": "2020-05-28",
+  "B085TKWZR6": "2020-05-30",
+  "B085TL541Z": "2020-05-08",
+  "B085VD1G4T": "2020-05-19",
+  "B085WJ1KPR": "2020-05-15",
+  "B085WQKN1K": "2020-05-15",
+  "B085X8MZXG": "2020-05-26",
+  "B085Y64SMG": "2020-05-29",
+  "B085ZGJJKD": "2020-05-03",
+  "B085ZMGNNM": "2020-05-10",
+  "B085ZRJWLD": "2020-05-22",
+  "B085ZRLVFW": "2020-05-02",
+  "B085ZYRGHR": "2020-05-22",
+  "B0861JTTY1": "2020-05-20",
+  "B08661JXW6": "2020-05-30",
+  "B0868GLGTJ": "2020-05-22",
+  "B0868PYN2Q": "2020-05-30",
+  "B086BDYJDX": "2020-05-29",
+  "B086BWLX7W": "2020-05-22",
+  "B086CBLW4C": "2020-05-08",
+  "B086GRV53K": "2020-05-30",
+  "B086JRNTYJ": "2020-05-16",
+  "B086JY9ZQG": "2020-05-29",
+  "B086MCNT4L": "2020-05-30",
+  "B086VZT21K": "2020-05-30",
+  "B086W361ZK": "2020-05-22",
+  "B086WF4MXK": "2020-05-30",
+  "B086WXBHM5": "2020-05-15",
+  "B0871LB7VW": "2020-05-27",
+  "B0872YZ9LG": "2020-05-23",
+  "B0876BN2V6": "2020-05-30",
+  "B087BT3VGR": "2020-05-14",
+  "B087BZYG1L": "2020-05-14",
+  "B087C16GBG": "2020-05-16",
+  "B087JCH3WL": "2020-05-23",
+  "B087MY4N7M": "2020-05-15",
+  "B087N632XG": "2020-05-18",
+  "B087NS8YXM": "2020-05-23",
+  "B087QMK4SR": "2020-05-29",
+  "B087R7JN83": "2020-05-23",
+  "B087R9RYSP": "2020-05-15",
+  "B087WLQW36": "2020-05-16",
+  "B087WRBXNG": "2020-05-22",
+  "B087YB3M4R": "2020-05-30",
+  "B0881K1K7Q": "2020-05-18",
+  "B0887VNXNT": "2020-05-20",
+  "B08887VRV5": "2020-05-29",
+  "B088BPKQSP": "2020-05-23",
+  "B088CWH181": "2020-05-30",
+  "B088FTKVRS": "2020-05-16",
+  "B088K2Y7C7": "2020-05-30"
+ },
+ "results": {
+  "activity": {
+   "alerts": 120,
+   "campaigns": 292,
+   "captured": 11,
+   "median_lead": 3,
+   "missed": 281
+  },
+  "boosted": {
+   "alerts": 120,
+   "campaigns": 292,
+   "captured": 10,
+   "median_lead": 3.5,
+   "missed": 282
+  },
+  "paths": {
+   "alerts": 120,
+   "campaigns": 292,
+   "captured": 14,
+   "median_lead": 5.0,
+   "missed": 278
+  },
+  "pointwise": {
+   "alerts": 120,
+   "campaigns": 292,
+   "captured": 15,
+   "median_lead": 4,
+   "missed": 277
+  },
+  "summaries": {
+   "alerts": 120,
+   "campaigns": 292,
+   "captured": 16,
+   "median_lead": 5.5,
+   "missed": 276
+  },
+  "tgat": {
+   "alerts": 120,
+   "campaigns": 292,
+   "captured": 3,
+   "median_lead": 2,
+   "missed": 289
+  },
+  "tree_cycle": {
+   "alerts": 120,
+   "campaigns": 292,
+   "captured": 14,
+   "median_lead": 4.0,
+   "missed": 278
+  },
+  "without_degree": {
+   "alerts": 120,
+   "campaigns": 292,
+   "captured": 11,
+   "median_lead": 5,
+   "missed": 281
+  },
+  "without_time": {
+   "alerts": 120,
+   "campaigns": 292,
+   "captured": 12,
+   "median_lead": 5.5,
+   "missed": 280
+  }
+ },
+ "start": "2020-05-01",
+ "uncertainty": {
+  "block_length": 7,
+  "campaigns": 292,
+  "full_window_campaigns": 156,
+  "methods": {
+   "activity": {
+    "both": 7,
+    "difference_pp": -1.0273972602739727,
+    "full_window_hits": 7,
+    "interval_pp": [
+     -2.6060151198405364,
+     0.6289308176100629
+    ],
+    "method_only": 4,
+    "reference_only": 7
+   },
+   "boosted": {
+    "both": 4,
+    "difference_pp": -1.36986301369863,
+    "full_window_hits": 9,
+    "interval_pp": [
+     -3.658648262306799,
+     0.6474614037879982
+    ],
+    "method_only": 6,
+    "reference_only": 10
+   },
+   "paths": {
+    "both": 9,
+    "difference_pp": 0.0,
+    "full_window_hits": 11,
+    "interval_pp": [
+     -1.287622871383082,
+     1.2470045530793143
+    ],
+    "method_only": 5,
+    "reference_only": 5
+   },
+   "pointwise": {
+    "both": 8,
+    "difference_pp": 0.3424657534246575,
+    "full_window_hits": 12,
+    "interval_pp": [
+     -2.236421725239617,
+     3.4722222222222223
+    ],
+    "method_only": 7,
+    "reference_only": 6
+   },
+   "summaries": {
+    "both": 10,
+    "difference_pp": 0.684931506849315,
+    "full_window_hits": 8,
+    "interval_pp": [
+     -2.040990457616494,
+     2.981254895605433
+    ],
+    "method_only": 6,
+    "reference_only": 4
+   },
+   "tgat": {
+    "both": 0,
+    "difference_pp": -3.767123287671233,
+    "full_window_hits": 3,
+    "interval_pp": [
+     -7.213395250264913,
+     -0.7691570881226059
+    ],
+    "method_only": 3,
+    "reference_only": 14
+   },
+   "tree_cycle": {
+    "both": 14,
+    "difference_pp": 0.0,
+    "full_window_hits": 10,
+    "interval_pp": [
+     0.0,
+     0.0
+    ],
+    "method_only": 0,
+    "reference_only": 0
+   },
+   "without_degree": {
+    "both": 5,
+    "difference_pp": -1.0273972602739727,
+    "full_window_hits": 9,
+    "interval_pp": [
+     -3.167420814479638,
+     0.7491340711328881
+    ],
+    "method_only": 6,
+    "reference_only": 9
+   },
+   "without_time": {
+    "both": 8,
+    "difference_pp": -0.684931506849315,
+    "full_window_hits": 7,
+    "interval_pp": [
+     -3.162229304681846,
+     1.158329136590006
+    ],
+    "method_only": 4,
+    "reference_only": 6
+   }
+  },
+  "nonempty_replicates": 2000,
+  "recruitment_days": 30,
+  "reference": "tree_cycle",
+  "replicates": 2000,
+  "seed": 1409
+ }
+}

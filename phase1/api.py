@@ -76,3 +76,6 @@ app.include_router(forecast_router)
 # Make Phase 2 available from both the standalone and combined dashboard.
 from phase2.api import router as campaign_forecast_router
 app.include_router(campaign_forecast_router)
+
+from phase3.api import router as validation_router
+app.include_router(validation_router)
