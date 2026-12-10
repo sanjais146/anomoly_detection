@@ -2,3 +2,5 @@
 data/phase1/*.csv text eol=lf
 reports/phase2/daily-ranker.cbm -filter -diff -merge -text
 reports/phase3/*.pdf binary
+reports/phase3/*.joblib binary
+reports/phase3/*.npz binary

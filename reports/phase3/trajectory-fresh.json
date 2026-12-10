@@ -1,0 +1,281 @@
+{
+ "classification": {
+  "labeled_positive_days": 112,
+  "methods": {
+   "no_alerts": {
+    "accuracy": 0.9925018410658097,
+    "f1": 0.0,
+    "fn": 112,
+    "fp": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tn": 14825,
+    "tp": 0
+   },
+   "trajectory_fusion": {
+    "accuracy": 0.9907611970275155,
+    "f1": 0.028169014084507043,
+    "fn": 110,
+    "fp": 28,
+    "precision": 0.06666666666666667,
+    "recall": 0.017857142857142856,
+    "tn": 14797,
+    "tp": 2
+   },
+   "tree_cycle": {
+    "accuracy": 0.990895092722769,
+    "f1": 0.04225352112676056,
+    "fn": 109,
+    "fp": 27,
+    "precision": 0.1,
+    "recall": 0.026785714285714284,
+    "tn": 14798,
+    "tp": 3
+   }
+  },
+  "product_days": 14937
+ },
+ "days": [
+  {
+   "day": "2020-05-31",
+   "queues": {
+    "trajectory_fusion": [
+     "B087NS8YXM",
+     "B07SVT5NMQ",
+     "B085ZRJWLD",
+     "B0887VNXNT",
+     "B004KQ9WEK"
+    ],
+    "tree_cycle": [
+     "B086GRV53K",
+     "B087F2SB8J",
+     "B0836XG125",
+     "B087NS8YXM",
+     "B07J43CWC3"
+    ]
+   }
+  },
+  {
+   "day": "2020-06-01",
+   "queues": {
+    "trajectory_fusion": [
+     "B0872YZ9LG",
+     "B086JRNTYJ",
+     "B07G93MM6Y",
+     "B085L6HT76",
+     "B085TMKZGF"
+    ],
+    "tree_cycle": [
+     "B085QHDXX8",
+     "B07CPQ39R8",
+     "B085L6HT76",
+     "B086JRNTYJ",
+     "B0819JXL7X"
+    ]
+   }
+  },
+  {
+   "day": "2020-06-02",
+   "queues": {
+    "trajectory_fusion": [
+     "B087R9RYSP",
+     "B0868TS2SW",
+     "B0815TCBTV",
+     "B07WKDQHVQ",
+     "B085TCLTH1"
+    ],
+    "tree_cycle": [
+     "B087R9RYSP",
+     "B0868TS2SW",
+     "B087YB3M4R",
+     "B07ZF4KXK1",
+     "B07XXXRMKX"
+    ]
+   }
+  },
+  {
+   "day": "2020-06-03",
+   "queues": {
+    "trajectory_fusion": [
+     "B07JWVC6S6",
+     "B085F2D1W8",
+     "B08887VRV5",
+     "B087F2SB8J",
+     "B087YB3M4R"
+    ],
+    "tree_cycle": [
+     "B083TL8RPJ",
+     "B082F4MFJP",
+     "B0834JCG3T",
+     "B084FDVBJB",
+     "B08887VRV5"
+    ]
+   }
+  },
+  {
+   "day": "2020-06-04",
+   "queues": {
+    "trajectory_fusion": [
+     "B086J8XJXS",
+     "B07SPVFHTW",
+     "B07PHRJD6F",
+     "B083WLVZB1",
+     "B07Y3TR6QP"
+    ],
+    "tree_cycle": [
+     "B07PHRJD6F",
+     "B0829ZRC2H",
+     "B086S5KJB1",
+     "B07WKDQHVQ",
+     "B085TCLTH1"
+    ]
+   }
+  },
+  {
+   "day": "2020-06-05",
+   "queues": {
+    "trajectory_fusion": [
+     "B07GBR9M16",
+     "B087WRBXNG",
+     "B00HDT7F7M",
+     "B0868GLGTJ",
+     "B07ZVCSMQD"
+    ],
+    "tree_cycle": [
+     "B086J8XJXS",
+     "B07YW3NSW8",
+     "B07GBR9M16",
+     "B0868GLGTJ",
+     "B07VGDXW81"
+    ]
+   }
+  }
+ ],
+ "end": "2020-06-05",
+ "folds": [
+  {
+   "first": "2020-05-31",
+   "last": "2020-06-05",
+   "last_mature_label": "2020-05-30",
+   "train_end": "2020-05-23"
+  }
+ ],
+ "outcomes": {
+  "B01MTJK06C": "2020-06-01",
+  "B074N2TRRR": "2020-06-04",
+  "B07597XP2K": "2020-06-03",
+  "B0793PHVKN": "2020-06-10",
+  "B07F9K5QS3": "2020-06-02",
+  "B07HT3SLV2": "2020-06-01",
+  "B07KPJ3DQP": "2020-06-11",
+  "B07M5GZ6MK": "2020-06-09",
+  "B07PG6X3C4": "2020-06-01",
+  "B07PSB6FSN": "2020-06-10",
+  "B07T8JBLFV": "2020-06-01",
+  "B07TRVZZCS": "2020-06-03",
+  "B07VQFJ48Z": "2020-06-10",
+  "B07W8F3X8W": "2020-06-10",
+  "B07X1X3D5S": "2020-06-07",
+  "B07XG9BQP8": "2020-06-05",
+  "B07XX3R1ZF": "2020-06-03",
+  "B07Y1VRLMQ": "2020-06-09",
+  "B07Y5CR7QZ": "2020-06-12",
+  "B07Y7S7311": "2020-06-09",
+  "B07Z9X33MG": "2020-06-11",
+  "B07ZSK8CFQ": "2020-06-01",
+  "B082139G91": "2020-06-02",
+  "B0822DCSWF": "2020-06-10",
+  "B0829ZRC2H": "2020-06-10",
+  "B082PPNWZN": "2020-06-03",
+  "B082SS3KGR": "2020-06-12",
+  "B0834LML78": "2020-06-09",
+  "B08353LT1K": "2020-06-01",
+  "B083DQYPVK": "2020-06-01",
+  "B083DR7XFB": "2020-06-12",
+  "B083J89VQH": "2020-06-03",
+  "B084ZPMMB9": "2020-06-03",
+  "B0854JHF2Z": "2020-06-01",
+  "B0858XTDJ9": "2020-06-05",
+  "B08592TYRJ": "2020-06-10",
+  "B085FSYS9R": "2020-06-01",
+  "B085GB3QYF": "2020-06-11",
+  "B085TMKZGF": "2020-06-10",
+  "B085VTPQW6": "2020-06-03",
+  "B085WPHTHW": "2020-06-03",
+  "B085WZ3BKT": "2020-06-11",
+  "B085ZK2JBW": "2020-06-02",
+  "B0861BK98Y": "2020-06-01",
+  "B0866J3BC4": "2020-06-01",
+  "B0867XC94S": "2020-06-05",
+  "B0868TS2SW": "2020-06-01",
+  "B086BY6SVV": "2020-06-02",
+  "B086J8XJXS": "2020-06-05",
+  "B086S5KJB1": "2020-06-10",
+  "B08745GLNB": "2020-06-10",
+  "B0876XTHHM": "2020-06-10",
+  "B0878ZJDG9": "2020-06-11",
+  "B087DWCDCL": "2020-06-02",
+  "B087F2SB8J": "2020-06-06",
+  "B087G6QC7C": "2020-06-03",
+  "B08832G589": "2020-06-03",
+  "B088CXGV4Y": "2020-06-03",
+  "B088D6MMCN": "2020-06-03",
+  "B088KBT4LH": "2020-06-03",
+  "B088TCYV9F": "2020-06-05",
+  "B088TJZ4PS": "2020-06-03",
+  "B08935J6YY": "2020-06-07",
+  "B089GPP64P": "2020-06-11"
+ },
+ "results": {
+  "trajectory_fusion": {
+   "alerts": 30,
+   "campaigns": 64,
+   "captured": 2,
+   "median_lead": 2.0,
+   "missed": 62
+  },
+  "tree_cycle": {
+   "alerts": 30,
+   "campaigns": 64,
+   "captured": 3,
+   "median_lead": 6,
+   "missed": 61
+  }
+ },
+ "selected": "trajectory_fusion",
+ "start": "2020-05-31",
+ "uncertainty": {
+  "block_length": 7,
+  "campaigns": 64,
+  "full_window_campaigns": 0,
+  "methods": {
+   "trajectory_fusion": {
+    "both": 1,
+    "difference_pp": -1.5625,
+    "full_window_hits": 0,
+    "interval_pp": [
+     -7.142857142857143,
+     4.081632653061225
+    ],
+    "method_only": 1,
+    "reference_only": 2
+   },
+   "tree_cycle": {
+    "both": 3,
+    "difference_pp": 0.0,
+    "full_window_hits": 0,
+    "interval_pp": [
+     0.0,
+     0.0
+    ],
+    "method_only": 0,
+    "reference_only": 0
+   }
+  },
+  "nonempty_replicates": 2000,
+  "recruitment_days": 12,
+  "reference": "tree_cycle",
+  "replicates": 2000,
+  "seed": 1409
+ }
+}

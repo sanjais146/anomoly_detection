@@ -1,5 +1,7 @@
 # Forecasting Amazon review recruitment under a five-investigation budget
 
+The [first-campaign discovery report](FIRST-CAMPAIGN-RESULTS.md) describes the subsequent implementation, validation results, unsuccessful trajectory experiment and live endpoints. The original temporal path experiment follows below.
+
 ## Review conclusion
 
 The Phase 3 temporal path model tied the incumbent on the May holdout. Both captured 14 of 292 documented campaigns. Nine captures were common to both models and each caught five additional campaigns. Keep the Phase 2 nomination policy as the default. Use the Phase 3 dashboard to examine disagreement and evidence.

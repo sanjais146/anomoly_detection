@@ -58,14 +58,26 @@
 
             <div class="content-scroll">
 <script defer src="./assets/phase1/phase3.js"></script>
+<script defer src="./assets/phase1/trajectory.js"></script>
 <section class="tab-content" id="tab-phase3">
-<div class="investigation-head"><div><h2>Temporal coordination evidence</h2><p>Compare the Phase 2 investigation queue with a model that follows dated reviewer links between products.</p></div></div>
+<div class="investigation-head"><div><h2>First-campaign discovery</h2><p>Compare Phase 2 and Phase 3 at five investigations per day. Both queues enforce a seven-day cooldown.</p></div></div>
+<article class="card"><div class="card-body">
+<label>Comparison period <select id="trajectory-period">
+<optgroup label="First-campaign discovery"><option value="discovery/winter">December–January · retrospective validation</option><option value="discovery/may">May · exploratory comparison</option><option value="discovery/development">March–April · exploratory comparison</option></optgroup>
+<optgroup label="Trajectory experiment"><option value="trajectory/fresh">May 31 – June 5 · fresh comparison</option><option value="trajectory/may">May · model selection</option><option value="trajectory/development">March–April · model selection</option><option value="trajectory/historical">November · historical stress test</option></optgroup></select></label>
+<p id="trajectory-status" role="status"></p><div id="trajectory-metrics"></div>
+<label>Queue date <select id="trajectory-date"></select></label><label>Compare against Phase 2 <select id="trajectory-policy"></select></label><div id="trajectory-queues"></div>
+<button type="button" class="btn btn-outline" id="trajectory-reveal" disabled>Reveal following week</button>
+</div></article>
+<article class="card"><div class="card-header"><h3>Replay a trained model</h3></div><div class="card-body"><label>Saved decision <select id="trajectory-checkpoint"><option value="discovery/three_state">May 24 · three-state model</option><option value="discovery/registry_three_state">May 24 · three-state model with registry</option><option value="discovery/registry_phase2">May 24 · Phase 2 with registry</option><option value="trajectory/trajectory_fusion">June 5 · trajectory fusion</option></select></label><button type="button" class="btn btn-primary" id="trajectory-run">Run trained model</button><p id="trajectory-live" role="status"></p></div></article>
+<details><summary>Original Phase 3 temporal path experiment</summary>
 <article class="card"><div class="card-body"><label>Evaluation period <select id="p3-period"><option value="may">May temporal holdout</option><option value="development">March–April development</option></select></label>
 <label>Forecast date <select id="p3-day"></select></label><p id="p3-status" role="status"></p></div></article>
 <div class="pair"><article class="card"><div class="card-header"><h3>Phase 2 nominations</h3></div><div class="card-body"><ol id="p3-tree_cycle"></ol></div></article>
 <article class="card"><div class="card-header"><h3>Temporal path model</h3></div><div class="card-body"><ol id="p3-paths"></ol></div></article></div>
 <button type="button" class="btn btn-outline" id="p3-reveal" disabled>Reveal following week</button>
 <p class="note">Each path links two products through one reviewer. Counts describe the evidence available on the forecast date. Each model receives five slots per day.</p>
+</details>
 </section>
 <p id="error" role="alert"></p><section class="tab-content" id="tab-campaign-forecast">
 <div class="investigation-head"><div><h2>Campaign early warnings</h2><p>Compare five daily investigation slots from the two-branch model and the Phase 1 baselines.</p></div></div>

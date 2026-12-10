@@ -1,0 +1,1338 @@
+{
+ "classification": {
+  "labeled_positive_days": 1007,
+  "methods": {
+   "no_alerts": {
+    "accuracy": 0.9823050835544466,
+    "f1": 0.0,
+    "fn": 1007,
+    "fp": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tn": 55902,
+    "tp": 0
+   },
+   "registry_phase2": {
+    "accuracy": 0.981039905814546,
+    "f1": 0.04259094942324756,
+    "fn": 983,
+    "fp": 96,
+    "precision": 0.2,
+    "recall": 0.023833167825223437,
+    "tn": 55806,
+    "tp": 24
+   },
+   "registry_three_state": {
+    "accuracy": 0.9808993305101127,
+    "f1": 0.0354924578527063,
+    "fn": 987,
+    "fp": 100,
+    "precision": 0.16666666666666666,
+    "recall": 0.019860973187686197,
+    "tn": 55802,
+    "tp": 20
+   },
+   "three_state": {
+    "accuracy": 0.9806181799012459,
+    "f1": 0.02129547471162378,
+    "fn": 995,
+    "fp": 108,
+    "precision": 0.1,
+    "recall": 0.011916583912611719,
+    "tn": 55794,
+    "tp": 12
+   },
+   "tree_cycle": {
+    "accuracy": 0.9806884675534625,
+    "f1": 0.024844720496894408,
+    "fn": 993,
+    "fp": 106,
+    "precision": 0.11666666666666667,
+    "recall": 0.013902681231380337,
+    "tn": 55796,
+    "tp": 14
+   }
+  },
+  "product_days": 56909
+ },
+ "comparisons": {
+  "registry_phase2": {
+   "block_length": 7,
+   "campaigns": 292,
+   "full_window_campaigns": 156,
+   "methods": {
+    "registry_phase2": {
+     "both": 24,
+     "difference_pp": 0.0,
+     "full_window_hits": 18,
+     "interval_pp": [
+      0.0,
+      0.0
+     ],
+     "method_only": 0,
+     "reference_only": 0
+    },
+    "registry_three_state": {
+     "both": 19,
+     "difference_pp": -1.36986301369863,
+     "full_window_hits": 15,
+     "interval_pp": [
+      -3.3004043647608006,
+      0.44454409566517133
+     ],
+     "method_only": 1,
+     "reference_only": 5
+    },
+    "three_state": {
+     "both": 11,
+     "difference_pp": -4.109589041095891,
+     "full_window_hits": 9,
+     "interval_pp": [
+      -7.575868009541479,
+      -0.8264462809917356
+     ],
+     "method_only": 1,
+     "reference_only": 13
+    },
+    "tree_cycle": {
+     "both": 13,
+     "difference_pp": -3.4246575342465753,
+     "full_window_hits": 10,
+     "interval_pp": [
+      -6.164383561643835,
+      -0.9046743697479008
+     ],
+     "method_only": 1,
+     "reference_only": 11
+    }
+   },
+   "nonempty_replicates": 2000,
+   "recruitment_days": 30,
+   "reference": "registry_phase2",
+   "replicates": 2000,
+   "seed": 1409
+  },
+  "tree_cycle": {
+   "block_length": 7,
+   "campaigns": 292,
+   "full_window_campaigns": 156,
+   "methods": {
+    "registry_phase2": {
+     "both": 13,
+     "difference_pp": 3.4246575342465753,
+     "full_window_hits": 18,
+     "interval_pp": [
+      0.9046743697478992,
+      6.164383561643835
+     ],
+     "method_only": 11,
+     "reference_only": 1
+    },
+    "registry_three_state": {
+     "both": 13,
+     "difference_pp": 2.0547945205479454,
+     "full_window_hits": 15,
+     "interval_pp": [
+      0.746268656716418,
+      3.3333333333333335
+     ],
+     "method_only": 7,
+     "reference_only": 1
+    },
+    "three_state": {
+     "both": 9,
+     "difference_pp": -0.684931506849315,
+     "full_window_hits": 9,
+     "interval_pp": [
+      -2.6757454606030318,
+      0.9388969370860851
+     ],
+     "method_only": 3,
+     "reference_only": 5
+    },
+    "tree_cycle": {
+     "both": 14,
+     "difference_pp": 0.0,
+     "full_window_hits": 10,
+     "interval_pp": [
+      0.0,
+      0.0
+     ],
+     "method_only": 0,
+     "reference_only": 0
+    }
+   },
+   "nonempty_replicates": 2000,
+   "recruitment_days": 30,
+   "reference": "tree_cycle",
+   "replicates": 2000,
+   "seed": 1409
+  }
+ },
+ "days": [
+  {
+   "day": "2020-05-01",
+   "queues": {
+    "registry_phase2": [
+     "B082PPNWZN",
+     "B07XQ67WBS",
+     "B07M6R3CPB",
+     "B085FSYS9R",
+     "B07XP1MN29"
+    ],
+    "registry_three_state": [
+     "B085FSYS9R",
+     "B085CD2KBM",
+     "B07RLYF79G",
+     "B082PPNWZN",
+     "B082DC526F"
+    ],
+    "three_state": [
+     "B085FSYS9R",
+     "B086PHBYVX",
+     "B085CD2KBM",
+     "B085ZRJFQ8",
+     "B084V22XBD"
+    ],
+    "tree_cycle": [
+     "B086PHBYVX",
+     "B085ZRJFQ8",
+     "B085VVXHQD",
+     "B07HCKN29G",
+     "B086YM6F4X"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-02",
+   "queues": {
+    "registry_phase2": [
+     "B083Y4XHPY",
+     "B0867XC94S",
+     "B0855KPPDC",
+     "B07PMW61SG",
+     "B07TF8N6GH"
+    ],
+    "registry_three_state": [
+     "B083Y4XHPY",
+     "B085ZRLVFW",
+     "B07TP6SCWR",
+     "B07XQ67WBS",
+     "B07Y37Q3WK"
+    ],
+    "three_state": [
+     "B083Y4XHPY",
+     "B0834KGYGX",
+     "B086YM6F4X",
+     "B081C5VX35",
+     "B085VVXHQD"
+    ],
+    "tree_cycle": [
+     "B0834KGYGX",
+     "B07VJ5VX3S",
+     "B083Y4XHPY",
+     "B082G62FQ7",
+     "B07D278QQC"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-03",
+   "queues": {
+    "registry_phase2": [
+     "B083TMHQL5",
+     "B08127CGGM",
+     "B082Q1N3ZG",
+     "B07VC83MX1",
+     "B084M9W9GJ"
+    ],
+    "registry_three_state": [
+     "B083TMHQL5",
+     "B0869379NP",
+     "B015G0U4RM",
+     "B0867XC94S",
+     "B0861TKFDH"
+    ],
+    "three_state": [
+     "B0876ND3QQ",
+     "B07XP1MN29",
+     "B085ZRLVFW",
+     "B083TMHQL5",
+     "B0869379NP"
+    ],
+    "tree_cycle": [
+     "B07XP1MN29",
+     "B083TMHQL5",
+     "B0867XC94S",
+     "B08127CGGM",
+     "B082Q1N3ZG"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-04",
+   "queues": {
+    "registry_phase2": [
+     "B07Z9X33MG",
+     "B082HTYTTX",
+     "B082M1X1XT",
+     "B07SX8JJF5",
+     "B0851GJS2G"
+    ],
+    "registry_three_state": [
+     "B07Z9X33MG",
+     "B082HTYTTX",
+     "B082M1X1XT",
+     "B07RV6HBJZ",
+     "B082Q1N3ZG"
+    ],
+    "three_state": [
+     "B07Z9X33MG",
+     "B081175GPQ",
+     "B083Z9H1P4",
+     "B082HTYTTX",
+     "B085M5K6CZ"
+    ],
+    "tree_cycle": [
+     "B07Z9X33MG",
+     "B081175GPQ",
+     "B082HTYTTX",
+     "B082M1X1XT",
+     "B07ZT2ZN5R"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-05",
+   "queues": {
+    "registry_phase2": [
+     "B0869379NP",
+     "B07RL3SY2K",
+     "B07ZP1Z5LW",
+     "B07RLYF79G",
+     "B07T3D3TQR"
+    ],
+    "registry_three_state": [
+     "B07RL3SY2K",
+     "B085RB9WFW",
+     "B07ZP1Z5LW",
+     "B0851GJS2G",
+     "B086W361ZK"
+    ],
+    "three_state": [
+     "B07RL3SY2K",
+     "B085RB9WFW",
+     "B07ZP1Z5LW",
+     "B07WJ7S74Q",
+     "B07ZQD24KF"
+    ],
+    "tree_cycle": [
+     "B0869379NP",
+     "B07RL3SY2K",
+     "B07ZP1Z5LW",
+     "B07ZQD24KF",
+     "B084VGN1CQ"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-06",
+   "queues": {
+    "registry_phase2": [
+     "B0866J3BC4",
+     "B0836T33H6",
+     "B082SPXD5Z",
+     "B085RLJZTD",
+     "B085CD2KBM"
+    ],
+    "registry_three_state": [
+     "B085NFHS9R",
+     "B07JG5T22X",
+     "B0866J3BC4",
+     "B07PMW61SG",
+     "B085M6YP2F"
+    ],
+    "three_state": [
+     "B08341H284",
+     "B07ZH4PT1G",
+     "B085NFHS9R",
+     "B084VGN1CQ",
+     "B07RV1CB6L"
+    ],
+    "tree_cycle": [
+     "B07ZH4PT1G",
+     "B07RV1CB6L",
+     "B081H23N2T",
+     "B0866J3BC4",
+     "B07PMW61SG"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-07",
+   "queues": {
+    "registry_phase2": [
+     "B082KFWHS4",
+     "B07WK85KSW",
+     "B085PS1MHM",
+     "B082WBDLQR",
+     "B07PYTGL23"
+    ],
+    "registry_three_state": [
+     "B0861JTTY1",
+     "B07TMF6YDS",
+     "B082KFWHS4",
+     "B08543PZ9X",
+     "B07BTDMMNX"
+    ],
+    "three_state": [
+     "B0861JTTY1",
+     "B0867XC94S",
+     "B081H23N2T",
+     "B083FLFFL9",
+     "B081KVY1T7"
+    ],
+    "tree_cycle": [
+     "B083FLFFL9",
+     "B082CZZ1TM",
+     "B0869MCRPS",
+     "B07P72V1BJ",
+     "B082X1R8RT"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-08",
+   "queues": {
+    "registry_phase2": [
+     "B085NFHS9R",
+     "B07YKSC5CQ",
+     "B07YXRXX86",
+     "B082DC526F",
+     "B082WSQXDM"
+    ],
+    "registry_three_state": [
+     "B07YKSC5CQ",
+     "B085D7XSCC",
+     "B08127CGGM",
+     "B085FSYS9R",
+     "B082WBDLQR"
+    ],
+    "three_state": [
+     "B082CZZ1TM",
+     "B085M6YP2F",
+     "B07YKSC5CQ",
+     "B0869MCRPS",
+     "B08543PZ9X"
+    ],
+    "tree_cycle": [
+     "B085NFHS9R",
+     "B07YKSC5CQ",
+     "B07ZPSXT5L",
+     "B082SPXD5Z",
+     "B07Q1L783P"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-09",
+   "queues": {
+    "registry_phase2": [
+     "B08592TYRJ",
+     "B081NG6661",
+     "B085RTJ8VJ",
+     "B0838WY6VP",
+     "B07F59HQRC"
+    ],
+    "registry_three_state": [
+     "B085ZRLVFW",
+     "B08592TYRJ",
+     "B085PS1MHM",
+     "B082DC526F",
+     "B07WT8HYNR"
+    ],
+    "three_state": [
+     "B085D7XSCC",
+     "B07Q1L783P",
+     "B07JLZ193V",
+     "B081GVKXLN",
+     "B08592TYRJ"
+    ],
+    "tree_cycle": [
+     "B07JLZ193V",
+     "B081GVKXLN",
+     "B08592TYRJ",
+     "B085PS1MHM",
+     "B07X42FKBZ"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-10",
+   "queues": {
+    "registry_phase2": [
+     "B083BKJF5P",
+     "B07TLCBKJK",
+     "B085ZGJJKD",
+     "B082YX9523",
+     "B08127CGGM"
+    ],
+    "registry_three_state": [
+     "B085ZGJJKD",
+     "B07TLCBKJK",
+     "B083BKJF5P",
+     "B07YXRXX86",
+     "B087N632XG"
+    ],
+    "three_state": [
+     "B085ZGJJKD",
+     "B07TLCBKJK",
+     "B083BKJF5P",
+     "B0861TKFDH",
+     "B07L4L5KQH"
+    ],
+    "tree_cycle": [
+     "B083BKJF5P",
+     "B07L4L5KQH",
+     "B07YXRXX86",
+     "B07XP1MN29",
+     "B0852YMHKP"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-11",
+   "queues": {
+    "registry_phase2": [
+     "B087N632XG",
+     "B07NY9H3GP",
+     "B085ZMGNNM",
+     "B07SL4NSS1",
+     "B07ZF4TYDD"
+    ],
+    "registry_three_state": [
+     "B085RJ5VXF",
+     "B085RTJ8VJ",
+     "B07W4H5116",
+     "B07NY9H3GP",
+     "B085ZMGNNM"
+    ],
+    "three_state": [
+     "B07ZB8779X",
+     "B087N632XG",
+     "B086YM6F4X",
+     "B0838GQFNP",
+     "B085ZRLVFW"
+    ],
+    "tree_cycle": [
+     "B07ZB8779X",
+     "B087N632XG",
+     "B07TLCBKJK",
+     "B0838GQFNP",
+     "B085RTJ8VJ"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-12",
+   "queues": {
+    "registry_phase2": [
+     "B07WT8HYNR",
+     "B07W4H5116",
+     "B085D7XSCC",
+     "B07RJT3TK1",
+     "B07FNXJC8G"
+    ],
+    "registry_three_state": [
+     "B07SL4NSS1",
+     "B085VTPQW6",
+     "B0867XC94S",
+     "B0851CL9HM",
+     "B00004OCNQ"
+    ],
+    "three_state": [
+     "B07SL4NSS1",
+     "B085DK5P5D",
+     "B081KWBMZ4",
+     "B07W4H5116",
+     "B07RF8PQ1R"
+    ],
+    "tree_cycle": [
+     "B07SL4NSS1",
+     "B085ZGJJKD",
+     "B081KWBMZ4",
+     "B07RF8PQ1R",
+     "B07NY9H3GP"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-13",
+   "queues": {
+    "registry_phase2": [
+     "B07PMW61SG",
+     "B081YQYVS3",
+     "B07ZGBKCHJ",
+     "B0866J3BC4",
+     "B085CD2KBM"
+    ],
+    "registry_three_state": [
+     "B07ZGBKCHJ",
+     "B082YX9523",
+     "B085M6YP2F",
+     "B07PMW61SG",
+     "B0868PYN2Q"
+    ],
+    "three_state": [
+     "B07ZGBKCHJ",
+     "B07NY9H3GP",
+     "B0852YMHKP",
+     "B07RZW8B2F",
+     "B082YX9523"
+    ],
+    "tree_cycle": [
+     "B07RZW8B2F",
+     "B082YX9523",
+     "B07PMW61SG",
+     "B07TJDS27J",
+     "B0863NBY2V"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-14",
+   "queues": {
+    "registry_phase2": [
+     "B07QVXT98X",
+     "B083NPT362",
+     "B082227JPK",
+     "B07SBM5TZH",
+     "B0854JHF2Z"
+    ],
+    "registry_three_state": [
+     "B07QVXT98X",
+     "B07Q9L8DL4",
+     "B085TL541Z",
+     "B081YQYVS3",
+     "B082227JPK"
+    ],
+    "three_state": [
+     "B07VFH641Z",
+     "B0821NG44W",
+     "B07QVXT98X",
+     "B07JB48B6K",
+     "B08341H284"
+    ],
+    "tree_cycle": [
+     "B07VFH641Z",
+     "B085D7XSCC",
+     "B07QVXT98X",
+     "B07JB48B6K",
+     "B07YWZ8TB9"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-15",
+   "queues": {
+    "registry_phase2": [
+     "B083WLVZB1",
+     "B07HT3SLV2",
+     "B085TL541Z",
+     "B0861BK98Y",
+     "B085NFHS9R"
+    ],
+    "registry_three_state": [
+     "B083WLVZB1",
+     "B087G6QC7C",
+     "B087BZYG1L",
+     "B084ZPMMB9",
+     "B083NPW1LF"
+    ],
+    "three_state": [
+     "B083WLVZB1",
+     "B07Y3TR6QP",
+     "B085TL541Z",
+     "B07PMW61SG",
+     "B087G6QC7C"
+    ],
+    "tree_cycle": [
+     "B07ZGBKCHJ",
+     "B083WLVZB1",
+     "B07V26RPFV",
+     "B083XBG1L9",
+     "B0833ZCKPQ"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-16",
+   "queues": {
+    "registry_phase2": [
+     "B07Y18V991",
+     "B085RTJ8VJ",
+     "B07WYXMMMC",
+     "B07PG6X3C4",
+     "B085X8MZXG"
+    ],
+    "registry_three_state": [
+     "B07WT8HYNR",
+     "B07Y18V991",
+     "B07V3VF4HF",
+     "B083GLQDNX",
+     "B087C16GBG"
+    ],
+    "three_state": [
+     "B07RWZ6GHP",
+     "B083Y4XHPY",
+     "B083XBG1L9",
+     "B07WT8HYNR",
+     "B07Y18V991"
+    ],
+    "tree_cycle": [
+     "B07RWZ6GHP",
+     "B07WT8HYNR",
+     "B07Y18V991",
+     "B083Y4XHPY",
+     "B07N1GBV55"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-17",
+   "queues": {
+    "registry_phase2": [
+     "B083V1BK2V",
+     "B07SVT5NMQ",
+     "B086MCNT4L",
+     "B082PPNWZN",
+     "B084FDVBJB"
+    ],
+    "registry_three_state": [
+     "B07SVT5NMQ",
+     "B087N632XG",
+     "B086MCNT4L",
+     "B083V1BK2V",
+     "B07WKDQHVQ"
+    ],
+    "three_state": [
+     "B07SVT5NMQ",
+     "B086MCNT4L",
+     "B07V3VF4HF",
+     "B087C16GBG",
+     "B083V1BK2V"
+    ],
+    "tree_cycle": [
+     "B083V1BK2V",
+     "B07SVT5NMQ",
+     "B074HX6VKV",
+     "B07V7CRTTR",
+     "B086MCNT4L"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-18",
+   "queues": {
+    "registry_phase2": [
+     "B087N632XG",
+     "B087BZYG1L",
+     "B087C16GBG",
+     "B085WJ1KPR",
+     "B07SX8JJF5"
+    ],
+    "registry_three_state": [
+     "B085WJ1KPR",
+     "B07PG6X3C4",
+     "B079K5BXFK",
+     "B08832G589",
+     "B0876BN2V6"
+    ],
+    "three_state": [
+     "B086V3FMCL",
+     "B085WJ1KPR",
+     "B087N632XG",
+     "B087BZYG1L",
+     "B07PG6X3C4"
+    ],
+    "tree_cycle": [
+     "B087N632XG",
+     "B087BZYG1L",
+     "B087C16GBG",
+     "B07PG6X3C4",
+     "B085VWWQV3"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-19",
+   "queues": {
+    "registry_phase2": [
+     "B07WFV59WD",
+     "B087BT3VGR",
+     "B08127CGGM",
+     "B087QMK4SR",
+     "B0832SN86Z"
+    ],
+    "registry_three_state": [
+     "B086JY9ZQG",
+     "B086BDYJDX",
+     "B087QMK4SR",
+     "B085WQKN1K",
+     "B07WFV59WD"
+    ],
+    "three_state": [
+     "B0839B6FCL",
+     "B086JY9ZQG",
+     "B07V7CRTTR",
+     "B07QK4ZPS6",
+     "B081V8788F"
+    ],
+    "tree_cycle": [
+     "B0839B6FCL",
+     "B07QK4ZPS6",
+     "B081V8788F",
+     "B07ZKS153H",
+     "B085WJ1KPR"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-20",
+   "queues": {
+    "registry_phase2": [
+     "B086BDYJDX",
+     "B01DNMRUIQ",
+     "B082D7FK4L",
+     "B081JQHGGQ",
+     "B083LZY5CB"
+    ],
+    "registry_three_state": [
+     "B01DNMRUIQ",
+     "B084FDVBJB",
+     "B081JQHGGQ",
+     "B086WXBHM5",
+     "B07XCVXJBL"
+    ],
+    "three_state": [
+     "B086BDYJDX",
+     "B01DNMRUIQ",
+     "B07QZPDRW8",
+     "B07WNFM8LS",
+     "B084FDVBJB"
+    ],
+    "tree_cycle": [
+     "B086BDYJDX",
+     "B01DNMRUIQ",
+     "B084FDVBJB",
+     "B0812GK8NB",
+     "B0851XGQ9F"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-21",
+   "queues": {
+    "registry_phase2": [
+     "B07ZF8X26C",
+     "B07ZT8D5PN",
+     "B07W4H5116",
+     "B085TCLTH1",
+     "B085Y64SMG"
+    ],
+    "registry_three_state": [
+     "B085TCLTH1",
+     "B07ZF8X26C",
+     "B07ZT8D5PN",
+     "B0881K1K7Q",
+     "B087MY4N7M"
+    ],
+    "three_state": [
+     "B07PMZV12M",
+     "B085TCLTH1",
+     "B07RLYF79G",
+     "B07SB59XYZ",
+     "B07XQZ4TF3"
+    ],
+    "tree_cycle": [
+     "B07PMZV12M",
+     "B07RLYF79G",
+     "B07XQZ4TF3",
+     "B07ZF8X26C",
+     "B07QVXT98X"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-22",
+   "queues": {
+    "registry_phase2": [
+     "B01MTLEKNA",
+     "B0836VV4J5",
+     "B086WXBHM5",
+     "B0881K1K7Q",
+     "B083LYCB4H"
+    ],
+    "registry_three_state": [
+     "B087JCH3WL",
+     "B085TMKZGF",
+     "B01MTLEKNA",
+     "B0836VV4J5",
+     "B0711576G9"
+    ],
+    "three_state": [
+     "B0881K1K7Q",
+     "B087JCH3WL",
+     "B085TMKZGF",
+     "B01MTLEKNA",
+     "B0836VV4J5"
+    ],
+    "tree_cycle": [
+     "B01MTLEKNA",
+     "B08127CGGM",
+     "B0836VV4J5",
+     "B085X8MZXG",
+     "B07VFH641Z"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-23",
+   "queues": {
+    "registry_phase2": [
+     "B083XYXFV6",
+     "B07VRLMVY2",
+     "B086BWLX7W",
+     "B07XCBLMXR",
+     "B0868PYN2Q"
+    ],
+    "registry_three_state": [
+     "B083XYXFV6",
+     "B087C16GBG",
+     "B07VRLMVY2",
+     "B086BWLX7W",
+     "B085VD1G4T"
+    ],
+    "three_state": [
+     "B083XYXFV6",
+     "B086WXBHM5",
+     "B08832G589",
+     "B07VRLMVY2",
+     "B07ZF8X26C"
+    ],
+    "tree_cycle": [
+     "B083XYXFV6",
+     "B086WXBHM5",
+     "B07VRLMVY2",
+     "B086BWLX7W",
+     "B07RS2NV9J"
+    ]
+   }
+  },
+  {
+   "day": "2020-05-24",
+   "queues": {
+    "registry_phase2": [
+     "B087JCH3WL",
+     "B085ZYRGHR",
+     "B07TKLMJ2X",
+     "B086MCNT4L",
+     "B07RJT3TK1"
+    ],
+    "registry_three_state": [
+     "B085ZYRGHR",
+     "B0868PYN2Q",
+     "B07ZVCSMQD",
+     "B07TKLMJ2X",
+     "B086MCNT4L"
+    ],
+    "three_state": [
+     "B07R3CPJR9",
+     "B087C16GBG",
+     "B085ZYRGHR",
+     "B082CXYD36",
+     "B085VD1G4T"
+    ],
+    "tree_cycle": [
+     "B07R3CPJR9",
+     "B082CXYD36",
+     "B087JCH3WL",
+     "B085ZYRGHR",
+     "B0868PYN2Q"
+    ]
+   }
+  }
+ ],
+ "end": "2020-05-24",
+ "folds": [
+  {
+   "class_counts": [
+    89343,
+    2468,
+    30709
+   ],
+   "first": "2020-05-01",
+   "last": "2020-05-07",
+   "trained_through": "2020-04-23",
+   "training_matured_through": "2020-04-30"
+  },
+  {
+   "class_counts": [
+    98985,
+    3005,
+    36493
+   ],
+   "first": "2020-05-08",
+   "last": "2020-05-14",
+   "trained_through": "2020-04-30",
+   "training_matured_through": "2020-05-07"
+  },
+  {
+   "class_counts": [
+    108536,
+    3268,
+    42911
+   ],
+   "first": "2020-05-15",
+   "last": "2020-05-21",
+   "trained_through": "2020-05-07",
+   "training_matured_through": "2020-05-14"
+  },
+  {
+   "class_counts": [
+    117918,
+    3605,
+    49618
+   ],
+   "first": "2020-05-22",
+   "last": "2020-05-24",
+   "trained_through": "2020-05-14",
+   "training_matured_through": "2020-05-21"
+  }
+ ],
+ "outcomes": {
+  "B01G4NMIZG": "2020-05-14",
+  "B01HCKQG7G": "2020-05-15",
+  "B06XBZQ3HX": "2020-05-11",
+  "B0714J2X7T": "2020-05-30",
+  "B074Y1TCJK": "2020-05-07",
+  "B075GGR33H": "2020-05-29",
+  "B07CPQ39R8": "2020-05-21",
+  "B07CR7Z7KG": "2020-05-07",
+  "B07DKDNMS3": "2020-05-02",
+  "B07DVL7F9M": "2020-05-19",
+  "B07F59HQRC": "2020-05-03",
+  "B07FCNYND8": "2020-05-02",
+  "B07FFSL9G2": "2020-05-06",
+  "B07FP8PG9N": "2020-05-03",
+  "B07G8WC2QF": "2020-05-20",
+  "B07GZ8HQZD": "2020-05-07",
+  "B07HHXDT1N": "2020-05-02",
+  "B07KBWN8L1": "2020-05-19",
+  "B07KC7D7S4": "2020-05-14",
+  "B07MGRDDR2": "2020-05-29",
+  "B07MGYP8TK": "2020-05-30",
+  "B07MPMRN8V": "2020-05-23",
+  "B07MSFS3P5": "2020-05-30",
+  "B07NL2YQSN": "2020-05-07",
+  "B07NQJQZND": "2020-05-15",
+  "B07NWCRBFQ": "2020-05-07",
+  "B07NY9H3GP": "2020-05-14",
+  "B07P396KTC": "2020-05-07",
+  "B07P994BB2": "2020-05-30",
+  "B07PDQSKM4": "2020-05-15",
+  "B07PFNC92M": "2020-05-08",
+  "B07PMKCTDG": "2020-05-07",
+  "B07PMW61SG": "2020-05-14",
+  "B07PXGL587": "2020-05-02",
+  "B07Q9L8DL4": "2020-05-07",
+  "B07QGVZXQF": "2020-05-09",
+  "B07QH46GXD": "2020-05-07",
+  "B07QK4ZPS6": "2020-05-08",
+  "B07QP6ZX55": "2020-05-13",
+  "B07QR5YKW4": "2020-05-29",
+  "B07QVXT98X": "2020-05-13",
+  "B07QZC83GS": "2020-05-16",
+  "B07QZPDRW8": "2020-05-07",
+  "B07R65Q9X7": "2020-05-02",
+  "B07RF8PQ1R": "2020-05-02",
+  "B07RJT3TK1": "2020-05-23",
+  "B07RL3SY2K": "2020-05-02",
+  "B07RLYF79G": "2020-05-13",
+  "B07RS2NV9J": "2020-05-13",
+  "B07RTWKQ7P": "2020-05-30",
+  "B07RWZ6GHP": "2020-05-08",
+  "B07RZ3VDBV": "2020-05-30",
+  "B07S7WCN2J": "2020-05-16",
+  "B07SBM5TZH": "2020-05-08",
+  "B07SL4NSS1": "2020-05-13",
+  "B07SLQ4DM5": "2020-05-06",
+  "B07SLR4SKQ": "2020-05-02",
+  "B07SV5MGDB": "2020-05-29",
+  "B07SVT5NMQ": "2020-05-21",
+  "B07SX6GSM7": "2020-05-12",
+  "B07SX8JJF5": "2020-05-16",
+  "B07T1Q5KRD": "2020-05-02",
+  "B07T326DPF": "2020-05-30",
+  "B07TC3JFJB": "2020-05-19",
+  "B07TD4NX6G": "2020-05-23",
+  "B07TF8N6GH": "2020-05-02",
+  "B07TLCBKJK": "2020-05-13",
+  "B07TS5RYML": "2020-05-18",
+  "B07TXF6CGB": "2020-05-23",
+  "B07TXNL5VH": "2020-05-16",
+  "B07TZ4FL9Z": "2020-05-02",
+  "B07V26RPFV": "2020-05-02",
+  "B07V2MLVQH": "2020-05-21",
+  "B07V6X7DW1": "2020-05-07",
+  "B07V7CRTTR": "2020-05-05",
+  "B07VC83MX1": "2020-05-02",
+  "B07VK5J944": "2020-05-07",
+  "B07VL1668Q": "2020-05-23",
+  "B07VQ7VT28": "2020-05-02",
+  "B07VR45Y4N": "2020-05-07",
+  "B07VRLMVY2": "2020-05-30",
+  "B07VVFWT1M": "2020-05-07",
+  "B07W4H5116": "2020-05-16",
+  "B07W8TQ2QL": "2020-05-23",
+  "B07WFS7MJG": "2020-05-13",
+  "B07WFXVPZC": "2020-05-26",
+  "B07WK85KSW": "2020-05-02",
+  "B07WKDQHVQ": "2020-05-12",
+  "B07WMQ39W1": "2020-05-07",
+  "B07WNFM8LS": "2020-05-07",
+  "B07WPX8TTC": "2020-05-21",
+  "B07WRVKCVV": "2020-05-02",
+  "B07WS4XS76": "2020-05-30",
+  "B07WT8HYNR": "2020-05-13",
+  "B07WTCS9VK": "2020-05-20",
+  "B07WYXMMMC": "2020-05-16",
+  "B07X9TNKQP": "2020-05-16",
+  "B07XCBLMXR": "2020-05-30",
+  "B07XCWRF4S": "2020-05-11",
+  "B07XCWST8Q": "2020-05-12",
+  "B07XD7M544": "2020-05-29",
+  "B07XDBLQJ2": "2020-05-23",
+  "B07XLMKXLM": "2020-05-29",
+  "B07XNVL96M": "2020-05-16",
+  "B07XP7G4X7": "2020-05-16",
+  "B07XXXRMKX": "2020-05-08",
+  "B07Y18V991": "2020-05-16",
+  "B07Y1VYMHH": "2020-05-30",
+  "B07YHB9T41": "2020-05-13",
+  "B07YHHVXZ3": "2020-05-07",
+  "B07YKSC5CQ": "2020-05-15",
+  "B07YWZ8TB9": "2020-05-02",
+  "B07YXRXX86": "2020-05-14",
+  "B07YY7ZDTG": "2020-05-21",
+  "B07Z3R9KLD": "2020-05-22",
+  "B07Z61L7QN": "2020-05-18",
+  "B07Z8WQ7DN": "2020-05-23",
+  "B07ZF4TYDD": "2020-05-23",
+  "B07ZFSBRSK": "2020-05-20",
+  "B07ZGBKCHJ": "2020-05-28",
+  "B07ZHN8YRZ": "2020-05-03",
+  "B07ZHZ3PVL": "2020-05-23",
+  "B07ZLNGJB9": "2020-05-16",
+  "B07ZLW1KGD": "2020-05-30",
+  "B07ZLW8ST3": "2020-05-30",
+  "B07ZPYS51Z": "2020-05-02",
+  "B07ZT8D5PN": "2020-05-23",
+  "B07ZVCSMQD": "2020-05-21",
+  "B07ZVM9FBH": "2020-05-13",
+  "B07ZWY6R4V": "2020-05-02",
+  "B08111WW8Z": "2020-05-30",
+  "B0811YRCHJ": "2020-05-02",
+  "B0811Z4DQS": "2020-05-07",
+  "B08127CGGM": "2020-05-16",
+  "B0815RBFHH": "2020-05-16",
+  "B0815TCBTV": "2020-05-16",
+  "B0817XB869": "2020-05-29",
+  "B0819JXL7X": "2020-05-30",
+  "B081CFP46Z": "2020-05-26",
+  "B081JQHGGQ": "2020-05-30",
+  "B081KWBMZ4": "2020-05-02",
+  "B081NG6661": "2020-05-16",
+  "B081SK57DP": "2020-05-13",
+  "B081T1TQYG": "2020-05-20",
+  "B081T898X9": "2020-05-16",
+  "B081YFLF22": "2020-05-30",
+  "B081YQYVS3": "2020-05-16",
+  "B081ZT3Q77": "2020-05-30",
+  "B0821DPRS7": "2020-05-30",
+  "B082227JPK": "2020-05-07",
+  "B0829V8FYJ": "2020-05-13",
+  "B082D7FK4L": "2020-05-13",
+  "B082DC526F": "2020-05-30",
+  "B082F4MFJP": "2020-05-07",
+  "B082F65KF8": "2020-05-16",
+  "B082GSZ14L": "2020-05-02",
+  "B082HTYTTX": "2020-05-20",
+  "B082KFWHS4": "2020-05-05",
+  "B082M1KR67": "2020-05-23",
+  "B082NRC1W6": "2020-05-04",
+  "B082SPYF1S": "2020-05-08",
+  "B082VT4BST": "2020-05-19",
+  "B082WBDLQR": "2020-05-02",
+  "B082WSQXDM": "2020-05-07",
+  "B082X185SF": "2020-05-13",
+  "B082X6L813": "2020-05-22",
+  "B082YX9523": "2020-05-30",
+  "B082Z8RX98": "2020-05-20",
+  "B0832Q1FSQ": "2020-05-16",
+  "B0832SN86Z": "2020-05-20",
+  "B0833379F6": "2020-05-02",
+  "B0834XC5CW": "2020-05-15",
+  "B08353DNT3": "2020-05-28",
+  "B0836CH7TG": "2020-05-08",
+  "B0836QVLD3": "2020-05-30",
+  "B0836VV4J5": "2020-05-15",
+  "B0837THTX1": "2020-05-20",
+  "B0838WY6VP": "2020-05-07",
+  "B0839B6FCL": "2020-05-10",
+  "B0839CMX9X": "2020-05-22",
+  "B0839DT54C": "2020-05-16",
+  "B0839DX9T4": "2020-05-15",
+  "B083BKJF5P": "2020-05-22",
+  "B083DFWPBY": "2020-05-07",
+  "B083FW3RWJ": "2020-05-20",
+  "B083GNJ6R1": "2020-05-08",
+  "B083HBCVKL": "2020-05-07",
+  "B083HY668N": "2020-05-08",
+  "B083JZ9PJL": "2020-05-02",
+  "B083K9Q6TT": "2020-05-14",
+  "B083LN47G5": "2020-05-20",
+  "B083LYCB4H": "2020-05-20",
+  "B083LZY5CB": "2020-05-30",
+  "B083M7HJTR": "2020-05-28",
+  "B083NJ1XS3": "2020-05-30",
+  "B083NPT362": "2020-05-07",
+  "B083NPW1LF": "2020-05-23",
+  "B083P6HPKT": "2020-05-27",
+  "B083PYLWKZ": "2020-05-22",
+  "B083Q83TJQ": "2020-05-19",
+  "B083SJBJ42": "2020-05-13",
+  "B083SQSLBJ": "2020-05-02",
+  "B083TLJH5L": "2020-05-16",
+  "B083V1BK2V": "2020-05-16",
+  "B083WLVZB1": "2020-05-14",
+  "B083XYXFV6": "2020-05-28",
+  "B083Y4XHPY": "2020-05-08",
+  "B084FDVBJB": "2020-05-30",
+  "B084P98MT9": "2020-05-15",
+  "B084SSWJ4Q": "2020-05-07",
+  "B084WSXBP9": "2020-05-16",
+  "B084X7F8R5": "2020-05-16",
+  "B0851XGQ9F": "2020-05-07",
+  "B0852XKR41": "2020-05-26",
+  "B08543PZ9X": "2020-05-16",
+  "B08546GWF4": "2020-05-30",
+  "B085473SY2": "2020-05-21",
+  "B0855KPPDC": "2020-05-20",
+  "B0856Y2JRR": "2020-05-12",
+  "B08571QG5L": "2020-05-17",
+  "B08572YYLX": "2020-05-07",
+  "B08592QLPB": "2020-05-22",
+  "B085CD2KBM": "2020-05-16",
+  "B085D7XSCC": "2020-05-07",
+  "B085DLTPQQ": "2020-05-30",
+  "B085F2D1W8": "2020-05-29",
+  "B085G943DR": "2020-05-13",
+  "B085HLN497": "2020-05-20",
+  "B085L6HT76": "2020-05-30",
+  "B085L85HNY": "2020-05-12",
+  "B085M6YP2F": "2020-05-21",
+  "B085NFHS9R": "2020-05-30",
+  "B085NG77D6": "2020-05-30",
+  "B085NGY4BG": "2020-05-30",
+  "B085PS1MHM": "2020-05-03",
+  "B085RJ5VXF": "2020-05-30",
+  "B085RTJ8VJ": "2020-05-13",
+  "B085RYJJV8": "2020-05-27",
+  "B085RZ62K8": "2020-05-22",
+  "B085S7S2N6": "2020-05-30",
+  "B085T5NH38": "2020-05-02",
+  "B085TCLTH1": "2020-05-28",
+  "B085TKWZR6": "2020-05-30",
+  "B085TL541Z": "2020-05-08",
+  "B085VD1G4T": "2020-05-19",
+  "B085WJ1KPR": "2020-05-15",
+  "B085WQKN1K": "2020-05-15",
+  "B085X8MZXG": "2020-05-26",
+  "B085Y64SMG": "2020-05-29",
+  "B085ZGJJKD": "2020-05-03",
+  "B085ZMGNNM": "2020-05-10",
+  "B085ZRJWLD": "2020-05-22",
+  "B085ZRLVFW": "2020-05-02",
+  "B085ZYRGHR": "2020-05-22",
+  "B0861JTTY1": "2020-05-20",
+  "B08661JXW6": "2020-05-30",
+  "B0868GLGTJ": "2020-05-22",
+  "B0868PYN2Q": "2020-05-30",
+  "B086BDYJDX": "2020-05-29",
+  "B086BWLX7W": "2020-05-22",
+  "B086CBLW4C": "2020-05-08",
+  "B086GRV53K": "2020-05-30",
+  "B086JRNTYJ": "2020-05-16",
+  "B086JY9ZQG": "2020-05-29",
+  "B086MCNT4L": "2020-05-30",
+  "B086VZT21K": "2020-05-30",
+  "B086W361ZK": "2020-05-22",
+  "B086WF4MXK": "2020-05-30",
+  "B086WXBHM5": "2020-05-15",
+  "B0871LB7VW": "2020-05-27",
+  "B0872YZ9LG": "2020-05-23",
+  "B0876BN2V6": "2020-05-30",
+  "B087BT3VGR": "2020-05-14",
+  "B087BZYG1L": "2020-05-14",
+  "B087C16GBG": "2020-05-16",
+  "B087JCH3WL": "2020-05-23",
+  "B087MY4N7M": "2020-05-15",
+  "B087N632XG": "2020-05-18",
+  "B087NS8YXM": "2020-05-23",
+  "B087QMK4SR": "2020-05-29",
+  "B087R7JN83": "2020-05-23",
+  "B087R9RYSP": "2020-05-15",
+  "B087WLQW36": "2020-05-16",
+  "B087WRBXNG": "2020-05-22",
+  "B087YB3M4R": "2020-05-30",
+  "B0881K1K7Q": "2020-05-18",
+  "B0887VNXNT": "2020-05-20",
+  "B08887VRV5": "2020-05-29",
+  "B088BPKQSP": "2020-05-23",
+  "B088CWH181": "2020-05-30",
+  "B088FTKVRS": "2020-05-16",
+  "B088K2Y7C7": "2020-05-30"
+ },
+ "results": {
+  "registry_phase2": {
+   "alerts": 120,
+   "campaigns": 292,
+   "captured": 24,
+   "median_lead": 4.5,
+   "missed": 268
+  },
+  "registry_three_state": {
+   "alerts": 120,
+   "campaigns": 292,
+   "captured": 20,
+   "median_lead": 4.0,
+   "missed": 272
+  },
+  "three_state": {
+   "alerts": 120,
+   "campaigns": 292,
+   "captured": 12,
+   "median_lead": 4.5,
+   "missed": 280
+  },
+  "tree_cycle": {
+   "alerts": 120,
+   "campaigns": 292,
+   "captured": 14,
+   "median_lead": 4.0,
+   "missed": 278
+  }
+ },
+ "start": "2020-05-01"
+}

@@ -1,4 +1,6 @@
-# E-commerce anomaly detection · Phase 1
+# E-commerce anomaly detection · Phase 3
+
+Run `start-phase3.cmd` and open [Phase 3 campaign discovery](http://127.0.0.1:8003/phase1/#phase3). Compare investigation queues at five alerts per day, reveal subsequent recruitment records, and run the saved model. The [fixed-budget experimental report](reports/phase3/FIRST-CAMPAIGN-RESULTS.md) explains the winter result, the May comparison, and the optional case registry.
 
 Run **start-phase2.cmd** on Windows and open http://127.0.0.1:8002/phase2/ to score a JSON batch with the saved two-branch network. The page links to the historical evaluation and Phase 1 dashboard.
 

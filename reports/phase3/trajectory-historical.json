@@ -1,0 +1,841 @@
+{
+ "classification": {
+  "labeled_positive_days": 653,
+  "methods": {
+   "no_alerts": {
+    "accuracy": 0.9873755437409376,
+    "f1": 0.0,
+    "fn": 653,
+    "fp": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tn": 51072,
+    "tp": 0
+   },
+   "trajectory_fusion": {
+    "accuracy": 0.9847849202513291,
+    "f1": 0.019925280199252802,
+    "fn": 645,
+    "fp": 142,
+    "precision": 0.05333333333333334,
+    "recall": 0.01225114854517611,
+    "tn": 50930,
+    "tp": 8
+   },
+   "tree_cycle": {
+    "accuracy": 0.9848235862735621,
+    "f1": 0.0224159402241594,
+    "fn": 644,
+    "fp": 141,
+    "precision": 0.06,
+    "recall": 0.013782542113323124,
+    "tn": 50931,
+    "tp": 9
+   }
+  },
+  "product_days": 51725
+ },
+ "days": [
+  {
+   "day": "2019-11-01",
+   "queues": {
+    "trajectory_fusion": [
+     "B07XP1MN29",
+     "B07WFV59WD",
+     "B07YG6MDZ9",
+     "B07XKJ3L59",
+     "B07X87P5JR"
+    ],
+    "tree_cycle": [
+     "B07VFH641Z",
+     "B07SX8JJF5",
+     "B07PQQNKF3",
+     "B07PS9JDNX",
+     "B07X87P5JR"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-02",
+   "queues": {
+    "trajectory_fusion": [
+     "B07W11GTYF",
+     "B07XCZCZPY",
+     "B0013MX6DW",
+     "B07XDQX7P3",
+     "B07M65T2X3"
+    ],
+    "tree_cycle": [
+     "B078GPS6KV",
+     "B07VL1668Q",
+     "B07WC4PQJ5",
+     "B07WFV59WD",
+     "B07C4PYP57"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-03",
+   "queues": {
+    "trajectory_fusion": [
+     "B07XCMGHWK",
+     "B07W8F3X8W",
+     "B07VML4KL6",
+     "B082SVF8SB",
+     "B07YCM8KXF"
+    ],
+    "tree_cycle": [
+     "B001P5Y08C",
+     "B07YTZ1F5K",
+     "B07KPKDYJF",
+     "B07RQYBYS8",
+     "B07WJY5P1V"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-04",
+   "queues": {
+    "trajectory_fusion": [
+     "B07WPX8TTC",
+     "B07R6W31BT",
+     "1099134587",
+     "B07T17ZNG7",
+     "B07PS9JDNX"
+    ],
+    "tree_cycle": [
+     "B07WK5DYDP",
+     "B07QPS3WY9",
+     "B07YG6MDZ9",
+     "B07VWRR7CW",
+     "B07VRNF72J"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-05",
+   "queues": {
+    "trajectory_fusion": [
+     "B07YFZ5W49",
+     "B07VRBB5YC",
+     "B07XK19GH1",
+     "B07SLR4SKQ",
+     "B07DJ6BG3T"
+    ],
+    "tree_cycle": [
+     "B07W4KP1WN",
+     "B07YFZ5W49",
+     "B07VRLMVY2",
+     "B06W2K1PSN",
+     "B07Y385TBJ"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-06",
+   "queues": {
+    "trajectory_fusion": [
+     "B07T7M8PW1",
+     "B07TBZZXDV",
+     "B07X42FKBZ",
+     "B07HDL2QCX",
+     "B07F11BQJF"
+    ],
+    "tree_cycle": [
+     "B01N30TE9C",
+     "B07WMXNRZ2",
+     "B07WRQZD3C",
+     "B07KSXV6LK",
+     "B07T7M8PW1"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-07",
+   "queues": {
+    "trajectory_fusion": [
+     "B07Y385TBJ",
+     "B07XCWST8Q",
+     "B07YZHPHLD",
+     "B07YTYCW17",
+     "B07WDWCTGW"
+    ],
+    "tree_cycle": [
+     "B07DVL7F9M",
+     "B07XXSV7XP",
+     "B01GJ1NEGK",
+     "B079DFR7MT",
+     "B07XCGTVYD"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-08",
+   "queues": {
+    "trajectory_fusion": [
+     "B07XP1MN29",
+     "B07WD9RG5D",
+     "B07X87P5JR",
+     "B07WFNDTRG",
+     "B07XYNKLSJ"
+    ],
+    "tree_cycle": [
+     "B07WTPCVH2",
+     "B07WFNDTRG",
+     "B07YFGYYVQ",
+     "B07X87P5JR",
+     "B07TTLXG7Q"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-09",
+   "queues": {
+    "trajectory_fusion": [
+     "B07YG3G924",
+     "B07BFMJWRP",
+     "B07VL1668Q",
+     "B00SGXEOG4",
+     "B07QZPDRW8"
+    ],
+    "tree_cycle": [
+     "B07YXRXX86",
+     "B07XYBDCNP",
+     "B07YTGPC76",
+     "B07YDBSJZJ",
+     "B07PS9JDNX"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-10",
+   "queues": {
+    "trajectory_fusion": [
+     "B07X1H2R65",
+     "B07Y3YR4TT",
+     "B07Y7S7311",
+     "B07VFT1Z4P",
+     "B07YSFYK3Y"
+    ],
+    "tree_cycle": [
+     "B07Q8SM65P",
+     "B074Y1TCJK",
+     "B07YTZ1F5K",
+     "B07XK19GH1",
+     "B07Z9X33MG"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-11",
+   "queues": {
+    "trajectory_fusion": [
+     "B07Y18V991",
+     "B07PB98CZ8",
+     "B07VVK2RZS",
+     "B075ZT41PR",
+     "B07XH15196"
+    ],
+    "tree_cycle": [
+     "B07NM1PKJG",
+     "B07YQNYSZ5",
+     "B07VK7N27X",
+     "B0736BR6QH",
+     "B07SJWB7SF"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-12",
+   "queues": {
+    "trajectory_fusion": [
+     "B07XK19GH1",
+     "B07VJ5VX3S",
+     "B07XJBTNBM",
+     "B07YTJHPTL",
+     "B07Z7V6DYV"
+    ],
+    "tree_cycle": [
+     "B07XXXRMKX",
+     "B07WC4PQJ5",
+     "B07X5J7JGS",
+     "B07WCW92Y6",
+     "B07XGJ6Y2F"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-13",
+   "queues": {
+    "trajectory_fusion": [
+     "B07XKJ3L59",
+     "B07RQYBYS8",
+     "B07VBHQ8P6",
+     "B081V8788F",
+     "B07WS4XS76"
+    ],
+    "tree_cycle": [
+     "B07XKJ3L59",
+     "B07ZGD6SQ9",
+     "B07PB98CZ8",
+     "B07YXW2H31",
+     "B07ZR9XBFS"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-14",
+   "queues": {
+    "trajectory_fusion": [
+     "B07Y8CGVR4",
+     "B07YFZ5W49",
+     "B07Y385TBJ",
+     "B076X18PGC",
+     "B07XXSV7XP"
+    ],
+    "tree_cycle": [
+     "B082KYT54P",
+     "B07X34VB58",
+     "B07Y9BMV4B",
+     "B07WTYFZQ8",
+     "B0814LVNG6"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-15",
+   "queues": {
+    "trajectory_fusion": [
+     "B07WFNDTRG",
+     "B07XCZCZPY",
+     "B07X1VP6BC",
+     "B07YJTRT8W",
+     "B07YCM8KXF"
+    ],
+    "tree_cycle": [
+     "B07ZYJ92DM",
+     "B00FYZL5E6",
+     "B07WFNDTRG",
+     "B07PBSM9C8",
+     "B07GQPFLFZ"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-16",
+   "queues": {
+    "trajectory_fusion": [
+     "B07YXRXX86",
+     "B07YG3G924",
+     "B07YW7TGNX",
+     "B00PN9W9TI",
+     "B07YZHPHLD"
+    ],
+    "tree_cycle": [
+     "B07WDKBM9P",
+     "B07Y7SPHLB",
+     "B07VJNQZFQ",
+     "B00QRT3JOW",
+     "B07YXRXX86"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-17",
+   "queues": {
+    "trajectory_fusion": [
+     "B07R6W31BT",
+     "B07Y3YR4TT",
+     "B085ZXJTWC",
+     "B07XCWST8Q",
+     "B075XRZTV1"
+    ],
+    "tree_cycle": [
+     "B07VRNC8R9",
+     "B07Q2VSRC6",
+     "B07XQ67WBS",
+     "B002JL1Y6C",
+     "B07YFZ5W49"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-18",
+   "queues": {
+    "trajectory_fusion": [
+     "B07WT7C65V",
+     "B07PB98CZ8",
+     "B07WHGCT5Q",
+     "B07WYYWDTW",
+     "B082KYT54P"
+    ],
+    "tree_cycle": [
+     "B07YXZX7JG",
+     "B07YZGY62X",
+     "B07ZT5BNCR",
+     "B07WHGCT5Q",
+     "B07YB9K7WJ"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-19",
+   "queues": {
+    "trajectory_fusion": [
+     "B07XF2RB3H",
+     "B07Z7V6DYV",
+     "B07YTJHPTL",
+     "B00R1UWNDE",
+     "B075TGT3MP"
+    ],
+    "tree_cycle": [
+     "B07WT8HYNR",
+     "B07ZRGT8LR",
+     "B07TNS3D4X",
+     "B07YC88LTG",
+     "B07WC4PQJ5"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-20",
+   "queues": {
+    "trajectory_fusion": [
+     "B082SVF8SB",
+     "B081PT7NMX",
+     "B07YSFYK3Y",
+     "B07VBHQ8P6",
+     "B07YHB6QLQ"
+    ],
+    "tree_cycle": [
+     "B07Y36JDZD",
+     "B07YHTNKK9",
+     "B07Y385TBJ",
+     "B081PT7NMX",
+     "B07MVGYXJ4"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-21",
+   "queues": {
+    "trajectory_fusion": [
+     "B07F11BQJF",
+     "B07Z64CSTJ",
+     "B07X1H2R65",
+     "B07XCGTVYD",
+     "B07W6F48QX"
+    ],
+    "tree_cycle": [
+     "B07YYT9TBQ",
+     "B0725K1MHH",
+     "B07X34VB58",
+     "B07PB98CZ8",
+     "B07KXZ6CPT"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-22",
+   "queues": {
+    "trajectory_fusion": [
+     "B07W4JGNBS",
+     "B07YXPJ42S",
+     "B07Y385TBJ",
+     "B07XYRS7KR",
+     "B07Q5TYPFQ"
+    ],
+    "tree_cycle": [
+     "B07XDQX7P3",
+     "B07XYRS7KR",
+     "B07YJP3XZW",
+     "B07W4JGNBS",
+     "B07D11946L"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-23",
+   "queues": {
+    "trajectory_fusion": [
+     "B07H1BSZTC",
+     "B07YG3G924",
+     "B07YKGBZ11",
+     "B081V8788F",
+     "B07Z85382Y"
+    ],
+    "tree_cycle": [
+     "B07YHKYMJJ",
+     "B07G7TNJH7",
+     "B07YXRXX86",
+     "B07MXJ93K8",
+     "B07TLST6SJ"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-24",
+   "queues": {
+    "trajectory_fusion": [
+     "B07YPNG8SD",
+     "B07VWRR7CW",
+     "B07Y18V991",
+     "B07WFNDTRG",
+     "B07ZVFHHJY"
+    ],
+    "tree_cycle": [
+     "B07RZSBSHJ",
+     "B07PLW5CWX",
+     "B075486MDK",
+     "B07YJ7M41Z",
+     "B07W47RDJS"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-25",
+   "queues": {
+    "trajectory_fusion": [
+     "B07Y7SPHLB",
+     "B07YXZX7JG",
+     "B07XYBDCNP",
+     "B07TWQPN7W",
+     "B07Y66P5FD"
+    ],
+    "tree_cycle": [
+     "B07WFS7MJG",
+     "B07RQYBYS8",
+     "B07X46Z944",
+     "B07YXPJ42S",
+     "B07Y7SPHLB"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-26",
+   "queues": {
+    "trajectory_fusion": [
+     "B07Z7V6DYV",
+     "B07XK19GH1",
+     "B07ZT9F19Z",
+     "B07YJJ8X13",
+     "B07SBVR2MB"
+    ],
+    "tree_cycle": [
+     "B07VB2C8N9",
+     "B07T7D3ZHV",
+     "B07SHLS639",
+     "B07XKJ3L59",
+     "B07VTPJRGS"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-27",
+   "queues": {
+    "trajectory_fusion": [
+     "B07XXSV7XP",
+     "B07X46Z944",
+     "B07YHB6QLQ",
+     "B081PT7NMX",
+     "B07XXXRMKX"
+    ],
+    "tree_cycle": [
+     "B07QVPT6T2",
+     "B07SKNGJR7",
+     "B07ZNQXGHZ",
+     "B00HJ8DFGC",
+     "B07YFS4H6J"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-28",
+   "queues": {
+    "trajectory_fusion": [
+     "B07YJ7M41Z",
+     "B07YXRXX86",
+     "B07WNH8267",
+     "B07W8TQ2QL",
+     "B07XP1MN29"
+    ],
+    "tree_cycle": [
+     "B07Y66P5FD",
+     "B07ZT8D5PN",
+     "B07V26RPFV",
+     "B07VJNQZFQ",
+     "B07ZVFHHJY"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-29",
+   "queues": {
+    "trajectory_fusion": [
+     "B07YXPJ42S",
+     "B07W4JGNBS",
+     "B07Y385TBJ",
+     "B07XKJ3L59",
+     "B07YJP3XZW"
+    ],
+    "tree_cycle": [
+     "B07W4JGNBS",
+     "B07XCNXY4N",
+     "B074N2TRRR",
+     "B07Z78XL9H",
+     "B07RV1CB6L"
+    ]
+   }
+  },
+  {
+   "day": "2019-11-30",
+   "queues": {
+    "trajectory_fusion": [
+     "B07VL1668Q",
+     "B07Z85382Y",
+     "B07ZT8D5PN",
+     "B07YG3G924",
+     "B07YKGBZ11"
+    ],
+    "tree_cycle": [
+     "B07RZW8B2F",
+     "B07VJMTTST",
+     "B07G7TNJH7",
+     "B07Z9R8CSD",
+     "B07VL1668Q"
+    ]
+   }
+  }
+ ],
+ "end": "2019-11-30",
+ "folds": [
+  {
+   "first": "2019-11-01",
+   "last": "2019-11-07",
+   "last_mature_label": "2019-10-31",
+   "train_end": "2019-10-24"
+  },
+  {
+   "first": "2019-11-08",
+   "last": "2019-11-14",
+   "last_mature_label": "2019-11-07",
+   "train_end": "2019-10-31"
+  },
+  {
+   "first": "2019-11-15",
+   "last": "2019-11-21",
+   "last_mature_label": "2019-11-14",
+   "train_end": "2019-11-07"
+  },
+  {
+   "first": "2019-11-22",
+   "last": "2019-11-28",
+   "last_mature_label": "2019-11-21",
+   "train_end": "2019-11-14"
+  },
+  {
+   "first": "2019-11-29",
+   "last": "2019-11-30",
+   "last_mature_label": "2019-11-28",
+   "train_end": "2019-11-21"
+  }
+ ],
+ "outcomes": {
+  "B00PAOFGY6": "2019-11-20",
+  "B00PH1MQV8": "2019-11-20",
+  "B071JL95F3": "2019-11-18",
+  "B077GRFX73": "2019-11-17",
+  "B077VGZB1Z": "2019-11-27",
+  "B07BLTDD1V": "2019-12-04",
+  "B07CGL7197": "2019-11-18",
+  "B07DJ6BG3T": "2019-11-12",
+  "B07DZX78TV": "2019-12-02",
+  "B07F11BQJF": "2019-11-27",
+  "B07FDY9FYV": "2019-11-20",
+  "B07GD8SFVB": "2019-11-27",
+  "B07GZNWV9G": "2019-12-02",
+  "B07H1BSZTC": "2019-11-14",
+  "B07HMPV2J7": "2019-11-25",
+  "B07HQMX1MJ": "2019-11-30",
+  "B07HSYVD1M": "2019-11-27",
+  "B07J1GYCWC": "2019-12-03",
+  "B07JVBLQD2": "2019-11-07",
+  "B07JZQ4RLL": "2019-12-03",
+  "B07KFLTHHZ": "2019-11-27",
+  "B07L4K5GZ2": "2019-11-27",
+  "B07N1GBV55": "2019-11-20",
+  "B07N2MW3H8": "2019-12-03",
+  "B07PB98CZ8": "2019-11-28",
+  "B07PMZV12M": "2019-11-21",
+  "B07PNG986F": "2019-11-20",
+  "B07PXPTL4S": "2019-11-24",
+  "B07Q3471S2": "2019-11-15",
+  "B07Q5TYPFQ": "2019-11-19",
+  "B07QH6MVDR": "2019-11-25",
+  "B07QKCH86F": "2019-11-25",
+  "B07QM5568M": "2019-12-02",
+  "B07QS6DDFC": "2019-11-30",
+  "B07R8T1DFH": "2019-11-20",
+  "B07RDQHXDF": "2019-11-20",
+  "B07RQYBYS8": "2019-11-19",
+  "B07S1CX21W": "2019-11-18",
+  "B07S773WGT": "2019-11-09",
+  "B07S7S5G7B": "2019-11-30",
+  "B07SBDW1ZB": "2019-11-20",
+  "B07SBVR2MB": "2019-12-06",
+  "B07SDQD21N": "2019-11-20",
+  "B07SG5V4MD": "2019-11-27",
+  "B07SJWB7SF": "2019-11-22",
+  "B07SZLT23D": "2019-12-02",
+  "B07T59SVVS": "2019-11-20",
+  "B07T7D3ZHV": "2019-11-20",
+  "B07T7M8PW1": "2019-11-19",
+  "B07T88GCMY": "2019-11-10",
+  "B07T8TRBNQ": "2019-11-15",
+  "B07TCS6PSY": "2019-11-23",
+  "B07TMPYHH6": "2019-11-20",
+  "B07TS4NZT7": "2019-11-30",
+  "B07TT82LDJ": "2019-11-30",
+  "B07TZM4ZWW": "2019-12-02",
+  "B07V6M2M2Z": "2019-11-20",
+  "B07VB2C8N9": "2019-12-02",
+  "B07VCXJ4VF": "2019-11-15",
+  "B07VD1X9VB": "2019-12-02",
+  "B07VDSF1X3": "2019-11-15",
+  "B07VK7N27X": "2019-11-17",
+  "B07VLG7LRV": "2019-11-21",
+  "B07VMRQHV5": "2019-11-19",
+  "B07VRBB5YC": "2019-12-05",
+  "B07W1FKRD1": "2019-11-02",
+  "B07W47RDJS": "2019-11-17",
+  "B07W4JGNBS": "2019-11-19",
+  "B07W59TTB7": "2019-12-02",
+  "B07W5SL5KS": "2019-12-02",
+  "B07W8FP3JS": "2019-11-26",
+  "B07W8V9TCQ": "2019-11-18",
+  "B07WGV3CS4": "2019-11-16",
+  "B07WJL6CFZ": "2019-11-18",
+  "B07WNH8267": "2019-11-15",
+  "B07WPBD5PQ": "2019-11-20",
+  "B07WV6LT2X": "2019-11-30",
+  "B07WZQQC24": "2019-11-26",
+  "B07X1R8QYB": "2019-11-13",
+  "B07X34VB58": "2019-11-07",
+  "B07X42FKBZ": "2019-11-29",
+  "B07X598X6V": "2019-11-13",
+  "B07X9X169X": "2019-11-26",
+  "B07XBGKJT4": "2019-11-25",
+  "B07XCGTVYD": "2019-11-19",
+  "B07XCZCZPY": "2019-11-20",
+  "B07XDH13DM": "2019-11-20",
+  "B07XDM7B3Z": "2019-11-12",
+  "B07XDQX7P3": "2019-11-19",
+  "B07XJMKVP4": "2019-11-15",
+  "B07XKJ3L59": "2019-11-15",
+  "B07XKSLTJ4": "2019-11-18",
+  "B07XNTCYXL": "2019-11-25",
+  "B07XPW42L4": "2019-11-27",
+  "B07XQY66JM": "2019-11-20",
+  "B07XXK9TGG": "2019-11-18",
+  "B07XYRS7KR": "2019-11-29",
+  "B07XYYTM6L": "2019-11-20",
+  "B07Y3TR6QP": "2019-11-18",
+  "B07Y4C8G74": "2019-11-12",
+  "B07Y66P5FD": "2019-11-21",
+  "B07YCCWQTM": "2019-11-28",
+  "B07YCGLNDD": "2019-11-21",
+  "B07YDG2BRW": "2019-11-12",
+  "B07YDGVCG2": "2019-11-27",
+  "B07YDYQ9ND": "2019-11-21",
+  "B07YFGYYVQ": "2019-11-09",
+  "B07YFS4H6J": "2019-11-27",
+  "B07YG6MDZ9": "2019-11-30",
+  "B07YHB6QLQ": "2019-12-02",
+  "B07YHTNKK9": "2019-11-14",
+  "B07YHZJ72K": "2019-11-14",
+  "B07YJJ8X13": "2019-11-14",
+  "B07YKGBZ11": "2019-11-14",
+  "B07YQNYSZ5": "2019-11-18",
+  "B07YTH8W1S": "2019-12-04",
+  "B07YTJHPTL": "2019-11-14",
+  "B07YTZ1F5K": "2019-11-30",
+  "B07YW3ZYQV": "2019-11-23",
+  "B07YXZX7JG": "2019-11-20",
+  "B07YYW3BCF": "2019-12-02",
+  "B07YZGY62X": "2019-11-14",
+  "B07Z4LPFZN": "2019-11-17",
+  "B07Z4Z1G9S": "2019-12-07",
+  "B07Z5Z3NXN": "2019-11-16",
+  "B07Z7P96LS": "2019-11-20",
+  "B07Z9R8CSD": "2019-12-04",
+  "B07ZF5X3KQ": "2019-12-03",
+  "B07ZJ5NZGK": "2019-11-21",
+  "B07ZNDCF8W": "2019-11-18",
+  "B07ZNQXGHZ": "2019-11-16",
+  "B07ZQM8BK5": "2019-11-24",
+  "B07ZR4V7Z1": "2019-11-26",
+  "B07ZSZR956": "2019-11-07",
+  "B07ZT9F19Z": "2019-11-23",
+  "B07ZTPTFV8": "2019-11-26",
+  "B08139F9HH": "2019-12-07",
+  "B0814LVNG6": "2019-11-14",
+  "B0816418VP": "2019-11-10",
+  "B0816RQ191": "2019-11-17",
+  "B081C72QG4": "2019-11-20",
+  "B081K38Z2N": "2019-11-27",
+  "B081MT6Y5B": "2019-12-02",
+  "B081WB8PJC": "2019-11-25"
+ },
+ "results": {
+  "trajectory_fusion": {
+   "alerts": 150,
+   "campaigns": 144,
+   "captured": 8,
+   "median_lead": 5.5,
+   "missed": 136
+  },
+  "tree_cycle": {
+   "alerts": 150,
+   "campaigns": 144,
+   "captured": 9,
+   "median_lead": 6,
+   "missed": 135
+  }
+ },
+ "selected": "trajectory_fusion",
+ "start": "2019-11-01",
+ "uncertainty": {
+  "block_length": 7,
+  "campaigns": 144,
+  "full_window_campaigns": 117,
+  "methods": {
+   "trajectory_fusion": {
+    "both": 2,
+    "difference_pp": -0.6944444444444444,
+    "full_window_hits": 7,
+    "interval_pp": [
+     -3.8461538461538463,
+     2.159463605586113
+    ],
+    "method_only": 6,
+    "reference_only": 7
+   },
+   "tree_cycle": {
+    "both": 9,
+    "difference_pp": 0.0,
+    "full_window_hits": 7,
+    "interval_pp": [
+     0.0,
+     0.0
+    ],
+    "method_only": 0,
+    "reference_only": 0
+   }
+  },
+  "nonempty_replicates": 2000,
+  "recruitment_days": 36,
+  "reference": "tree_cycle",
+  "replicates": 2000,
+  "seed": 1409
+ }
+}

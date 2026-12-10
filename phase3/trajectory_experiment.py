@@ -36,6 +36,7 @@ def read_period(archive, end, start=START, include_earlier_cases=False):
             raise ValueError("Unexpected archive checksum")
     daily, posts = defaultdict(list), {}
     last_post = None
+    earliest, latest = iso(start), iso(end+7)
     with zipfile.ZipFile(archive) as z:
         with io.TextIOWrapper(z.open("public_reviews_dataset_cleaned.csv"),
                               encoding="utf-8-sig",newline="") as stream:
@@ -46,11 +47,11 @@ def read_period(archive, end, start=START, include_earlier_cases=False):
                 record = row["fake_review_campaign_start_date"]
                 if record:
                     last_post = max(last_post or record,record)
-                    if record <= iso(end+7) and (include_earlier_cases or iso(start) <= record):
+                    if record <= latest and (include_earlier_cases or earliest <= record):
                         d = (date.fromisoformat(record)-EPOCH).days
                         if posts.setdefault(row["asin"],d) != d:
                             raise ValueError("Inconsistent recruitment record")
-    if last_post < iso(end+7):
+    if last_post is None or last_post < latest:
         raise ValueError("Incomplete outcome window")
     return daily,posts
 

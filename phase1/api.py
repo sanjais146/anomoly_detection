@@ -79,3 +79,9 @@ app.include_router(campaign_forecast_router)
 
 from phase3.api import router as validation_router
 app.include_router(validation_router)
+
+from phase3.trajectory_api import router as trajectory_router
+app.include_router(trajectory_router)
+
+from phase3.discovery_api import router as discovery_router
+app.include_router(discovery_router)

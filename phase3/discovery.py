@@ -32,8 +32,10 @@ class DiscoveryModel:
         model.fit(raw,states)
         return cls(base,model)
 
-    def rankings(self,day,products,values):
+    def rankings(self,day,products,values,*,include_three_state=True):
         original = incumbent_order(day,products,values,self.phase2)
+        if not include_three_state:
+            return original, ()
         scores = self.classifier.predict_proba(values,thread_count=1)[:,1]
         onset = order_products(day,products,scores)
         return original,nominate((onset,original),CYCLE)
