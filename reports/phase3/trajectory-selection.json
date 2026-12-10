@@ -1,0 +1,3375 @@
+{
+ "periods": {
+  "development": {
+   "classification": {
+    "labeled_positive_days": 1842,
+    "methods": {
+     "no_alerts": {
+      "accuracy": 0.9753149289734656,
+      "f1": 0.0,
+      "fn": 1842,
+      "fp": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tn": 72778,
+      "tp": 0
+     },
+     "summaries": {
+      "accuracy": 0.9735057625301528,
+      "f1": 0.014947683109118086,
+      "fn": 1827,
+      "fp": 150,
+      "precision": 0.09090909090909091,
+      "recall": 0.008143322475570033,
+      "tn": 72628,
+      "tp": 15
+     },
+     "trajectory_fusion": {
+      "accuracy": 0.9735861699276334,
+      "f1": 0.017937219730941704,
+      "fn": 1824,
+      "fp": 147,
+      "precision": 0.10909090909090909,
+      "recall": 0.009771986970684038,
+      "tn": 72631,
+      "tp": 18
+     },
+     "trajectory_logistic": {
+      "accuracy": 0.973452157598499,
+      "f1": 0.012954658694569009,
+      "fn": 1829,
+      "fp": 152,
+      "precision": 0.07878787878787878,
+      "recall": 0.007057546145494028,
+      "tn": 72626,
+      "tp": 13
+     },
+     "trajectory_tree": {
+      "accuracy": 0.9735593674618065,
+      "f1": 0.016940707523667164,
+      "fn": 1825,
+      "fp": 148,
+      "precision": 0.10303030303030303,
+      "recall": 0.009229098805646038,
+      "tn": 72630,
+      "tp": 17
+     },
+     "tree_cycle": {
+      "accuracy": 0.9736129723934602,
+      "f1": 0.018933731938216243,
+      "fn": 1823,
+      "fp": 146,
+      "precision": 0.11515151515151516,
+      "recall": 0.01031487513572204,
+      "tn": 72632,
+      "tp": 19
+     }
+    },
+    "product_days": 74620
+   },
+   "days": [
+    {
+     "day": "2020-03-16",
+     "queues": {
+      "summaries": [
+       "B07744BMB2",
+       "B07Y3YR4TT",
+       "B083NZ7ZYM",
+       "B081ZT3Q77",
+       "B07ZZ4QWQV"
+      ],
+      "trajectory_fusion": [
+       "B07RQXQNGN",
+       "B07YYKSFBT",
+       "B07XPW42L4",
+       "B07PMZV12M",
+       "B081F1BHCQ"
+      ],
+      "trajectory_logistic": [
+       "B07XKRMTCM",
+       "B07YWBMBDS",
+       "B07WK5DYDP",
+       "B07VD5VCJW",
+       "B07XVP23G5"
+      ],
+      "trajectory_tree": [
+       "B081F1BHCQ",
+       "B07XGJNTYC",
+       "B08214JF34",
+       "B07RQXQNGN",
+       "B07W7KV5DM"
+      ],
+      "tree_cycle": [
+       "B082YYTJXW",
+       "B07BRQ15GW",
+       "B07VRLMVY2",
+       "B081J1MB4Z",
+       "B07XCCCFRF"
+      ]
+     }
+    },
+    {
+     "day": "2020-03-17",
+     "queues": {
+      "summaries": [
+       "B082K7FJNP",
+       "B083TL8RPJ",
+       "B083FQR6B8",
+       "B085KYX2L5",
+       "B07V34RGQB"
+      ],
+      "trajectory_fusion": [
+       "B07HHXDT1N",
+       "B07JZQ4RLL",
+       "B07TWK6Z6N",
+       "B082SVF8SB",
+       "B07YB77R2K"
+      ],
+      "trajectory_logistic": [
+       "B07W4G88Q2",
+       "B07SHLS639",
+       "B07QTZCQ8Y",
+       "B07JZQ4RLL",
+       "B085ZXJTWC"
+      ],
+      "trajectory_tree": [
+       "B082BCYXKT",
+       "B07RZW8B2F",
+       "B07Z81ZLS1",
+       "B07HDL2QCX",
+       "B07WCVG4D6"
+      ],
+      "tree_cycle": [
+       "B07RQXQNGN",
+       "B07HG456JN",
+       "B084ZDPNTT",
+       "B079N6RW4P",
+       "B084FDPJG6"
+      ]
+     }
+    },
+    {
+     "day": "2020-03-18",
+     "queues": {
+      "summaries": [
+       "B083J2M8JN",
+       "B07NQPZN7F",
+       "B07RJT3TK1",
+       "B081V8788F",
+       "B07TS5RYML"
+      ],
+      "trajectory_fusion": [
+       "B082YYTJXW",
+       "B07ZT33HS6",
+       "B07V32P2S2",
+       "B07HDL2QCX",
+       "B0823SH97H"
+      ],
+      "trajectory_logistic": [
+       "B07Y81P6GL",
+       "B07ZCVYB82",
+       "B07VRLMVY2",
+       "B082YYTJXW",
+       "B07HT3SLV2"
+      ],
+      "trajectory_tree": [
+       "B07Z6BGJS5",
+       "B07YTS17VM",
+       "B07FNXJC8G",
+       "B0832SN86Z",
+       "B081C72QG4"
+      ],
+      "tree_cycle": [
+       "B083JT72XG",
+       "B0836T7F6Y",
+       "B072FS9MC8",
+       "B083KB1WSP",
+       "B082X185SF"
+      ]
+     }
+    },
+    {
+     "day": "2020-03-19",
+     "queues": {
+      "summaries": [
+       "B07FW4TZH8",
+       "B07R9YVRH5",
+       "B084X19WC6",
+       "B07HG456JN",
+       "B07PNG986F"
+      ],
+      "trajectory_fusion": [
+       "B081V8788F",
+       "B01CNXG02I",
+       "B07Y85ZDH2",
+       "B07PZ5PLB8",
+       "B07V8K3NH8"
+      ],
+      "trajectory_logistic": [
+       "B081V8788F",
+       "B07ZQ3QQYJ",
+       "B07VWNRLRX",
+       "B07YB77R2K",
+       "B07ZK5QWT6"
+      ],
+      "trajectory_tree": [
+       "B0819VTCKM",
+       "B07HKPXKCD",
+       "B07MFHZ532",
+       "B07WW339NR",
+       "B07TV5BCVW"
+      ],
+      "tree_cycle": [
+       "B07SLR4SKQ",
+       "B07SQYCQL4",
+       "B07SQXTJBR",
+       "B07TS4NZT7",
+       "B083J36134"
+      ]
+     }
+    },
+    {
+     "day": "2020-03-20",
+     "queues": {
+      "summaries": [
+       "B083J75P7F",
+       "B00CXAEX5I",
+       "B07BS6NJ4S",
+       "B07VWNRLRX",
+       "B07VRLMVY2"
+      ],
+      "trajectory_fusion": [
+       "B07XKJ3L59",
+       "B07PXGL587",
+       "B07W8F3X8W",
+       "B07Q8FDXR5",
+       "B081F46JSY"
+      ],
+      "trajectory_logistic": [
+       "B07ZPSXT5L",
+       "B07RV6W3WH",
+       "B07Z9R8CSD",
+       "B07TXFS13R",
+       "B07ZQ665KW"
+      ],
+      "trajectory_tree": [
+       "B072FS9MC8",
+       "B07SQXTJBR",
+       "B07C22FP4V",
+       "B07ZCVYB82",
+       "B07TT82LDJ"
+      ],
+      "tree_cycle": [
+       "B07ZH4PT1G",
+       "B07RJT3TK1",
+       "B083FQR6B8",
+       "B07SJWB7SF",
+       "B083J75P7F"
+      ]
+     }
+    },
+    {
+     "day": "2020-03-21",
+     "queues": {
+      "summaries": [
+       "B07ZP1Z5LW",
+       "B07SQYCQL4",
+       "B07YB77R2K",
+       "B07Q2NWZFC",
+       "B081JRD5K6"
+      ],
+      "trajectory_fusion": [
+       "B082S9PBHK",
+       "B083TL8RPJ",
+       "B081J1MB4Z",
+       "B0828Q2J4B",
+       "B07MFHZ532"
+      ],
+      "trajectory_logistic": [
+       "B07WHGCT5Q",
+       "B07ZRDT4ZP",
+       "B07MVTCW4B",
+       "B083QX1CF5",
+       "B082NLS4HQ"
+      ],
+      "trajectory_tree": [
+       "B07HHXDT1N",
+       "B0194OSS4C",
+       "B01MTLEKNA",
+       "B07ZB8779X",
+       "B07PXGL587"
+      ],
+      "tree_cycle": [
+       "B083TL8RPJ",
+       "B07P83NM96",
+       "B07WW339NR",
+       "B0828Q2J4B",
+       "B084MJHV34"
+      ]
+     }
+    },
+    {
+     "day": "2020-03-22",
+     "queues": {
+      "summaries": [
+       "B07HZ3FQ93",
+       "B07VFLM1N8",
+       "B07F7N4YJ1",
+       "B0789L3WVQ",
+       "B00N39F94C"
+      ],
+      "trajectory_fusion": [
+       "B07VBDKZJ1",
+       "B07MVTCW4B",
+       "B07G55FSPX",
+       "B082HQVZW2",
+       "B07WCVG4D6"
+      ],
+      "trajectory_logistic": [
+       "B081YFMLGQ",
+       "B08225G6FB",
+       "B07S62B96W",
+       "B07NNWRX76",
+       "B082DBC2X1"
+      ],
+      "trajectory_tree": [
+       "B07SJWB7SF",
+       "B081F46JSY",
+       "B07YDTL13Y",
+       "B086VZT21K",
+       "B07R9RY2WT"
+      ],
+      "tree_cycle": [
+       "B07JVH4CQ2",
+       "B00CXAEX5I",
+       "B07W8F3X8W",
+       "B083NT36M2",
+       "B07S62B96W"
+      ]
+     }
+    },
+    {
+     "day": "2020-03-23",
+     "queues": {
+      "summaries": [
+       "B07VW62TLT",
+       "B083JXVH8S",
+       "B083TFPP2M",
+       "B085WZY81C",
+       "B07MVTCW4B"
+      ],
+      "trajectory_fusion": [
+       "B083KB1WSP",
+       "B07WD9RG5D",
+       "B08225G6FB",
+       "B083WK6L17",
+       "B083DGFP33"
+      ],
+      "trajectory_logistic": [
+       "B081Q5GWPM",
+       "B07SZKDK9X",
+       "B07WV6LT2X",
+       "B07W8F3X8W",
+       "B0828QP2HC"
+      ],
+      "trajectory_tree": [
+       "B083HXSFBD",
+       "B07DK8HC8B",
+       "B07XJ42NRV",
+       "B084TGMTCQ",
+       "B083WK6L17"
+      ],
+      "tree_cycle": [
+       "B084TGMTCQ",
+       "B083TFPP2M",
+       "B085ZXJTWC",
+       "B07WV6LT2X",
+       "B07VW62TLT"
+      ]
+     }
+    },
+    {
+     "day": "2020-03-24",
+     "queues": {
+      "summaries": [
+       "B07P17XB12",
+       "B07QVXT98X",
+       "B07PBSM9C8",
+       "B07WHGCT5Q",
+       "B083NT36M2"
+      ],
+      "trajectory_fusion": [
+       "B07XJ42NRV",
+       "B07QVXT98X",
+       "B085WZY81C",
+       "B083CV9HGR",
+       "B07PMZV12M"
+      ],
+      "trajectory_logistic": [
+       "B07YG6MDZ9",
+       "B07PZ5PLB8",
+       "B07XQD9WZ8",
+       "B07XKRMTCM",
+       "B000058TJ3"
+      ],
+      "trajectory_tree": [
+       "B07ZRGT8LR",
+       "B07GD8SFVB",
+       "B07L5XJXBV",
+       "B07WC57LJ2",
+       "B0828Q2J4B"
+      ],
+      "tree_cycle": [
+       "B07QVXT98X",
+       "B0832Y71J5",
+       "B07C25P924",
+       "B084FDPJG6",
+       "B07ZP1Z5LW"
+      ]
+     }
+    },
+    {
+     "day": "2020-03-25",
+     "queues": {
+      "summaries": [
+       "B08351RD5W",
+       "B083DGFP33",
+       "B07Y1VYMHH",
+       "B084FDPJG6",
+       "B073HBKS4W"
+      ],
+      "trajectory_fusion": [
+       "B07Z3KBWRW",
+       "B07T8JBLFV",
+       "B07L5XJXBV",
+       "B07Y1VYMHH",
+       "B07VBJP5MJ"
+      ],
+      "trajectory_logistic": [
+       "B07VBJP5MJ",
+       "B07VD5VCJW",
+       "B07XVP23G5",
+       "B083J36134",
+       "B083NJ1XS3"
+      ],
+      "trajectory_tree": [
+       "B07VQFJ48Z",
+       "B01CGUL2LW",
+       "B07WYYWDTW",
+       "B07QGSR9CY",
+       "B07QKVHLYQ"
+      ],
+      "tree_cycle": [
+       "B07ZNDCF8W",
+       "B07WHGCT5Q",
+       "B07V8GSY9X",
+       "B073HBKS4W",
+       "B08351RD5W"
+      ]
+     }
+    },
+    {
+     "day": "2020-03-26",
+     "queues": {
+      "summaries": [
+       "B0852XKR41",
+       "B07RZ44W7X",
+       "B07Z8MS3GG",
+       "B07YBRLKPX",
+       "B07HT3SLV2"
+      ],
+      "trajectory_fusion": [
+       "B082YYTJXW",
+       "B07YG3G924",
+       "B07QGSR9CY",
+       "B07XVP23G5",
+       "B07VQFJ48Z"
+      ],
+      "trajectory_logistic": [
+       "B07VW62TLT",
+       "B07TWK6Z6N",
+       "B07RM5JYDS",
+       "B083L468HG",
+       "B081NG6661"
+      ],
+      "trajectory_tree": [
+       "B082X271FC",
+       "B07YG3G924",
+       "B07RHPXT5K",
+       "B07W5MB6HX",
+       "B07MYWQJZG"
+      ],
+      "tree_cycle": [
+       "B07ZKS153H",
+       "B07DKVZD3H",
+       "B07RZ44W7X",
+       "B015TJ56EG",
+       "B07M6R3CPB"
+      ]
+     }
+    },
+    {
+     "day": "2020-03-27",
+     "queues": {
+      "summaries": [
+       "B07ZNDCF8W",
+       "B07QNHQ6Y4",
+       "B0854GVJBQ",
+       "B083J36134",
+       "B07WYYWDTW"
+      ],
+      "trajectory_fusion": [
+       "B07T3D3TQR",
+       "B0852XKR41",
+       "B07ZMX9JTD",
+       "B083TFPP2M",
+       "B01CGUL2LW"
+      ],
+      "trajectory_logistic": [
+       "B07Q2159LQ",
+       "B07RZ44W7X",
+       "B07QTWKT8Q",
+       "B0832Y71J5",
+       "B083JXVH8S"
+      ],
+      "trajectory_tree": [
+       "B07TXHBZZM",
+       "B07ZGP12GV",
+       "B07T3D3TQR",
+       "B0854GVJBQ",
+       "B083NZ7ZYM"
+      ],
+      "tree_cycle": [
+       "B07WYYWDTW",
+       "B0836QMWFM",
+       "B07QNHQ6Y4",
+       "B07WC8TH8T",
+       "B082NLS4HQ"
+      ]
+     }
+    },
+    {
+     "day": "2020-03-28",
+     "queues": {
+      "summaries": [
+       "B082YZLNVD",
+       "B07ZVFHHJY",
+       "B08572LXLQ",
+       "B07Z6BGJS5",
+       "B07ZZ4Z88L"
+      ],
+      "trajectory_fusion": [
+       "B07WYYWDTW",
+       "B083J36134",
+       "B07Y5SX5DG",
+       "B00A83I8G2",
+       "B07WDKBM9P"
+      ],
+      "trajectory_logistic": [
+       "B07MVTCW4B",
+       "B07WK5DYDP",
+       "B08214KJFL",
+       "B081R65FHH",
+       "B07YFZ5W49"
+      ],
+      "trajectory_tree": [
+       "B07TV5BCVW",
+       "B081JWR53P",
+       "B07GVFV31X",
+       "B01LWO7M8E",
+       "B07X1RV55D"
+      ],
+      "tree_cycle": [
+       "B082YZLNVD",
+       "B07ZVFHHJY",
+       "B08111WW8Z",
+       "B08572LXLQ",
+       "B07VGJS45M"
+      ]
+     }
+    },
+    {
+     "day": "2020-03-29",
+     "queues": {
+      "summaries": [
+       "B07R7KKWVH",
+       "B07XP1MN29",
+       "B083Q2P9KH",
+       "B083QX1CF5",
+       "B081F1BHCQ"
+      ],
+      "trajectory_fusion": [
+       "B07ZB8779X",
+       "B07ZF4TYDD",
+       "B07WV6LT2X",
+       "B081F1BHCQ",
+       "B07R6W31BT"
+      ],
+      "trajectory_logistic": [
+       "B07XCNXY4N",
+       "B081YFMLGQ",
+       "B07Q8FDXR5",
+       "B07WDKBM9P",
+       "B07QTZCQ8Y"
+      ],
+      "trajectory_tree": [
+       "B07ZF5X3KQ",
+       "B07MM4BYWX",
+       "B083FXWBZF",
+       "B07ZCVYB82",
+       "B07VGDXW81"
+      ],
+      "tree_cycle": [
+       "B07R7KKWVH",
+       "B07ZCVYB82",
+       "B082YYTJXW",
+       "B081SZTDN2",
+       "B07ZF5X3KQ"
+      ]
+     }
+    },
+    {
+     "day": "2020-03-30",
+     "queues": {
+      "summaries": [
+       "B0859Y883G",
+       "B07SX8JJF5",
+       "B084P9RXC6",
+       "B07CFWQ5SC",
+       "B07YZHPHLD"
+      ],
+      "trajectory_fusion": [
+       "B084P9RXC6",
+       "B082NPV512",
+       "B07QTZCQ8Y",
+       "B07SX8JJF5",
+       "B07MVTCW4B"
+      ],
+      "trajectory_logistic": [
+       "B084P9RXC6",
+       "B07W4G88Q2",
+       "B085ZFK416",
+       "B083Q2P9KH",
+       "B07P17XB12"
+      ],
+      "trajectory_tree": [
+       "B084P9RXC6",
+       "B07QLTYKDW",
+       "B085NG77D6",
+       "B07MVTCW4B",
+       "B07XX3R1ZF"
+      ],
+      "tree_cycle": [
+       "B081JWR53P",
+       "B07SX8JJF5",
+       "B0859Y883G",
+       "B07CFWQ5SC",
+       "B084P9RXC6"
+      ]
+     }
+    },
+    {
+     "day": "2020-03-31",
+     "queues": {
+      "summaries": [
+       "B082G62FQ7",
+       "B0834KGYGX",
+       "B084X19WC6",
+       "B082G656BK",
+       "B07VGDXW81"
+      ],
+      "trajectory_fusion": [
+       "B07P17XB12",
+       "B082F4MFJP",
+       "B07WD9RG5D",
+       "B083Q2P9KH",
+       "B07RZ44W7X"
+      ],
+      "trajectory_logistic": [
+       "B0852XKR41",
+       "B07SX8JJF5",
+       "B07V513K4V",
+       "B0859Y883G",
+       "B07VRLMVY2"
+      ],
+      "trajectory_tree": [
+       "B083NZP8WP",
+       "B07WXH2VSQ",
+       "B07WD9RG5D",
+       "B07Z6BGJS5",
+       "B07L6CX4S2"
+      ],
+      "tree_cycle": [
+       "B07Y18V991",
+       "B07VGDXW81",
+       "B07WD9RG5D",
+       "B083H5Y773",
+       "B082G62FQ7"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-01",
+     "queues": {
+      "summaries": [
+       "B082YD2CYZ",
+       "B0834W7XKV",
+       "B083FQR6B8",
+       "B07TXFS13R",
+       "B082Q1N3ZG"
+      ],
+      "trajectory_fusion": [
+       "B08225G6FB",
+       "B07VW62TLT",
+       "B07Q8FDXR5",
+       "B0859Y883G",
+       "B07Q2NWZFC"
+      ],
+      "trajectory_logistic": [
+       "B083Q2L4VZ",
+       "B07YZHPHLD",
+       "B07XVP23G5",
+       "B07Q2NWZFC",
+       "B07XKRMTCM"
+      ],
+      "trajectory_tree": [
+       "B08225G6FB",
+       "B08545TNCX",
+       "B07R6W31BT",
+       "B0838WY6VP",
+       "B07Q8FDXR5"
+      ],
+      "tree_cycle": [
+       "B07XG6HQT3",
+       "B082KBBF9Q",
+       "B08139F9HH",
+       "B07VW62TLT",
+       "B07YZHPHLD"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-02",
+     "queues": {
+      "summaries": [
+       "B085G32TXW",
+       "B085SV9B13",
+       "B07TS4NZT7",
+       "B07ZLW8ST3",
+       "B082H9YFD6"
+      ],
+      "trajectory_fusion": [
+       "B085SV9B13",
+       "B07Q9KF5PH",
+       "B07TZ4FL9Z",
+       "B085ZFK416",
+       "B083FXWBZF"
+      ],
+      "trajectory_logistic": [
+       "B085G32TXW",
+       "B085SV9B13",
+       "B083QX1CF5",
+       "B07VD5VCJW",
+       "B07TZ4FL9Z"
+      ],
+      "trajectory_tree": [
+       "B085SV9B13",
+       "B07ZB8779X",
+       "B07ZZ4QWQV",
+       "B07Q9KF5PH",
+       "B07VW62TLT"
+      ],
+      "tree_cycle": [
+       "B07G4RJVGD",
+       "B082X1R8RT",
+       "B085SV9B13",
+       "B006RQ8UNA",
+       "B085G32TXW"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-03",
+     "queues": {
+      "summaries": [
+       "B07QVXT98X",
+       "B085TKWZR6",
+       "B07MH4YCHZ",
+       "B07Z7WMQ59",
+       "B085NG77D6"
+      ],
+      "trajectory_fusion": [
+       "B083DFWPBY",
+       "B0854GVJBQ",
+       "B082KBBF9Q",
+       "B07Z6BGJS5",
+       "B084X19WC6"
+      ],
+      "trajectory_logistic": [
+       "B07WF7TVRZ",
+       "B07Z7WMQ59",
+       "B085PYNY1Z",
+       "B07QVXT98X",
+       "B082DZSF5W"
+      ],
+      "trajectory_tree": [
+       "B083DFWPBY",
+       "B07NQDWQXS",
+       "B07MH4YCHZ",
+       "B082YD2CYZ",
+       "B08393XK37"
+      ],
+      "tree_cycle": [
+       "B08545TNCX",
+       "B083DFWPBY",
+       "B082YD2CYZ",
+       "B083FQR6B8",
+       "B081V8788F"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-04",
+     "queues": {
+      "summaries": [
+       "B07PXGL587",
+       "B00PH1MQV8",
+       "B083P2TTDL",
+       "B07QPS3WY9",
+       "B084MH41S6"
+      ],
+      "trajectory_fusion": [
+       "B07Z7WMQ59",
+       "B085NG77D6",
+       "B0852XKR41",
+       "B07QVXT98X",
+       "B07WXH2VSQ"
+      ],
+      "trajectory_logistic": [
+       "B07PXGL587",
+       "B083M7HJTR",
+       "B085WZY81C",
+       "B07Z81ZLS1",
+       "B083471WYM"
+      ],
+      "trajectory_tree": [
+       "B07Z7WMQ59",
+       "B084MH41S6",
+       "B083GL9H6S",
+       "B07RZW8B2F",
+       "B0859Y883G"
+      ],
+      "tree_cycle": [
+       "B07PXGL587",
+       "B082Q1N3ZG",
+       "B07Z7WMQ59",
+       "B07HGTG6L5",
+       "B00PH1MQV8"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-05",
+     "queues": {
+      "summaries": [
+       "B082F5XNSH",
+       "B085ZJS3K2",
+       "B07KXFBTSM",
+       "B07XYVWDCK",
+       "B006RQ8UNA"
+      ],
+      "trajectory_fusion": [
+       "B07XVP23G5",
+       "B08572LXLQ",
+       "B07VD5VCJW",
+       "B07XG6HQT3",
+       "B083HY668N"
+      ],
+      "trajectory_logistic": [
+       "B081SPFH53",
+       "B083HY668N",
+       "B07NNWRX76",
+       "B07XG6HQT3",
+       "B07VCBS6D5"
+      ],
+      "trajectory_tree": [
+       "B081ST3BZF",
+       "B08572LXLQ",
+       "B000FXVAYW",
+       "B07HG456JN",
+       "B07XVP23G5"
+      ],
+      "tree_cycle": [
+       "B07DDDLSRL",
+       "B07KXFBTSM",
+       "B07QVXT98X",
+       "B07YHZJ72K",
+       "B082PPNWZN"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-06",
+     "queues": {
+      "summaries": [
+       "B07YZHPHLD",
+       "B07RXQ8ZCB",
+       "B0856Y98MS",
+       "B085ZFK416",
+       "B083GL9H6S"
+      ],
+      "trajectory_fusion": [
+       "B0856Y98MS",
+       "B085FS84CX",
+       "B07N2MW3H8",
+       "B082WVFLSW",
+       "B082X271FC"
+      ],
+      "trajectory_logistic": [
+       "B0856Y98MS",
+       "B085ZFK416",
+       "B085FS84CX",
+       "B085ZJS3K2",
+       "B083DFWPBY"
+      ],
+      "trajectory_tree": [
+       "B0856Y98MS",
+       "B085FS84CX",
+       "B0000VMEQ2",
+       "B083SMF3FN",
+       "B0834C14VP"
+      ],
+      "tree_cycle": [
+       "B07PG6X3C4",
+       "B085FS84CX",
+       "B07RXQ8ZCB",
+       "B083M7HJTR",
+       "B0856Y98MS"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-07",
+     "queues": {
+      "summaries": [
+       "B07CFWQ5SC",
+       "B07JMNFM2J",
+       "B082NLS4HQ",
+       "B07T8424W6",
+       "B07V6X7DW1"
+      ],
+      "trajectory_fusion": [
+       "B07JMNFM2J",
+       "B085DZDQ6F",
+       "B085HLN497",
+       "B085ZJS3K2",
+       "B083SMF3FN"
+      ],
+      "trajectory_logistic": [
+       "B07JMNFM2J",
+       "B082X1R8RT",
+       "B07Y1VYMHH",
+       "B085NG77D6",
+       "B082WVFLSW"
+      ],
+      "trajectory_tree": [
+       "B07JMNFM2J",
+       "B082WVFLSW",
+       "B083GNJ6R1",
+       "B084JQ67MM",
+       "B08599417S"
+      ],
+      "tree_cycle": [
+       "B07JR4YPLG",
+       "B07MVTCW4B",
+       "B07JMNFM2J",
+       "B07YG3G924",
+       "B07ZCVMPK8"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-08",
+     "queues": {
+      "summaries": [
+       "B07TJY3TPX",
+       "B083V2XVX2",
+       "B08121CC2G",
+       "B07T59SVVS",
+       "B083DFWPBY"
+      ],
+      "trajectory_fusion": [
+       "B083V2XVX2",
+       "B083JXVH8S",
+       "B07TJY3TPX",
+       "B0859WJN8L",
+       "B083J36134"
+      ],
+      "trajectory_logistic": [
+       "B081NG6661",
+       "B083V2XVX2",
+       "B083Q2P9KH",
+       "B083J36134",
+       "B083FY4ZDB"
+      ],
+      "trajectory_tree": [
+       "B084M9W9GJ",
+       "B083TQQ4LD",
+       "B085FZ3YV5",
+       "B082SPXD5Z",
+       "B08546GWF4"
+      ],
+      "tree_cycle": [
+       "B07RYQ2DD7",
+       "B083GL9H6S",
+       "B082F5XNSH",
+       "B081JWR53P",
+       "B083V2XVX2"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-09",
+     "queues": {
+      "summaries": [
+       "B07RS2NV9J",
+       "B085SV9B13",
+       "B083BC2VWW",
+       "B08395B6RB",
+       "B085FZ3YV5"
+      ],
+      "trajectory_fusion": [
+       "B083HHLQQY",
+       "B085SV9B13",
+       "B085RTJ8VJ",
+       "B084JQ67MM",
+       "B08599417S"
+      ],
+      "trajectory_logistic": [
+       "B083BC2VWW",
+       "B08395B6RB",
+       "B0852XKR41",
+       "B085T5NH38",
+       "B085SV9B13"
+      ],
+      "trajectory_tree": [
+       "B083HHLQQY",
+       "B085SV9B13",
+       "B0851XGQ9F",
+       "B083KB1WSP",
+       "B083BKJF5P"
+      ],
+      "tree_cycle": [
+       "B08395B6RB",
+       "B07RS2NV9J",
+       "B083BC2VWW",
+       "B07TJY3TPX",
+       "B085FZ3YV5"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-10",
+     "queues": {
+      "summaries": [
+       "B0859Y883G",
+       "B081LTLK3F",
+       "B082MK5JVC",
+       "B085G32TXW",
+       "B083XMWFKZ"
+      ],
+      "trajectory_fusion": [
+       "B07YDH4PHL",
+       "B084P98MT9",
+       "B07T2YLV5T",
+       "B085Y64SMG",
+       "B085DLTPQQ"
+      ],
+      "trajectory_logistic": [
+       "B07YDH4PHL",
+       "B084ZDPNTT",
+       "B083DGFP33",
+       "B07Q2NWZFC",
+       "B07WXH2VSQ"
+      ],
+      "trajectory_tree": [
+       "B07YDH4PHL",
+       "B084P98MT9",
+       "B07T2YLV5T",
+       "B085Y64SMG",
+       "B085DLTPQQ"
+      ],
+      "tree_cycle": [
+       "B082SD8WP4",
+       "B081LTLK3F",
+       "B07T59SVVS",
+       "B07SKNGJR7",
+       "B084JQ67MM"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-11",
+     "queues": {
+      "summaries": [
+       "B07PXGL587",
+       "B082G656BK",
+       "B07XJ42NRV",
+       "B07YW3NSW8",
+       "B07ZPSXT5L"
+      ],
+      "trajectory_fusion": [
+       "B0863NBY2V",
+       "B082NXWCMW",
+       "B07PV9JGKQ",
+       "B07WK85KSW",
+       "B07XJ42NRV"
+      ],
+      "trajectory_logistic": [
+       "B0863NBY2V",
+       "B07ZB8779X",
+       "B07MVTCW4B",
+       "B07KXFBTSM",
+       "B085WZY81C"
+      ],
+      "trajectory_tree": [
+       "B0863NBY2V",
+       "B083DFWPBY",
+       "B07XJ42NRV",
+       "B083V2XVX2",
+       "B082NXWCMW"
+      ],
+      "tree_cycle": [
+       "B07YW3NSW8",
+       "B0836QMWFM",
+       "B07WQX47YJ",
+       "B07RQ44ZTX",
+       "B07PXGL587"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-12",
+     "queues": {
+      "summaries": [
+       "B082YCTHK1",
+       "B082KFVZLK",
+       "B084X19WC6",
+       "B07Z5ZQBTY",
+       "B07ZK5QWT6"
+      ],
+      "trajectory_fusion": [
+       "B07Z5ZQBTY",
+       "B084SSWJ4Q",
+       "B083WDPP6K",
+       "B083V3YNW8",
+       "B083GL9H6S"
+      ],
+      "trajectory_logistic": [
+       "B07ZZ4Z88L",
+       "B085DLTPQQ",
+       "B085PYNY1Z",
+       "B084SSWJ4Q",
+       "B07PXGL587"
+      ],
+      "trajectory_tree": [
+       "B083V3YNW8",
+       "B07Z5ZQBTY",
+       "B07L4L5KQH",
+       "B082X185SF",
+       "B082KFVZLK"
+      ],
+      "tree_cycle": [
+       "B07Z5ZQBTY",
+       "B07YDH4PHL",
+       "B0833ZCKPQ",
+       "B0851XGQ9F",
+       "B084X19WC6"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-13",
+     "queues": {
+      "summaries": [
+       "B07ZT5BNCR",
+       "B07VCN7234",
+       "B07YZHPHLD",
+       "B083HY668N",
+       "B07KXFBTSM"
+      ],
+      "trajectory_fusion": [
+       "B07R3CPJR9",
+       "B083GNJ6R1",
+       "B084X19WC6",
+       "B07Y1VYMHH",
+       "B08225G6FB"
+      ],
+      "trajectory_logistic": [
+       "B0856Y98MS",
+       "B07R3CPJR9",
+       "B083WDPP6K",
+       "B0827LDCBN",
+       "B083HY668N"
+      ],
+      "trajectory_tree": [
+       "B07R3CPJR9",
+       "B083WDPP6K",
+       "B07DNWPGX4",
+       "B084MJHV34",
+       "B01N29I5RN"
+      ],
+      "tree_cycle": [
+       "B07KXFBTSM",
+       "B07NTRN8WG",
+       "B083WDPP6K",
+       "B07WTPCVH2",
+       "B07XJ42NRV"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-14",
+     "queues": {
+      "summaries": [
+       "B07VLG7LRV",
+       "B082NLS4HQ",
+       "B081NG6661",
+       "B08546GWF4",
+       "B07ZKS153H"
+      ],
+      "trajectory_fusion": [
+       "B086PHBYVX",
+       "B086D7PJNN",
+       "B07XG6HQT3",
+       "B08545TNCX",
+       "B083DFWPBY"
+      ],
+      "trajectory_logistic": [
+       "B07XG6HQT3",
+       "B085G32TXW",
+       "B08546GWF4",
+       "B07ZKS153H",
+       "B082KFVZLK"
+      ],
+      "trajectory_tree": [
+       "B08225G6FB",
+       "B07RXQ8ZCB",
+       "B084TGMTCQ",
+       "B083GNJ6R1",
+       "B07ZR9S9X6"
+      ],
+      "tree_cycle": [
+       "B07ZKS153H",
+       "B07VLG7LRV",
+       "B083XMWFKZ",
+       "B082KFVZLK",
+       "B01D6R8PSW"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-15",
+     "queues": {
+      "summaries": [
+       "B0827LDCBN",
+       "B07TJY3TPX",
+       "B07ZDJ7YRZ",
+       "B07PMH3393",
+       "B083WDPP6K"
+      ],
+      "trajectory_fusion": [
+       "B086154BBN",
+       "B085BZVK9P",
+       "B07ZKS153H",
+       "B082X271FC",
+       "B0827LDCBN"
+      ],
+      "trajectory_logistic": [
+       "B081LTLK3F",
+       "B07RS2NV9J",
+       "B083HHLQQY",
+       "B07ZDJ7YRZ",
+       "B07YZHPHLD"
+      ],
+      "trajectory_tree": [
+       "B08599417S",
+       "B084M9W9GJ",
+       "B0836T33H6",
+       "B07WHGZLK8",
+       "B086154BBN"
+      ],
+      "tree_cycle": [
+       "B081CM6B5F",
+       "B0827LDCBN",
+       "B07ZDJ7YRZ",
+       "B07XCCCFRF",
+       "B07Z8ZWQYV"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-16",
+     "queues": {
+      "summaries": [
+       "B07VFLM1N8",
+       "B086D7PJNN",
+       "B085FZ3YV5",
+       "B07L4L5KQH",
+       "B082TXCCV7"
+      ],
+      "trajectory_fusion": [
+       "B07RXQ8ZCB",
+       "B0856TTXS1",
+       "B07TP6SCWR",
+       "B0859Y883G",
+       "B07PMH3393"
+      ],
+      "trajectory_logistic": [
+       "B07XP1MN29",
+       "B086D7PJNN",
+       "B083V3H4F5",
+       "B082YZLNVD",
+       "B07RXQ8ZCB"
+      ],
+      "trajectory_tree": [
+       "B0856TTXS1",
+       "B086D7PJNN",
+       "B083TFPP2M",
+       "B085TKWZR6",
+       "B071JL95F3"
+      ],
+      "tree_cycle": [
+       "B07XP1MN29",
+       "B084L86VTX",
+       "B07VFLM1N8",
+       "B086D7PJNN",
+       "B082MK5JVC"
+      ]
+     }
+    },
+    {
+     "day": "2020-04-17",
+     "queues": {
+      "summaries": [
+       "B07KXZ6CPT",
+       "B085T5NH38",
+       "B07XP1MN29",
+       "B083V3FVHP",
+       "B083FY4ZDB"
+      ],
+      "trajectory_fusion": [
+       "B07TVBWNJ2",
+       "B085ZRJFQ8",
+       "B07HH5RCHF",
+       "B08397ND31",
+       "B085ZFK416"
+      ],
+      "trajectory_logistic": [
+       "B085T5NH38",
+       "B082NXWCMW",
+       "B082G62FQ7",
+       "B085ZFK416",
+       "B0852XKR41"
+      ],
+      "trajectory_tree": [
+       "B085BZVK9P",
+       "B07YDH4PHL",
+       "B08454HM1Q",
+       "B084P98MT9",
+       "B082PPNWZN"
+      ],
+      "tree_cycle": [
+       "B07KXZ6CPT",
+       "B083FY4ZDB",
+       "B083V3FVHP",
+       "B0839CMX9X",
+       "B07YWRR2S5"
+      ]
+     }
+    }
+   ],
+   "end": "2020-04-17",
+   "folds": [
+    {
+     "first": "2020-03-16",
+     "last": "2020-03-22",
+     "last_mature_label": "2020-03-15",
+     "train_end": "2020-03-08"
+    },
+    {
+     "first": "2020-03-23",
+     "last": "2020-03-29",
+     "last_mature_label": "2020-03-22",
+     "train_end": "2020-03-15"
+    },
+    {
+     "first": "2020-03-30",
+     "last": "2020-04-05",
+     "last_mature_label": "2020-03-29",
+     "train_end": "2020-03-22"
+    },
+    {
+     "first": "2020-04-06",
+     "last": "2020-04-17",
+     "last_mature_label": "2020-04-05",
+     "train_end": "2020-03-29"
+    }
+   ],
+   "outcomes": {
+    "B07355RRNY": "2020-04-13",
+    "B07528KCYM": "2020-04-17",
+    "B0777K1472": "2020-04-10",
+    "B078GPS6KV": "2020-03-21",
+    "B07B7K7N3P": "2020-04-08",
+    "B07CWK93RY": "2020-03-19",
+    "B07D6M5Y31": "2020-03-26",
+    "B07DKFBYL3": "2020-04-09",
+    "B07DNDTY8N": "2020-04-18",
+    "B07DNWPGX4": "2020-04-14",
+    "B07GXZTSWX": "2020-04-24",
+    "B07HG456JN": "2020-04-02",
+    "B07HH5RCHF": "2020-04-17",
+    "B07HMM6SFD": "2020-04-02",
+    "B07HQ91761": "2020-04-01",
+    "B07J1QHPL5": "2020-04-11",
+    "B07JLZ193V": "2020-04-03",
+    "B07JR4YPLG": "2020-04-14",
+    "B07K2PWN19": "2020-03-19",
+    "B07KHB3VD8": "2020-04-08",
+    "B07KWKJNF4": "2020-03-27",
+    "B07KXVLQK3": "2020-04-07",
+    "B07KXZ6CPT": "2020-04-14",
+    "B07L3FDDPK": "2020-04-24",
+    "B07L4L5KQH": "2020-04-09",
+    "B07L96G968": "2020-04-24",
+    "B07LGNB9C2": "2020-04-24",
+    "B07M9K1YQ2": "2020-04-15",
+    "B07M9T13S7": "2020-04-11",
+    "B07MH4YCHZ": "2020-04-11",
+    "B07MNJCMQ6": "2020-04-02",
+    "B07MVTCW4B": "2020-03-20",
+    "B07MYWQJZG": "2020-03-21",
+    "B07N4GNGDR": "2020-04-15",
+    "B07N65JK77": "2020-03-20",
+    "B07NDY12QY": "2020-03-26",
+    "B07P17XB12": "2020-03-24",
+    "B07P1G63LZ": "2020-04-11",
+    "B07P4CRR3V": "2020-04-10",
+    "B07P83NM96": "2020-04-02",
+    "B07PFBZH3B": "2020-04-17",
+    "B07PLK7WCP": "2020-03-26",
+    "B07PRCHS4M": "2020-04-23",
+    "B07PS9JDNX": "2020-04-04",
+    "B07PXRFJNT": "2020-04-11",
+    "B07PZ5PLB8": "2020-04-18",
+    "B07Q8FDXR5": "2020-04-11",
+    "B07QHZK8GD": "2020-03-21",
+    "B07QNHQ6Y4": "2020-04-16",
+    "B07QQ24QXY": "2020-04-08",
+    "B07R3CPJR9": "2020-04-15",
+    "B07R6W31BT": "2020-03-17",
+    "B07R7KKWVH": "2020-04-03",
+    "B07RL1T35R": "2020-04-17",
+    "B07RLPW1GH": "2020-04-14",
+    "B07RM5JYDS": "2020-04-18",
+    "B07RMTBQJ8": "2020-04-16",
+    "B07RPDQD9Y": "2020-04-12",
+    "B07RQ44ZTX": "2020-04-23",
+    "B07RQXQNGN": "2020-04-04",
+    "B07RSRWVX9": "2020-04-15",
+    "B07RXJGHML": "2020-03-26",
+    "B07RXK93YZ": "2020-04-23",
+    "B07RXQ8ZCB": "2020-04-23",
+    "B07RYQ2DD7": "2020-04-02",
+    "B07RZ44W7X": "2020-03-19",
+    "B07RZCFCDD": "2020-04-18",
+    "B07S1W15YD": "2020-04-15",
+    "B07S62B96W": "2020-03-21",
+    "B07S9QJPPW": "2020-04-15",
+    "B07SD3L9HR": "2020-04-23",
+    "B07SFTZ5YT": "2020-04-14",
+    "B07SHBQY7Z": "2020-04-14",
+    "B07SQXTJBR": "2020-04-10",
+    "B07T1QGR72": "2020-03-18",
+    "B07T7D2ZX5": "2020-04-23",
+    "B07T82MYZY": "2020-04-02",
+    "B07T946DLT": "2020-03-27",
+    "B07TB1NG2Q": "2020-04-11",
+    "B07TD56DRC": "2020-04-15",
+    "B07TJVXNHX": "2020-04-11",
+    "B07TJY3TPX": "2020-04-18",
+    "B07TLST6SJ": "2020-04-18",
+    "B07TNZ3X8C": "2020-04-02",
+    "B07TP7VC5J": "2020-04-24",
+    "B07TWQPN7W": "2020-03-28",
+    "B07TXFS13R": "2020-04-09",
+    "B07TYM9573": "2020-04-08",
+    "B07TYZRGHF": "2020-03-19",
+    "B07V1MKD8S": "2020-04-18",
+    "B07V32P2S2": "2020-03-27",
+    "B07V3H62CL": "2020-04-10",
+    "B07V3K49CT": "2020-03-29",
+    "B07V4BVL99": "2020-04-03",
+    "B07V6FKHMX": "2020-04-11",
+    "B07V8GSY9X": "2020-03-27",
+    "B07VBDZKZZ": "2020-04-11",
+    "B07VBHQ8P6": "2020-04-22",
+    "B07VCN7234": "2020-04-03",
+    "B07VF89949": "2020-04-18",
+    "B07VFLM1N8": "2020-03-20",
+    "B07VJ5VX3S": "2020-04-11",
+    "B07VJMTTST": "2020-04-13",
+    "B07VL15R8Z": "2020-03-25",
+    "B07VL7GNL4": "2020-04-14",
+    "B07VSYL8TB": "2020-03-31",
+    "B07VT4NRVX": "2020-04-14",
+    "B07VVK2RZS": "2020-04-13",
+    "B07VW62TLT": "2020-03-27",
+    "B07VW8TPSB": "2020-04-07",
+    "B07VWK5W96": "2020-03-17",
+    "B07VWNRLRX": "2020-03-20",
+    "B07VWRR7CW": "2020-04-02",
+    "B07VYS278H": "2020-04-09",
+    "B07VZBBC9K": "2020-04-18",
+    "B07VZLYY3Q": "2020-03-31",
+    "B07VZYXNWC": "2020-04-14",
+    "B07W11GTYF": "2020-04-14",
+    "B07W4KP1WN": "2020-04-07",
+    "B07W8FH6X6": "2020-03-27",
+    "B07W8SL65G": "2020-04-23",
+    "B07W97LWL7": "2020-04-14",
+    "B07WC4PQJ5": "2020-03-29",
+    "B07WC8TH8T": "2020-04-07",
+    "B07WCVG4D6": "2020-03-31",
+    "B07WF7TVRZ": "2020-03-31",
+    "B07WGN94RV": "2020-04-18",
+    "B07WK5DYDP": "2020-04-18",
+    "B07WTPCVH2": "2020-04-15",
+    "B07XCNXY4N": "2020-04-17",
+    "B07XCV8K1C": "2020-03-17",
+    "B07XD3NCKT": "2020-04-11",
+    "B07XDGVDFW": "2020-04-23",
+    "B07XG6HQT3": "2020-03-30",
+    "B07XGJNTYC": "2020-04-05",
+    "B07XJ42NRV": "2020-04-15",
+    "B07XK19GH1": "2020-04-14",
+    "B07XM7XTCM": "2020-04-18",
+    "B07XMBS2P7": "2020-04-11",
+    "B07XP1MN29": "2020-04-24",
+    "B07XQD9WZ8": "2020-03-21",
+    "B07XQYTYCW": "2020-04-23",
+    "B07XVP23G5": "2020-04-10",
+    "B07XXSDDYL": "2020-04-21",
+    "B07XY5P8CC": "2020-04-09",
+    "B07XYNKLSJ": "2020-04-15",
+    "B07Y26BQDC": "2020-04-03",
+    "B07Y36JDZD": "2020-04-17",
+    "B07Y3TH1HR": "2020-04-07",
+    "B07Y3YR4TT": "2020-03-31",
+    "B07Y5SX5DG": "2020-04-24",
+    "B07Y7XJP4F": "2020-04-04",
+    "B07Y81P6GL": "2020-04-05",
+    "B07Y8G6546": "2020-04-08",
+    "B07Y9XJHDL": "2020-03-26",
+    "B07Y9Z955F": "2020-04-11",
+    "B07YB77R2K": "2020-04-14",
+    "B07YBRLKPX": "2020-03-19",
+    "B07YC6CGXG": "2020-04-05",
+    "B07YDH4PHL": "2020-04-03",
+    "B07YFSLSBX": "2020-03-29",
+    "B07YM2TP1T": "2020-04-01",
+    "B07YPNG8SD": "2020-04-11",
+    "B07YTQ7ZXW": "2020-04-18",
+    "B07YV41VCZ": "2020-04-23",
+    "B07YV6Q8PQ": "2020-04-13",
+    "B07YVDDV9J": "2020-03-24",
+    "B07YWBMBDS": "2020-03-18",
+    "B07YWW93DL": "2020-04-10",
+    "B07YXV69KV": "2020-03-26",
+    "B07YYKSFBT": "2020-03-24",
+    "B07YZHPHLD": "2020-04-24",
+    "B07Z19HFJS": "2020-04-10",
+    "B07Z3KBWRW": "2020-04-07",
+    "B07Z5ZQBTY": "2020-04-09",
+    "B07Z78XL9H": "2020-04-02",
+    "B07Z7DFG6Z": "2020-04-10",
+    "B07Z7NRQPL": "2020-04-02",
+    "B07Z7WMQ59": "2020-04-10",
+    "B07ZB8779X": "2020-03-22",
+    "B07ZCVMPK8": "2020-03-24",
+    "B07ZF4KXK1": "2020-04-14",
+    "B07ZGD6SQ9": "2020-03-24",
+    "B07ZGP12GV": "2020-03-18",
+    "B07ZH4PT1G": "2020-04-03",
+    "B07ZHYRN86": "2020-04-14",
+    "B07ZK5QWT6": "2020-04-24",
+    "B07ZKS153H": "2020-04-09",
+    "B07ZR9S9X6": "2020-04-09",
+    "B07ZR9XBFS": "2020-04-15",
+    "B07ZRDT4ZP": "2020-04-18",
+    "B07ZRGT8LR": "2020-03-21",
+    "B07ZVFHHJY": "2020-03-18",
+    "B07ZVN72BV": "2020-03-24",
+    "B07ZVQ2HH9": "2020-04-14",
+    "B07ZWLDF98": "2020-04-24",
+    "B07ZX22KJS": "2020-03-27",
+    "B07ZYJ92DM": "2020-04-12",
+    "B07ZYRK97W": "2020-03-31",
+    "B08118BZT2": "2020-03-23",
+    "B08121CC2G": "2020-03-29",
+    "B0814TCYZM": "2020-04-14",
+    "B081C5VX35": "2020-03-29",
+    "B081CM6B5F": "2020-04-01",
+    "B081DRMK68": "2020-04-18",
+    "B081DYHJ1J": "2020-04-02",
+    "B081F1BHCQ": "2020-03-19",
+    "B081GVKXLN": "2020-04-24",
+    "B081J1MB4Z": "2020-04-05",
+    "B081JRD5K6": "2020-04-11",
+    "B081JS5XWL": "2020-03-28",
+    "B081JWR53P": "2020-04-02",
+    "B081LTLK3F": "2020-04-03",
+    "B081NGLX6G": "2020-04-23",
+    "B081NGYJQQ": "2020-04-02",
+    "B081PT7NMX": "2020-04-14",
+    "B081SPFH53": "2020-04-09",
+    "B081SZTDN2": "2020-03-31",
+    "B081TBNXZH": "2020-04-14",
+    "B081V29NBP": "2020-04-11",
+    "B08214KJFL": "2020-04-04",
+    "B0821BYWW7": "2020-04-18",
+    "B0821NG44W": "2020-04-22",
+    "B0823VR4HR": "2020-03-19",
+    "B0827LDCBN": "2020-03-28",
+    "B0827WJYDQ": "2020-03-17",
+    "B0829YDYCR": "2020-04-08",
+    "B082BCYXKT": "2020-03-17",
+    "B082D9FWQH": "2020-04-24",
+    "B082DZFM3T": "2020-04-02",
+    "B082DZSF5W": "2020-03-25",
+    "B082F5XNSH": "2020-04-15",
+    "B082FVPBSQ": "2020-04-03",
+    "B082G656BK": "2020-04-01",
+    "B082H9YFD6": "2020-04-14",
+    "B082HKPN8T": "2020-03-30",
+    "B082HQVZW2": "2020-04-18",
+    "B082J5LCFX": "2020-04-15",
+    "B082KBBF9Q": "2020-03-27",
+    "B082KDNSFN": "2020-04-15",
+    "B082KFVZLK": "2020-04-15",
+    "B082LVM5S8": "2020-04-10",
+    "B082M2JFWQ": "2020-03-19",
+    "B082MK5JVC": "2020-04-18",
+    "B082NLS4HQ": "2020-04-09",
+    "B082NPV512": "2020-03-18",
+    "B082NXWCMW": "2020-04-03",
+    "B082Q1XVZR": "2020-04-18",
+    "B082S8NVSJ": "2020-03-27",
+    "B082SD8WP4": "2020-04-05",
+    "B082TXCCV7": "2020-04-17",
+    "B082W5V95W": "2020-04-15",
+    "B082WVFLSW": "2020-04-07",
+    "B082X1R8RT": "2020-04-01",
+    "B082X271FC": "2020-03-29",
+    "B082X8K9TN": "2020-04-09",
+    "B082YD2CYZ": "2020-03-21",
+    "B082ZH7PDV": "2020-03-26",
+    "B083195SBV": "2020-04-02",
+    "B0833SLV4Y": "2020-04-24",
+    "B08341H284": "2020-04-13",
+    "B0834C14VP": "2020-03-30",
+    "B0834K92SQ": "2020-03-19",
+    "B0834KGYGX": "2020-03-20",
+    "B0834L5HKV": "2020-03-30",
+    "B0834P488Q": "2020-04-01",
+    "B0835Q9Y6M": "2020-04-10",
+    "B0836QMWFM": "2020-04-14",
+    "B0837138KB": "2020-04-18",
+    "B0838GQFNP": "2020-04-18",
+    "B08393XK37": "2020-04-07",
+    "B083988KK3": "2020-04-01",
+    "B083BBNH87": "2020-03-29",
+    "B083BC2VWW": "2020-04-14",
+    "B083BDDY85": "2020-04-03",
+    "B083BKQXBC": "2020-04-02",
+    "B083CV9HGR": "2020-04-14",
+    "B083DGFP33": "2020-03-29",
+    "B083DL4N93": "2020-04-18",
+    "B083DL9WTK": "2020-04-18",
+    "B083DRY6C2": "2020-04-11",
+    "B083FLFFL9": "2020-04-24",
+    "B083FMNP5F": "2020-04-03",
+    "B083FX8XRJ": "2020-04-04",
+    "B083FXWBZF": "2020-04-04",
+    "B083FY4ZDB": "2020-04-10",
+    "B083GL9H6S": "2020-04-02",
+    "B083H5Y773": "2020-04-08",
+    "B083HBMKM6": "2020-04-14",
+    "B083HHLQQY": "2020-04-04",
+    "B083HXSFBD": "2020-03-21",
+    "B083J36134": "2020-03-20",
+    "B083J75P7F": "2020-04-04",
+    "B083J75TVT": "2020-03-27",
+    "B083JT72XG": "2020-04-15",
+    "B083JXVH8S": "2020-04-18",
+    "B083K51HYD": "2020-04-17",
+    "B083L468HG": "2020-04-14",
+    "B083LM2W2W": "2020-04-17",
+    "B083M589WQ": "2020-03-27",
+    "B083NPT4CL": "2020-04-15",
+    "B083NVDKNZ": "2020-04-05",
+    "B083NZP8WP": "2020-03-29",
+    "B083P2TTDL": "2020-03-31",
+    "B083P68GRW": "2020-03-24",
+    "B083Q2P9KH": "2020-03-21",
+    "B083QF3YR4": "2020-03-31",
+    "B083QX1CF5": "2020-03-27",
+    "B083SMF3FN": "2020-04-18",
+    "B083TL8RPJ": "2020-04-22",
+    "B083TQQ4LD": "2020-04-11",
+    "B083V2XVX2": "2020-03-23",
+    "B083V3FVHP": "2020-03-23",
+    "B083V3H4F5": "2020-04-11",
+    "B083V3YNW8": "2020-03-23",
+    "B083VWGQFJ": "2020-04-14",
+    "B083WDPP6K": "2020-04-09",
+    "B083WDVSYY": "2020-04-09",
+    "B083WK6L17": "2020-03-27",
+    "B083XG2KGZ": "2020-03-26",
+    "B083XMWFKZ": "2020-04-11",
+    "B083Z9H1P4": "2020-04-15",
+    "B0841GZ2D6": "2020-04-01",
+    "B08454HM1Q": "2020-04-04",
+    "B084FDPJG6": "2020-03-24",
+    "B084JQ67MM": "2020-04-11",
+    "B084MJHV34": "2020-04-18",
+    "B084NVW6BW": "2020-04-15",
+    "B084P9RXC6": "2020-04-17",
+    "B084RRCXDB": "2020-03-20",
+    "B084TGMTCQ": "2020-04-03",
+    "B084V22XBD": "2020-04-23",
+    "B084VGKDNV": "2020-04-01",
+    "B084VGN1CQ": "2020-04-01",
+    "B084VH2J54": "2020-04-01",
+    "B084VKG4VB": "2020-04-17",
+    "B084X19WC6": "2020-04-18",
+    "B08531KD9C": "2020-04-09",
+    "B08545TNCX": "2020-04-15",
+    "B0854GVJBQ": "2020-04-11",
+    "B0854HLBRF": "2020-04-15",
+    "B0855HLTCW": "2020-03-19",
+    "B0856TTXS1": "2020-04-14",
+    "B0856Y98MS": "2020-04-04",
+    "B08572LXLQ": "2020-04-10",
+    "B08575F91W": "2020-04-23",
+    "B0859WJN8L": "2020-04-15",
+    "B0859Y883G": "2020-03-31",
+    "B085B1FYDQ": "2020-04-14",
+    "B085BZ3RDM": "2020-04-15",
+    "B085BZVK9P": "2020-04-15",
+    "B085CBSCZG": "2020-04-14",
+    "B085DZDQ6F": "2020-04-18",
+    "B085FS84CX": "2020-03-21",
+    "B085FYK1YN": "2020-04-07",
+    "B085FZ3YV5": "2020-04-01",
+    "B085G32TXW": "2020-04-01",
+    "B085G7CC3F": "2020-04-17",
+    "B085KTK571": "2020-04-04",
+    "B085KYX2L5": "2020-04-11",
+    "B085L37PN4": "2020-04-15",
+    "B085M5K6CZ": "2020-04-15",
+    "B085NMW7SF": "2020-03-19",
+    "B085PYNY1Z": "2020-03-30",
+    "B085QB74F6": "2020-03-31",
+    "B085QHDXX8": "2020-04-14",
+    "B085RL4SYK": "2020-03-19",
+    "B085SXRTP8": "2020-04-02",
+    "B085T6ZLPR": "2020-04-14",
+    "B085VVXHQD": "2020-03-22",
+    "B085VWWQV3": "2020-03-17",
+    "B085WZY81C": "2020-04-15",
+    "B085Z99MDG": "2020-04-23",
+    "B085ZFK416": "2020-03-27",
+    "B085ZFM484": "2020-04-18",
+    "B085ZJS3K2": "2020-04-14",
+    "B085ZRJFQ8": "2020-04-18",
+    "B085ZXJTWC": "2020-03-31",
+    "B0861QJ85R": "2020-04-18",
+    "B0863NBY2V": "2020-04-10",
+    "B0863T92QR": "2020-04-11",
+    "B086BNTG18": "2020-04-24",
+    "B086D6FGMX": "2020-04-18",
+    "B086KWS8FY": "2020-03-27",
+    "B086PHBYVX": "2020-04-17",
+    "B086S5K6GQ": "2020-04-22",
+    "B086Y9SMCD": "2020-04-23",
+    "B086YM6F4X": "2020-04-23",
+    "B0871D7HTW": "2020-04-14",
+    "B0876ND3QQ": "2020-04-18"
+   },
+   "results": {
+    "summaries": {
+     "alerts": 165,
+     "campaigns": 390,
+     "captured": 15,
+     "median_lead": 4,
+     "missed": 375
+    },
+    "trajectory_fusion": {
+     "alerts": 165,
+     "campaigns": 390,
+     "captured": 18,
+     "median_lead": 4.0,
+     "missed": 372
+    },
+    "trajectory_logistic": {
+     "alerts": 165,
+     "campaigns": 390,
+     "captured": 13,
+     "median_lead": 4,
+     "missed": 377
+    },
+    "trajectory_tree": {
+     "alerts": 165,
+     "campaigns": 390,
+     "captured": 17,
+     "median_lead": 4,
+     "missed": 373
+    },
+    "tree_cycle": {
+     "alerts": 165,
+     "campaigns": 390,
+     "captured": 19,
+     "median_lead": 3,
+     "missed": 371
+    }
+   },
+   "start": "2020-03-16",
+   "uncertainty": {
+    "block_length": 7,
+    "campaigns": 390,
+    "full_window_campaigns": 312,
+    "methods": {
+     "summaries": {
+      "both": 8,
+      "difference_pp": -1.0256410256410255,
+      "full_window_hits": 14,
+      "interval_pp": [
+       -2.6709716607253102,
+       0.6211663860993398
+      ],
+      "method_only": 7,
+      "reference_only": 11
+     },
+     "trajectory_fusion": {
+      "both": 4,
+      "difference_pp": -0.2564102564102564,
+      "full_window_hits": 16,
+      "interval_pp": [
+       -2.381130063965885,
+       1.8867924528301887
+      ],
+      "method_only": 14,
+      "reference_only": 15
+     },
+     "trajectory_logistic": {
+      "both": 4,
+      "difference_pp": -1.5384615384615385,
+      "full_window_hits": 10,
+      "interval_pp": [
+       -3.5053636110337143,
+       0.9376474056603765
+      ],
+      "method_only": 9,
+      "reference_only": 15
+     },
+     "trajectory_tree": {
+      "both": 5,
+      "difference_pp": -0.5128205128205128,
+      "full_window_hits": 15,
+      "interval_pp": [
+       -2.494629430719656,
+       2.0001253132832075
+      ],
+      "method_only": 12,
+      "reference_only": 14
+     },
+     "tree_cycle": {
+      "both": 19,
+      "difference_pp": 0.0,
+      "full_window_hits": 18,
+      "interval_pp": [
+       0.0,
+       0.0
+      ],
+      "method_only": 0,
+      "reference_only": 0
+     }
+    },
+    "nonempty_replicates": 2000,
+    "recruitment_days": 39,
+    "reference": "tree_cycle",
+    "replicates": 2000,
+    "seed": 1409
+   }
+  },
+  "may": {
+   "classification": {
+    "labeled_positive_days": 1007,
+    "methods": {
+     "no_alerts": {
+      "accuracy": 0.9823050835544466,
+      "f1": 0.0,
+      "fn": 1007,
+      "fp": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "tn": 55902,
+      "tp": 0
+     },
+     "summaries": {
+      "accuracy": 0.9807587552056792,
+      "f1": 0.02839396628216504,
+      "fn": 991,
+      "fp": 104,
+      "precision": 0.13333333333333333,
+      "recall": 0.015888778550148957,
+      "tn": 55798,
+      "tp": 16
+     },
+     "trajectory_fusion": {
+      "accuracy": 0.9805830360751375,
+      "f1": 0.019520851818988466,
+      "fn": 996,
+      "fp": 109,
+      "precision": 0.09166666666666666,
+      "recall": 0.010923535253227408,
+      "tn": 55793,
+      "tp": 11
+     },
+     "trajectory_logistic": {
+      "accuracy": 0.9807236113795709,
+      "f1": 0.026619343389529725,
+      "fn": 992,
+      "fp": 105,
+      "precision": 0.125,
+      "recall": 0.014895729890764648,
+      "tn": 55797,
+      "tp": 15
+     },
+     "trajectory_tree": {
+      "accuracy": 0.9805478922490292,
+      "f1": 0.01774622892635315,
+      "fn": 997,
+      "fp": 110,
+      "precision": 0.08333333333333333,
+      "recall": 0.009930486593843098,
+      "tn": 55792,
+      "tp": 10
+     },
+     "tree_cycle": {
+      "accuracy": 0.9806884675534625,
+      "f1": 0.024844720496894408,
+      "fn": 993,
+      "fp": 106,
+      "precision": 0.11666666666666667,
+      "recall": 0.013902681231380337,
+      "tn": 55796,
+      "tp": 14
+     }
+    },
+    "product_days": 56909
+   },
+   "days": [
+    {
+     "day": "2020-05-01",
+     "queues": {
+      "summaries": [
+       "B07HCKN29G",
+       "B085FSYS9R",
+       "B07W5VC5S2",
+       "B07FP8PG9N",
+       "B082YCTHK1"
+      ],
+      "trajectory_fusion": [
+       "B086YM6F4X",
+       "B083NPW1LF",
+       "B081C5VX35",
+       "B0838GQFNP",
+       "B0821BYWW7"
+      ],
+      "trajectory_logistic": [
+       "B086YM6F4X",
+       "B0838GQFNP",
+       "B083NPW1LF",
+       "B081C5VX35",
+       "B085T5NH38"
+      ],
+      "trajectory_tree": [
+       "B086YM6F4X",
+       "B083NPW1LF",
+       "B081C5VX35",
+       "B07Y37Q3WK",
+       "B07RV6HBJZ"
+      ],
+      "tree_cycle": [
+       "B086PHBYVX",
+       "B085ZRJFQ8",
+       "B085VVXHQD",
+       "B07HCKN29G",
+       "B086YM6F4X"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-02",
+     "queues": {
+      "summaries": [
+       "B0834KGYGX",
+       "B07YXRXX86",
+       "B083Y4XHPY",
+       "B07VJ5VX3S",
+       "B084MJHV34"
+      ],
+      "trajectory_fusion": [
+       "B083Y4XHPY",
+       "B085VDTZDD",
+       "B082DC526F",
+       "B085M5K6CZ",
+       "B0861TKFDH"
+      ],
+      "trajectory_logistic": [
+       "B083Y4XHPY",
+       "B085VDTZDD",
+       "B07KXFBTSM",
+       "B0867XC94S",
+       "B07TYZRGHF"
+      ],
+      "trajectory_tree": [
+       "B083Y4XHPY",
+       "B085VDTZDD",
+       "B07TP6SCWR",
+       "B085M5K6CZ",
+       "B0861TKFDH"
+      ],
+      "tree_cycle": [
+       "B0834KGYGX",
+       "B07VJ5VX3S",
+       "B083Y4XHPY",
+       "B082G62FQ7",
+       "B07D278QQC"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-03",
+     "queues": {
+      "summaries": [
+       "B0867XC94S",
+       "B08127CGGM",
+       "B083FXWBZF",
+       "B07Z6BGJS5",
+       "B07VC83MX1"
+      ],
+      "trajectory_fusion": [
+       "B0869379NP",
+       "B015G0U4RM",
+       "B0867XC94S",
+       "B07VL2RJ27",
+       "B07YDH4PHL"
+      ],
+      "trajectory_logistic": [
+       "B085FSYS9R",
+       "B0869379NP",
+       "B015G0U4RM",
+       "B07VL2RJ27",
+       "B085RB9WFW"
+      ],
+      "trajectory_tree": [
+       "B0869379NP",
+       "B015G0U4RM",
+       "B0867XC94S",
+       "B07YDH4PHL",
+       "B07RLYF79G"
+      ],
+      "tree_cycle": [
+       "B07XP1MN29",
+       "B083TMHQL5",
+       "B0867XC94S",
+       "B08127CGGM",
+       "B082Q1N3ZG"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-04",
+     "queues": {
+      "summaries": [
+       "B07Z9X33MG",
+       "B07YDH4PHL",
+       "B07RQ44ZTX",
+       "B07D278QQC",
+       "B07SX8JJF5"
+      ],
+      "trajectory_fusion": [
+       "B08341H284",
+       "B07Z9X33MG",
+       "B082SPYF1S",
+       "B07K3G5M46",
+       "B085RB9WFW"
+      ],
+      "trajectory_logistic": [
+       "B07YDH4PHL",
+       "B07Z9X33MG",
+       "B085M5K6CZ",
+       "B08341H284",
+       "B082SPYF1S"
+      ],
+      "trajectory_tree": [
+       "B08341H284",
+       "B085Z99MDG",
+       "B07Z9X33MG",
+       "B085RB9WFW",
+       "B082SPYF1S"
+      ],
+      "tree_cycle": [
+       "B07Z9X33MG",
+       "B081175GPQ",
+       "B082HTYTTX",
+       "B082M1X1XT",
+       "B07ZT2ZN5R"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-05",
+     "queues": {
+      "summaries": [
+       "B085PNQ32B",
+       "B0869379NP",
+       "B081175GPQ",
+       "B07XQ67WBS",
+       "B07ZP1Z5LW"
+      ],
+      "trajectory_fusion": [
+       "B07WJ7S74Q",
+       "B086W361ZK",
+       "B07JG5T22X",
+       "B085PNQ32B",
+       "B085VTPQW6"
+      ],
+      "trajectory_logistic": [
+       "B07WJ7S74Q",
+       "B085PNQ32B",
+       "B086W361ZK",
+       "B07JG5T22X",
+       "B082X185SF"
+      ],
+      "trajectory_tree": [
+       "B07WJ7S74Q",
+       "B086W361ZK",
+       "B07JG5T22X",
+       "B084VGN1CQ",
+       "B085VTPQW6"
+      ],
+      "tree_cycle": [
+       "B0869379NP",
+       "B07RL3SY2K",
+       "B07ZP1Z5LW",
+       "B07ZQD24KF",
+       "B084VGN1CQ"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-06",
+     "queues": {
+      "summaries": [
+       "B0866J3BC4",
+       "B07ZH4PT1G",
+       "B0827LDCBN",
+       "B07JLZ193V",
+       "B082SPXD5Z"
+      ],
+      "trajectory_fusion": [
+       "B085NFHS9R",
+       "B081KVY1T7",
+       "B0827LDCBN",
+       "B085QHDXX8",
+       "B082X1R8RT"
+      ],
+      "trajectory_logistic": [
+       "B085NFHS9R",
+       "B0827LDCBN",
+       "B081KVY1T7",
+       "B085QHDXX8",
+       "B071JL95F3"
+      ],
+      "trajectory_tree": [
+       "B085NFHS9R",
+       "B081KVY1T7",
+       "B00004OCNQ",
+       "B085M6YP2F",
+       "B085PNQ32B"
+      ],
+      "tree_cycle": [
+       "B07ZH4PT1G",
+       "B07RV1CB6L",
+       "B081H23N2T",
+       "B0866J3BC4",
+       "B07PMW61SG"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-07",
+     "queues": {
+      "summaries": [
+       "B07P72V1BJ",
+       "B082CZZ1TM",
+       "B083FLFFL9",
+       "B07SZLT23D",
+       "B07CXL3KYB"
+      ],
+      "trajectory_fusion": [
+       "B07TMF6YDS",
+       "B085FYK1YN",
+       "B0861JTTY1",
+       "B07SZLT23D",
+       "B08543PZ9X"
+      ],
+      "trajectory_logistic": [
+       "B0861JTTY1",
+       "B07TMF6YDS",
+       "B085FYK1YN",
+       "B08543PZ9X",
+       "B07SZLT23D"
+      ],
+      "trajectory_tree": [
+       "B07TMF6YDS",
+       "B085FYK1YN",
+       "B082X1R8RT",
+       "B07SZLT23D",
+       "B084VH2J54"
+      ],
+      "tree_cycle": [
+       "B083FLFFL9",
+       "B082CZZ1TM",
+       "B0869MCRPS",
+       "B07P72V1BJ",
+       "B082X1R8RT"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-08",
+     "queues": {
+      "summaries": [
+       "B085NFHS9R",
+       "B085QHDXX8",
+       "B07YKSC5CQ",
+       "B085RTJ8VJ",
+       "B082X1R8RT"
+      ],
+      "trajectory_fusion": [
+       "B085FSYS9R",
+       "B086YM6F4X",
+       "B084VH2J54",
+       "B085RTJ8VJ",
+       "B07J1QHPL5"
+      ],
+      "trajectory_logistic": [
+       "B0869MCRPS",
+       "B07YXRXX86",
+       "B086YM6F4X",
+       "B083DL4N93",
+       "B085T5NH38"
+      ],
+      "trajectory_tree": [
+       "B07RL3SY2K",
+       "B082DC526F",
+       "B085QHDXX8",
+       "B082KFWHS4",
+       "B07J1QHPL5"
+      ],
+      "tree_cycle": [
+       "B085NFHS9R",
+       "B07YKSC5CQ",
+       "B07ZPSXT5L",
+       "B082SPXD5Z",
+       "B07Q1L783P"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-09",
+     "queues": {
+      "summaries": [
+       "B081GVKXLN",
+       "B07YXRXX86",
+       "B07ZF4KXK1",
+       "B083V2XVX2",
+       "B085FSYS9R"
+      ],
+      "trajectory_fusion": [
+       "B07WT8HYNR",
+       "B082DC526F",
+       "B085D7XSCC",
+       "B085CBSCZG",
+       "B084VGKDNV"
+      ],
+      "trajectory_logistic": [
+       "B0867XC94S",
+       "B07WT8HYNR",
+       "B07TYZRGHF",
+       "B085PS1MHM",
+       "B07JLZ193V"
+      ],
+      "trajectory_tree": [
+       "B07WT8HYNR",
+       "B085ZRLVFW",
+       "B0856TTXS1",
+       "B085D7XSCC",
+       "B085FSYS9R"
+      ],
+      "tree_cycle": [
+       "B07JLZ193V",
+       "B081GVKXLN",
+       "B08592TYRJ",
+       "B085PS1MHM",
+       "B07X42FKBZ"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-10",
+     "queues": {
+      "summaries": [
+       "B0852YMHKP",
+       "B082YX9523",
+       "B083BKJF5P",
+       "B0861BK98Y",
+       "B085DZDQ6F"
+      ],
+      "trajectory_fusion": [
+       "B085ZGJJKD",
+       "B07TLCBKJK",
+       "B087N632XG",
+       "B0867XC94S",
+       "B0852YMHKP"
+      ],
+      "trajectory_logistic": [
+       "B085ZGJJKD",
+       "B07TLCBKJK",
+       "B087N632XG",
+       "B0869379NP",
+       "B085FSYS9R"
+      ],
+      "trajectory_tree": [
+       "B07TLCBKJK",
+       "B085ZGJJKD",
+       "B087N632XG",
+       "B0861TKFDH",
+       "B0852YMHKP"
+      ],
+      "tree_cycle": [
+       "B083BKJF5P",
+       "B07L4L5KQH",
+       "B07YXRXX86",
+       "B07XP1MN29",
+       "B0852YMHKP"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-11",
+     "queues": {
+      "summaries": [
+       "B087N632XG",
+       "B07TLCBKJK",
+       "B07YYCCNY9",
+       "B086YM6F4X",
+       "B08121CC2G"
+      ],
+      "trajectory_fusion": [
+       "B085RJ5VXF",
+       "B07W4H5116",
+       "B07RL3SY2K",
+       "B086D6FGMX",
+       "B0861TKFDH"
+      ],
+      "trajectory_logistic": [
+       "B085RJ5VXF",
+       "B07W4H5116",
+       "B085DK5P5D",
+       "B0838GQFNP",
+       "B085RTJ8VJ"
+      ],
+      "trajectory_tree": [
+       "B085RJ5VXF",
+       "B07W4H5116",
+       "B085S7S2N6",
+       "B082YX9523",
+       "B086BNTG18"
+      ],
+      "tree_cycle": [
+       "B07ZB8779X",
+       "B087N632XG",
+       "B07TLCBKJK",
+       "B0838GQFNP",
+       "B085RTJ8VJ"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-12",
+     "queues": {
+      "summaries": [
+       "B085ZGJJKD",
+       "B07RF8PQ1R",
+       "B08341H284",
+       "B07GMRMCJ5",
+       "B07W4H5116"
+      ],
+      "trajectory_fusion": [
+       "B0868PYN2Q",
+       "B08341H284",
+       "B07WJ7S74Q",
+       "B085M6YP2F",
+       "B085DK5P5D"
+      ],
+      "trajectory_logistic": [
+       "B0868PYN2Q",
+       "B08341H284",
+       "B07WJ7S74Q",
+       "B07RF8PQ1R",
+       "B083NPW1LF"
+      ],
+      "trajectory_tree": [
+       "B0868PYN2Q",
+       "B086QSPN3Y",
+       "B085DK5P5D",
+       "B07H8D5VFD",
+       "B085VTPQW6"
+      ],
+      "tree_cycle": [
+       "B07SL4NSS1",
+       "B085ZGJJKD",
+       "B081KWBMZ4",
+       "B07RF8PQ1R",
+       "B07NY9H3GP"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-13",
+     "queues": {
+      "summaries": [
+       "B07ZGBKCHJ",
+       "B07MG3JS3W",
+       "B082SPXD5Z",
+       "B07JLZ193V",
+       "B07XJ42NRV"
+      ],
+      "trajectory_fusion": [
+       "B07ZGBKCHJ",
+       "B07PFNC92M",
+       "B081KVY1T7",
+       "B0821NG44W",
+       "B07RF8PQ1R"
+      ],
+      "trajectory_logistic": [
+       "B07ZGBKCHJ",
+       "B081KVY1T7",
+       "B07PFNC92M",
+       "B085NFHS9R",
+       "B0852YMHKP"
+      ],
+      "trajectory_tree": [
+       "B07ZGBKCHJ",
+       "B08341H284",
+       "B085M6YP2F",
+       "B07D3BZLSJ",
+       "B07PFNC92M"
+      ],
+      "tree_cycle": [
+       "B07RZW8B2F",
+       "B082YX9523",
+       "B07PMW61SG",
+       "B07TJDS27J",
+       "B0863NBY2V"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-14",
+     "queues": {
+      "summaries": [
+       "B07VFH641Z",
+       "B07QVXT98X",
+       "B07JB48B6K",
+       "B07HCKN29G",
+       "B083NPT362"
+      ],
+      "trajectory_fusion": [
+       "B085TL541Z",
+       "B07Q9L8DL4",
+       "B087BZYG1L",
+       "B085B1R3GG",
+       "B0851CL9HM"
+      ],
+      "trajectory_logistic": [
+       "B085TL541Z",
+       "B07Q9L8DL4",
+       "B087BZYG1L",
+       "B085B1R3GG",
+       "B086W361ZK"
+      ],
+      "trajectory_tree": [
+       "B07Q9L8DL4",
+       "B085TL541Z",
+       "B087BZYG1L",
+       "B085B1R3GG",
+       "B0821NG44W"
+      ],
+      "tree_cycle": [
+       "B07VFH641Z",
+       "B085D7XSCC",
+       "B07QVXT98X",
+       "B07JB48B6K",
+       "B07YWZ8TB9"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-15",
+     "queues": {
+      "summaries": [
+       "B083XBG1L9",
+       "B085RTJ8VJ",
+       "B0833ZCKPQ",
+       "B07MFD73GW",
+       "B07WJ7S74Q"
+      ],
+      "trajectory_fusion": [
+       "B07Y3TR6QP",
+       "B083WLVZB1",
+       "B087G6QC7C",
+       "B084ZPMMB9",
+       "B085XGNS15"
+      ],
+      "trajectory_logistic": [
+       "B07Y3TR6QP",
+       "B083WLVZB1",
+       "B087G6QC7C",
+       "B084ZPMMB9",
+       "B085XGNS15"
+      ],
+      "trajectory_tree": [
+       "B083WLVZB1",
+       "B07Y3TR6QP",
+       "B087G6QC7C",
+       "B084ZPMMB9",
+       "B085XGNS15"
+      ],
+      "tree_cycle": [
+       "B07ZGBKCHJ",
+       "B083WLVZB1",
+       "B07V26RPFV",
+       "B083XBG1L9",
+       "B0833ZCKPQ"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-16",
+     "queues": {
+      "summaries": [
+       "B08127CGGM",
+       "B083Y4XHPY",
+       "B07N1GBV55",
+       "B07RWZ6GHP",
+       "B07ZH4PT1G"
+      ],
+      "trajectory_fusion": [
+       "B07RWZ6GHP",
+       "B07V3VF4HF",
+       "B083GLQDNX",
+       "B087C16GBG",
+       "B07W6XQN7Z"
+      ],
+      "trajectory_logistic": [
+       "B07RWZ6GHP",
+       "B07V3VF4HF",
+       "B083GLQDNX",
+       "B087C16GBG",
+       "B083Y4XHPY"
+      ],
+      "trajectory_tree": [
+       "B07RWZ6GHP",
+       "B07V3VF4HF",
+       "B083GLQDNX",
+       "B087C16GBG",
+       "B07W6XQN7Z"
+      ],
+      "tree_cycle": [
+       "B07RWZ6GHP",
+       "B07WT8HYNR",
+       "B07Y18V991",
+       "B083Y4XHPY",
+       "B07N1GBV55"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-17",
+     "queues": {
+      "summaries": [
+       "B074HX6VKV",
+       "B07V7CRTTR",
+       "B07SVT5NMQ",
+       "B086MCNT4L",
+       "B07GKY6N3Q"
+      ],
+      "trajectory_fusion": [
+       "B07SVT5NMQ",
+       "B086MCNT4L",
+       "B0811Z4DQS",
+       "B086V3FMCL",
+       "B087QMK4SR"
+      ],
+      "trajectory_logistic": [
+       "B087N632XG",
+       "B07SVT5NMQ",
+       "B086MCNT4L",
+       "B0811Z4DQS",
+       "B086V3FMCL"
+      ],
+      "trajectory_tree": [
+       "B07SVT5NMQ",
+       "B086MCNT4L",
+       "B0811Z4DQS",
+       "B086V3FMCL",
+       "B07WKDQHVQ"
+      ],
+      "tree_cycle": [
+       "B083V1BK2V",
+       "B07SVT5NMQ",
+       "B074HX6VKV",
+       "B07V7CRTTR",
+       "B086MCNT4L"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-18",
+     "queues": {
+      "summaries": [
+       "B087BZYG1L",
+       "B087N632XG",
+       "B083XG2KGZ",
+       "B086V3FMCL",
+       "B085D7XSCC"
+      ],
+      "trajectory_fusion": [
+       "B07ZVCSMQD",
+       "B079K5BXFK",
+       "B0876BN2V6",
+       "B086BDYJDX",
+       "B07R8T1DFH"
+      ],
+      "trajectory_logistic": [
+       "B085WJ1KPR",
+       "B07ZVCSMQD",
+       "B085ZGJJKD",
+       "B079K5BXFK",
+       "B0876BN2V6"
+      ],
+      "trajectory_tree": [
+       "B07ZVCSMQD",
+       "B079K5BXFK",
+       "B08832G589",
+       "B0876BN2V6",
+       "B086BDYJDX"
+      ],
+      "tree_cycle": [
+       "B087N632XG",
+       "B087BZYG1L",
+       "B087C16GBG",
+       "B07PG6X3C4",
+       "B085VWWQV3"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-19",
+     "queues": {
+      "summaries": [
+       "B0839B6FCL",
+       "B07Z6BGJS5",
+       "B087C16GBG",
+       "B07TLCBKJK",
+       "B085WJ1KPR"
+      ],
+      "trajectory_fusion": [
+       "B0839B6FCL",
+       "B085TCLTH1",
+       "B086BWLX7W",
+       "B087MY4N7M",
+       "B0868PYN2Q"
+      ],
+      "trajectory_logistic": [
+       "B0839B6FCL",
+       "B087QMK4SR",
+       "B085TCLTH1",
+       "B0868PYN2Q",
+       "B07TLCBKJK"
+      ],
+      "trajectory_tree": [
+       "B0839B6FCL",
+       "B085TCLTH1",
+       "B087QMK4SR",
+       "B07R8T1DFH",
+       "B087MY4N7M"
+      ],
+      "tree_cycle": [
+       "B0839B6FCL",
+       "B07QK4ZPS6",
+       "B081V8788F",
+       "B07ZKS153H",
+       "B085WJ1KPR"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-20",
+     "queues": {
+      "summaries": [
+       "B086BDYJDX",
+       "B07RS2NV9J",
+       "B07ZGBKCHJ",
+       "B082DC526F",
+       "B082D7FK4L"
+      ],
+      "trajectory_fusion": [
+       "B081JQHGGQ",
+       "B085TMKZGF",
+       "B07XCVXJBL",
+       "B07PMKCTDG",
+       "B07ZGBKCHJ"
+      ],
+      "trajectory_logistic": [
+       "B086BDYJDX",
+       "B07ZGBKCHJ",
+       "B081JQHGGQ",
+       "B085TMKZGF",
+       "B07XCVXJBL"
+      ],
+      "trajectory_tree": [
+       "B081JQHGGQ",
+       "B085TMKZGF",
+       "B07WNFM8LS",
+       "B07XCVXJBL",
+       "B07PMKCTDG"
+      ],
+      "tree_cycle": [
+       "B086BDYJDX",
+       "B01DNMRUIQ",
+       "B084FDVBJB",
+       "B0812GK8NB",
+       "B0851XGQ9F"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-21",
+     "queues": {
+      "summaries": [
+       "B07QVXT98X",
+       "B07VFH641Z",
+       "B07ZF8X26C",
+       "B085TCLTH1",
+       "B086WXBHM5"
+      ],
+      "trajectory_fusion": [
+       "B087JCH3WL",
+       "B0881K1K7Q",
+       "B087BZYG1L",
+       "B07TJDS27J",
+       "B07TLCBKJK"
+      ],
+      "trajectory_logistic": [
+       "B087BZYG1L",
+       "B087JCH3WL",
+       "B0881K1K7Q",
+       "B086WXBHM5",
+       "B085NFHS9R"
+      ],
+      "trajectory_tree": [
+       "B087JCH3WL",
+       "B0881K1K7Q",
+       "B087R7JN83",
+       "B086BWLX7W",
+       "B07QZPDRW8"
+      ],
+      "tree_cycle": [
+       "B07PMZV12M",
+       "B07RLYF79G",
+       "B07XQZ4TF3",
+       "B07ZF8X26C",
+       "B07QVXT98X"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-22",
+     "queues": {
+      "summaries": [
+       "B0881K1K7Q",
+       "B085X8MZXG",
+       "B0833ZCKPQ",
+       "B0851XGQ9F",
+       "B07DJ6BG3T"
+      ],
+      "trajectory_fusion": [
+       "B0836VV4J5",
+       "B0711576G9",
+       "B085VD1G4T",
+       "B083WLVZB1",
+       "B082DC526F"
+      ],
+      "trajectory_logistic": [
+       "B0836VV4J5",
+       "B0711576G9",
+       "B085VD1G4T",
+       "B086BWLX7W",
+       "B083WLVZB1"
+      ],
+      "trajectory_tree": [
+       "B0836VV4J5",
+       "B0711576G9",
+       "B085VD1G4T",
+       "B07RL1T35R",
+       "B07RL3SY2K"
+      ],
+      "tree_cycle": [
+       "B01MTLEKNA",
+       "B08127CGGM",
+       "B0836VV4J5",
+       "B085X8MZXG",
+       "B07VFH641Z"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-23",
+     "queues": {
+      "summaries": [
+       "B083XYXFV6",
+       "B0714J2X7T",
+       "B07VRLMVY2",
+       "B07XCBLMXR",
+       "B07VL7GNL4"
+      ],
+      "trajectory_fusion": [
+       "B07Q9L8DL4",
+       "B086WXBHM5",
+       "B07RWZ6GHP",
+       "B083Y4XHPY",
+       "B07ZF8X26C"
+      ],
+      "trajectory_logistic": [
+       "B083Y4XHPY",
+       "B082DC526F",
+       "B0819JXL7X",
+       "B07RWZ6GHP",
+       "B07RS2NV9J"
+      ],
+      "trajectory_tree": [
+       "B07Q9L8DL4",
+       "B083WLVZB1",
+       "B085FYK1YN",
+       "B07RWZ6GHP",
+       "B0856TTXS1"
+      ],
+      "tree_cycle": [
+       "B083XYXFV6",
+       "B086WXBHM5",
+       "B07VRLMVY2",
+       "B086BWLX7W",
+       "B07RS2NV9J"
+      ]
+     }
+    },
+    {
+     "day": "2020-05-24",
+     "queues": {
+      "summaries": [
+       "B07R3CPJR9",
+       "B083Y4XHPY",
+       "B086MCNT4L",
+       "B07XQZ4TF3",
+       "B07SVT5NMQ"
+      ],
+      "trajectory_fusion": [
+       "B085ZYRGHR",
+       "B086V3FMCL",
+       "B07SVT5NMQ",
+       "B087QMK4SR",
+       "B07PDQSKM4"
+      ],
+      "trajectory_logistic": [
+       "B085ZYRGHR",
+       "B086MCNT4L",
+       "B07SVT5NMQ",
+       "B086V3FMCL",
+       "B085FSYS9R"
+      ],
+      "trajectory_tree": [
+       "B085ZYRGHR",
+       "B074Y1TCJK",
+       "B07CR7Z7KG",
+       "B07YHHVXZ3",
+       "B086V3FMCL"
+      ],
+      "tree_cycle": [
+       "B07R3CPJR9",
+       "B082CXYD36",
+       "B087JCH3WL",
+       "B085ZYRGHR",
+       "B0868PYN2Q"
+      ]
+     }
+    }
+   ],
+   "end": "2020-05-24",
+   "folds": [
+    {
+     "first": "2020-05-01",
+     "last": "2020-05-07",
+     "last_mature_label": "2020-04-30",
+     "train_end": "2020-04-23"
+    },
+    {
+     "first": "2020-05-08",
+     "last": "2020-05-14",
+     "last_mature_label": "2020-05-07",
+     "train_end": "2020-04-30"
+    },
+    {
+     "first": "2020-05-15",
+     "last": "2020-05-21",
+     "last_mature_label": "2020-05-14",
+     "train_end": "2020-05-07"
+    },
+    {
+     "first": "2020-05-22",
+     "last": "2020-05-24",
+     "last_mature_label": "2020-05-21",
+     "train_end": "2020-05-14"
+    }
+   ],
+   "outcomes": {
+    "B01G4NMIZG": "2020-05-14",
+    "B01HCKQG7G": "2020-05-15",
+    "B06XBZQ3HX": "2020-05-11",
+    "B0714J2X7T": "2020-05-30",
+    "B074Y1TCJK": "2020-05-07",
+    "B075GGR33H": "2020-05-29",
+    "B07CPQ39R8": "2020-05-21",
+    "B07CR7Z7KG": "2020-05-07",
+    "B07DKDNMS3": "2020-05-02",
+    "B07DVL7F9M": "2020-05-19",
+    "B07F59HQRC": "2020-05-03",
+    "B07FCNYND8": "2020-05-02",
+    "B07FFSL9G2": "2020-05-06",
+    "B07FP8PG9N": "2020-05-03",
+    "B07G8WC2QF": "2020-05-20",
+    "B07GZ8HQZD": "2020-05-07",
+    "B07HHXDT1N": "2020-05-02",
+    "B07KBWN8L1": "2020-05-19",
+    "B07KC7D7S4": "2020-05-14",
+    "B07MGRDDR2": "2020-05-29",
+    "B07MGYP8TK": "2020-05-30",
+    "B07MPMRN8V": "2020-05-23",
+    "B07MSFS3P5": "2020-05-30",
+    "B07NL2YQSN": "2020-05-07",
+    "B07NQJQZND": "2020-05-15",
+    "B07NWCRBFQ": "2020-05-07",
+    "B07NY9H3GP": "2020-05-14",
+    "B07P396KTC": "2020-05-07",
+    "B07P994BB2": "2020-05-30",
+    "B07PDQSKM4": "2020-05-15",
+    "B07PFNC92M": "2020-05-08",
+    "B07PMKCTDG": "2020-05-07",
+    "B07PMW61SG": "2020-05-14",
+    "B07PXGL587": "2020-05-02",
+    "B07Q9L8DL4": "2020-05-07",
+    "B07QGVZXQF": "2020-05-09",
+    "B07QH46GXD": "2020-05-07",
+    "B07QK4ZPS6": "2020-05-08",
+    "B07QP6ZX55": "2020-05-13",
+    "B07QR5YKW4": "2020-05-29",
+    "B07QVXT98X": "2020-05-13",
+    "B07QZC83GS": "2020-05-16",
+    "B07QZPDRW8": "2020-05-07",
+    "B07R65Q9X7": "2020-05-02",
+    "B07RF8PQ1R": "2020-05-02",
+    "B07RJT3TK1": "2020-05-23",
+    "B07RL3SY2K": "2020-05-02",
+    "B07RLYF79G": "2020-05-13",
+    "B07RS2NV9J": "2020-05-13",
+    "B07RTWKQ7P": "2020-05-30",
+    "B07RWZ6GHP": "2020-05-08",
+    "B07RZ3VDBV": "2020-05-30",
+    "B07S7WCN2J": "2020-05-16",
+    "B07SBM5TZH": "2020-05-08",
+    "B07SL4NSS1": "2020-05-13",
+    "B07SLQ4DM5": "2020-05-06",
+    "B07SLR4SKQ": "2020-05-02",
+    "B07SV5MGDB": "2020-05-29",
+    "B07SVT5NMQ": "2020-05-21",
+    "B07SX6GSM7": "2020-05-12",
+    "B07SX8JJF5": "2020-05-16",
+    "B07T1Q5KRD": "2020-05-02",
+    "B07T326DPF": "2020-05-30",
+    "B07TC3JFJB": "2020-05-19",
+    "B07TD4NX6G": "2020-05-23",
+    "B07TF8N6GH": "2020-05-02",
+    "B07TLCBKJK": "2020-05-13",
+    "B07TS5RYML": "2020-05-18",
+    "B07TXF6CGB": "2020-05-23",
+    "B07TXNL5VH": "2020-05-16",
+    "B07TZ4FL9Z": "2020-05-02",
+    "B07V26RPFV": "2020-05-02",
+    "B07V2MLVQH": "2020-05-21",
+    "B07V6X7DW1": "2020-05-07",
+    "B07V7CRTTR": "2020-05-05",
+    "B07VC83MX1": "2020-05-02",
+    "B07VK5J944": "2020-05-07",
+    "B07VL1668Q": "2020-05-23",
+    "B07VQ7VT28": "2020-05-02",
+    "B07VR45Y4N": "2020-05-07",
+    "B07VRLMVY2": "2020-05-30",
+    "B07VVFWT1M": "2020-05-07",
+    "B07W4H5116": "2020-05-16",
+    "B07W8TQ2QL": "2020-05-23",
+    "B07WFS7MJG": "2020-05-13",
+    "B07WFXVPZC": "2020-05-26",
+    "B07WK85KSW": "2020-05-02",
+    "B07WKDQHVQ": "2020-05-12",
+    "B07WMQ39W1": "2020-05-07",
+    "B07WNFM8LS": "2020-05-07",
+    "B07WPX8TTC": "2020-05-21",
+    "B07WRVKCVV": "2020-05-02",
+    "B07WS4XS76": "2020-05-30",
+    "B07WT8HYNR": "2020-05-13",
+    "B07WTCS9VK": "2020-05-20",
+    "B07WYXMMMC": "2020-05-16",
+    "B07X9TNKQP": "2020-05-16",
+    "B07XCBLMXR": "2020-05-30",
+    "B07XCWRF4S": "2020-05-11",
+    "B07XCWST8Q": "2020-05-12",
+    "B07XD7M544": "2020-05-29",
+    "B07XDBLQJ2": "2020-05-23",
+    "B07XLMKXLM": "2020-05-29",
+    "B07XNVL96M": "2020-05-16",
+    "B07XP7G4X7": "2020-05-16",
+    "B07XXXRMKX": "2020-05-08",
+    "B07Y18V991": "2020-05-16",
+    "B07Y1VYMHH": "2020-05-30",
+    "B07YHB9T41": "2020-05-13",
+    "B07YHHVXZ3": "2020-05-07",
+    "B07YKSC5CQ": "2020-05-15",
+    "B07YWZ8TB9": "2020-05-02",
+    "B07YXRXX86": "2020-05-14",
+    "B07YY7ZDTG": "2020-05-21",
+    "B07Z3R9KLD": "2020-05-22",
+    "B07Z61L7QN": "2020-05-18",
+    "B07Z8WQ7DN": "2020-05-23",
+    "B07ZF4TYDD": "2020-05-23",
+    "B07ZFSBRSK": "2020-05-20",
+    "B07ZGBKCHJ": "2020-05-28",
+    "B07ZHN8YRZ": "2020-05-03",
+    "B07ZHZ3PVL": "2020-05-23",
+    "B07ZLNGJB9": "2020-05-16",
+    "B07ZLW1KGD": "2020-05-30",
+    "B07ZLW8ST3": "2020-05-30",
+    "B07ZPYS51Z": "2020-05-02",
+    "B07ZT8D5PN": "2020-05-23",
+    "B07ZVCSMQD": "2020-05-21",
+    "B07ZVM9FBH": "2020-05-13",
+    "B07ZWY6R4V": "2020-05-02",
+    "B08111WW8Z": "2020-05-30",
+    "B0811YRCHJ": "2020-05-02",
+    "B0811Z4DQS": "2020-05-07",
+    "B08127CGGM": "2020-05-16",
+    "B0815RBFHH": "2020-05-16",
+    "B0815TCBTV": "2020-05-16",
+    "B0817XB869": "2020-05-29",
+    "B0819JXL7X": "2020-05-30",
+    "B081CFP46Z": "2020-05-26",
+    "B081JQHGGQ": "2020-05-30",
+    "B081KWBMZ4": "2020-05-02",
+    "B081NG6661": "2020-05-16",
+    "B081SK57DP": "2020-05-13",
+    "B081T1TQYG": "2020-05-20",
+    "B081T898X9": "2020-05-16",
+    "B081YFLF22": "2020-05-30",
+    "B081YQYVS3": "2020-05-16",
+    "B081ZT3Q77": "2020-05-30",
+    "B0821DPRS7": "2020-05-30",
+    "B082227JPK": "2020-05-07",
+    "B0829V8FYJ": "2020-05-13",
+    "B082D7FK4L": "2020-05-13",
+    "B082DC526F": "2020-05-30",
+    "B082F4MFJP": "2020-05-07",
+    "B082F65KF8": "2020-05-16",
+    "B082GSZ14L": "2020-05-02",
+    "B082HTYTTX": "2020-05-20",
+    "B082KFWHS4": "2020-05-05",
+    "B082M1KR67": "2020-05-23",
+    "B082NRC1W6": "2020-05-04",
+    "B082SPYF1S": "2020-05-08",
+    "B082VT4BST": "2020-05-19",
+    "B082WBDLQR": "2020-05-02",
+    "B082WSQXDM": "2020-05-07",
+    "B082X185SF": "2020-05-13",
+    "B082X6L813": "2020-05-22",
+    "B082YX9523": "2020-05-30",
+    "B082Z8RX98": "2020-05-20",
+    "B0832Q1FSQ": "2020-05-16",
+    "B0832SN86Z": "2020-05-20",
+    "B0833379F6": "2020-05-02",
+    "B0834XC5CW": "2020-05-15",
+    "B08353DNT3": "2020-05-28",
+    "B0836CH7TG": "2020-05-08",
+    "B0836QVLD3": "2020-05-30",
+    "B0836VV4J5": "2020-05-15",
+    "B0837THTX1": "2020-05-20",
+    "B0838WY6VP": "2020-05-07",
+    "B0839B6FCL": "2020-05-10",
+    "B0839CMX9X": "2020-05-22",
+    "B0839DT54C": "2020-05-16",
+    "B0839DX9T4": "2020-05-15",
+    "B083BKJF5P": "2020-05-22",
+    "B083DFWPBY": "2020-05-07",
+    "B083FW3RWJ": "2020-05-20",
+    "B083GNJ6R1": "2020-05-08",
+    "B083HBCVKL": "2020-05-07",
+    "B083HY668N": "2020-05-08",
+    "B083JZ9PJL": "2020-05-02",
+    "B083K9Q6TT": "2020-05-14",
+    "B083LN47G5": "2020-05-20",
+    "B083LYCB4H": "2020-05-20",
+    "B083LZY5CB": "2020-05-30",
+    "B083M7HJTR": "2020-05-28",
+    "B083NJ1XS3": "2020-05-30",
+    "B083NPT362": "2020-05-07",
+    "B083NPW1LF": "2020-05-23",
+    "B083P6HPKT": "2020-05-27",
+    "B083PYLWKZ": "2020-05-22",
+    "B083Q83TJQ": "2020-05-19",
+    "B083SJBJ42": "2020-05-13",
+    "B083SQSLBJ": "2020-05-02",
+    "B083TLJH5L": "2020-05-16",
+    "B083V1BK2V": "2020-05-16",
+    "B083WLVZB1": "2020-05-14",
+    "B083XYXFV6": "2020-05-28",
+    "B083Y4XHPY": "2020-05-08",
+    "B084FDVBJB": "2020-05-30",
+    "B084P98MT9": "2020-05-15",
+    "B084SSWJ4Q": "2020-05-07",
+    "B084WSXBP9": "2020-05-16",
+    "B084X7F8R5": "2020-05-16",
+    "B0851XGQ9F": "2020-05-07",
+    "B0852XKR41": "2020-05-26",
+    "B08543PZ9X": "2020-05-16",
+    "B08546GWF4": "2020-05-30",
+    "B085473SY2": "2020-05-21",
+    "B0855KPPDC": "2020-05-20",
+    "B0856Y2JRR": "2020-05-12",
+    "B08571QG5L": "2020-05-17",
+    "B08572YYLX": "2020-05-07",
+    "B08592QLPB": "2020-05-22",
+    "B085CD2KBM": "2020-05-16",
+    "B085D7XSCC": "2020-05-07",
+    "B085DLTPQQ": "2020-05-30",
+    "B085F2D1W8": "2020-05-29",
+    "B085G943DR": "2020-05-13",
+    "B085HLN497": "2020-05-20",
+    "B085L6HT76": "2020-05-30",
+    "B085L85HNY": "2020-05-12",
+    "B085M6YP2F": "2020-05-21",
+    "B085NFHS9R": "2020-05-30",
+    "B085NG77D6": "2020-05-30",
+    "B085NGY4BG": "2020-05-30",
+    "B085PS1MHM": "2020-05-03",
+    "B085RJ5VXF": "2020-05-30",
+    "B085RTJ8VJ": "2020-05-13",
+    "B085RYJJV8": "2020-05-27",
+    "B085RZ62K8": "2020-05-22",
+    "B085S7S2N6": "2020-05-30",
+    "B085T5NH38": "2020-05-02",
+    "B085TCLTH1": "2020-05-28",
+    "B085TKWZR6": "2020-05-30",
+    "B085TL541Z": "2020-05-08",
+    "B085VD1G4T": "2020-05-19",
+    "B085WJ1KPR": "2020-05-15",
+    "B085WQKN1K": "2020-05-15",
+    "B085X8MZXG": "2020-05-26",
+    "B085Y64SMG": "2020-05-29",
+    "B085ZGJJKD": "2020-05-03",
+    "B085ZMGNNM": "2020-05-10",
+    "B085ZRJWLD": "2020-05-22",
+    "B085ZRLVFW": "2020-05-02",
+    "B085ZYRGHR": "2020-05-22",
+    "B0861JTTY1": "2020-05-20",
+    "B08661JXW6": "2020-05-30",
+    "B0868GLGTJ": "2020-05-22",
+    "B0868PYN2Q": "2020-05-30",
+    "B086BDYJDX": "2020-05-29",
+    "B086BWLX7W": "2020-05-22",
+    "B086CBLW4C": "2020-05-08",
+    "B086GRV53K": "2020-05-30",
+    "B086JRNTYJ": "2020-05-16",
+    "B086JY9ZQG": "2020-05-29",
+    "B086MCNT4L": "2020-05-30",
+    "B086VZT21K": "2020-05-30",
+    "B086W361ZK": "2020-05-22",
+    "B086WF4MXK": "2020-05-30",
+    "B086WXBHM5": "2020-05-15",
+    "B0871LB7VW": "2020-05-27",
+    "B0872YZ9LG": "2020-05-23",
+    "B0876BN2V6": "2020-05-30",
+    "B087BT3VGR": "2020-05-14",
+    "B087BZYG1L": "2020-05-14",
+    "B087C16GBG": "2020-05-16",
+    "B087JCH3WL": "2020-05-23",
+    "B087MY4N7M": "2020-05-15",
+    "B087N632XG": "2020-05-18",
+    "B087NS8YXM": "2020-05-23",
+    "B087QMK4SR": "2020-05-29",
+    "B087R7JN83": "2020-05-23",
+    "B087R9RYSP": "2020-05-15",
+    "B087WLQW36": "2020-05-16",
+    "B087WRBXNG": "2020-05-22",
+    "B087YB3M4R": "2020-05-30",
+    "B0881K1K7Q": "2020-05-18",
+    "B0887VNXNT": "2020-05-20",
+    "B08887VRV5": "2020-05-29",
+    "B088BPKQSP": "2020-05-23",
+    "B088CWH181": "2020-05-30",
+    "B088FTKVRS": "2020-05-16",
+    "B088K2Y7C7": "2020-05-30"
+   },
+   "results": {
+    "summaries": {
+     "alerts": 120,
+     "campaigns": 292,
+     "captured": 16,
+     "median_lead": 5.5,
+     "missed": 276
+    },
+    "trajectory_fusion": {
+     "alerts": 120,
+     "campaigns": 292,
+     "captured": 11,
+     "median_lead": 4,
+     "missed": 281
+    },
+    "trajectory_logistic": {
+     "alerts": 120,
+     "campaigns": 292,
+     "captured": 15,
+     "median_lead": 4,
+     "missed": 277
+    },
+    "trajectory_tree": {
+     "alerts": 120,
+     "campaigns": 292,
+     "captured": 10,
+     "median_lead": 3.5,
+     "missed": 282
+    },
+    "tree_cycle": {
+     "alerts": 120,
+     "campaigns": 292,
+     "captured": 14,
+     "median_lead": 4.0,
+     "missed": 278
+    }
+   },
+   "start": "2020-05-01",
+   "uncertainty": {
+    "block_length": 7,
+    "campaigns": 292,
+    "full_window_campaigns": 156,
+    "methods": {
+     "summaries": {
+      "both": 10,
+      "difference_pp": 0.684931506849315,
+      "full_window_hits": 8,
+      "interval_pp": [
+       -2.040990457616494,
+       2.981254895605433
+      ],
+      "method_only": 6,
+      "reference_only": 4
+     },
+     "trajectory_fusion": {
+      "both": 4,
+      "difference_pp": -1.0273972602739727,
+      "full_window_hits": 10,
+      "interval_pp": [
+       -3.966061873285669,
+       2.3346303501945527
+      ],
+      "method_only": 7,
+      "reference_only": 10
+     },
+     "trajectory_logistic": {
+      "both": 6,
+      "difference_pp": 0.3424657534246575,
+      "full_window_hits": 11,
+      "interval_pp": [
+       -1.9015048876068936,
+       2.3570349160900332
+      ],
+      "method_only": 9,
+      "reference_only": 8
+     },
+     "trajectory_tree": {
+      "both": 3,
+      "difference_pp": -1.36986301369863,
+      "full_window_hits": 10,
+      "interval_pp": [
+       -5.047824835876886,
+       3.030591081921879
+      ],
+      "method_only": 7,
+      "reference_only": 11
+     },
+     "tree_cycle": {
+      "both": 14,
+      "difference_pp": 0.0,
+      "full_window_hits": 10,
+      "interval_pp": [
+       0.0,
+       0.0
+      ],
+      "method_only": 0,
+      "reference_only": 0
+     }
+    },
+    "nonempty_replicates": 2000,
+    "recruitment_days": 30,
+    "reference": "tree_cycle",
+    "replicates": 2000,
+    "seed": 1409
+   }
+  }
+ },
+ "selected": "trajectory_fusion"
+}
