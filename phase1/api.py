@@ -13,6 +13,9 @@ from phase1.prepare import ROOT,EPOCH
 
 app=FastAPI(title="Amazon review baseline",version="0.3")
 
+from product_benchmark.api import router as product_benchmark_router
+app.include_router(product_benchmark_router)
+
 class Query(BaseModel):
     reviewer: str=Field(min_length=1,max_length=150)
     product: str=Field(min_length=1,max_length=150)
@@ -64,7 +67,8 @@ def predict(q:Query):
 
 @app.get("/",response_class=HTMLResponse)
 def dashboard():
-    return (ROOT/"frontend/phase1/index.html").read_text(encoding="utf8")
+    page = (ROOT/"frontend/phase1/index.html").read_text(encoding="utf8")
+    return HTMLResponse(page,headers={"Cache-Control":"no-store"})
 
 from phase1.dashboard import router as dashboard_router
 app.include_router(dashboard_router)

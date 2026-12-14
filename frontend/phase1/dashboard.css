@@ -10,14 +10,14 @@
 body {font-size:1rem}
 .app-container {height:100dvh}
 .sidebar {width:238px;background:#fbfbfe;color:#40465b;border-right:1px solid var(--border-color)}
-.sidebar-header {padding:23px 19px;border-color:var(--border-color)}
-.sidebar .logo {width:42px;height:42px;border-radius:13px;background:#40328d;color:white}
+.sidebar-header {padding:20px 14px;gap:10px;border-color:var(--border-color)}
+.sidebar .logo {width:42px;height:42px;flex-shrink:0;border-radius:13px;background:#40328d;color:white}
 .sidebar .logo .icon {font-size:20px}
 .sidebar-header h1 {color:#211d3a;font-size:1.12rem;letter-spacing:-.045em}
 .sidebar-header .badge {background:none;color:#686780;text-transform:none;letter-spacing:0;padding:0;font-size:.8rem}
 .sidebar-nav {padding:7px 14px 18px}
 .nav-group {margin:20px 10px 8px;text-transform:uppercase;letter-spacing:.11em;font-weight:650;font-size:.75rem;color:#666a80}
-.sidebar .nav-item {font-size:.91rem;color:#42495e;padding:10px;border-radius:8px}
+.sidebar .nav-item {font-size:.91rem;color:#42495e;padding:10px;border-radius:8px;transition:none}
 .sidebar .nav-item:hover {background:#eeedf6;color:#352663}
 .sidebar .nav-item.active {background:#eae6ff;color:#483397;box-shadow:none;font-weight:650}
 .sidebar-footer {border-color:var(--border-color)}
@@ -75,6 +75,7 @@ body {font-size:1rem}
 .data-table td {font-size:.9rem}
 #network,#campaign-graph {background-color:#f6f5fa;background-image:radial-gradient(#d1cce0 1px,transparent 1px);background-size:15px 15px;border-radius:10px}
 :focus-visible {outline:3px solid #8c75cd;outline-offset:3px}
-@media(max-width:950px){.sidebar{width:202px}.edge-preview{flex-basis:160px}.edge-line{width:36px}}
+@media(max-width:950px){.sidebar{width:202px}.sidebar-header{padding:16px 10px;gap:8px}.sidebar .logo{width:36px;height:36px}.sidebar-header h1{font-size:1rem}.sidebar-header .badge{font-size:.72rem}.edge-preview{flex-basis:160px}.edge-line{width:36px}}
+@media(max-height:570px){.sidebar-footer{display:none}.sidebar-header{padding-block:8px}.sidebar-nav{min-height:0}}
 @media(max-width:740px){.topbar{height:62px}.app-container.open .sidebar{top:62px;box-shadow:7px 5px 22px #14132935}.edge-preview{display:none}#tab-anomaly-detection .pair{grid-template-columns:1fr}.card-body,.card-header{padding-left:15px;padding-right:15px}.investigation-head{padding:24px 18px}.capacity-panel .plot{height:285px}.sidebar-nav{min-height:0}.content-scroll{padding:14px}.tab-content>.card,.pair,.kpis{margin-bottom:12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}

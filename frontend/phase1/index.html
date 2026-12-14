@@ -1,6 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Anomaly Detect | Review intelligence</title><link rel="stylesheet" href="./assets/style.css"><link rel="stylesheet" href="./assets/phase1/dashboard.css">
-<script defer src="./assets/phase1/vendor/chart.js"></script><script defer src="./assets/phase1/vendor/vis.js"></script><script defer src="./assets/phase1/dashboard.js"></script><script defer src="./assets/phase1/campaign.js"></script><script defer src="./assets/phase1/early-warning.js"></script><script defer src="./assets/phase1/rolling-forecast.js"></script></head><body>
+<title>Anomaly Detect | Amazon review analysis</title><link rel="stylesheet" href="./assets/style.css"><link rel="stylesheet" href="./assets/phase1/dashboard.css">
+<link rel="stylesheet" href="./assets/phase1/reviewer.css">
+<script defer src="./assets/phase1/vendor/chart.js"></script><script defer src="./assets/phase1/vendor/vis.js"></script><script defer src="./assets/phase1/dashboard.js"></script><script defer src="./assets/phase1/reviewer.js"></script><script defer src="./assets/phase1/campaign.js"></script><script defer src="./assets/phase1/early-warning.js"></script><script defer src="./assets/phase1/rolling-forecast.js"></script></head><body>
     <div class="app-container">
         <!-- Sidebar -->
         <aside class="sidebar">
@@ -10,23 +11,36 @@
                 </div>
                 <div>
                     <h1>Anomaly Detect</h1>
-                    <span class="badge">Review intelligence</span>
+                    <span class="badge">Phase 1 · Amazon reviews</span>
                 </div>
             </div>
             
             <nav class="sidebar-nav" aria-label="Main navigation">
+<p class="nav-group product-group">Product investigations</p>
+<a class="nav-item product-item" href="./product-benchmark#overview"><i class="icon" aria-hidden="true">&#xf200;</i>Model overview</a>
+<a class="nav-item product-item" href="./product-benchmark#questions"><i class="icon" aria-hidden="true">&#xf086;</i>Review Q&amp;A</a>
+<a class="nav-item product-item" href="./product-benchmark#simulation"><i class="icon" aria-hidden="true">&#xf1de;</i>Threshold lab</a>
+<a class="nav-item product-item" href="./product-benchmark#workload"><i class="icon" aria-hidden="true">&#xf080;</i>Investigation capacity</a>
+<a class="nav-item product-item" href="./product-benchmark#explorer"><i class="icon" aria-hidden="true">&#xf00e;</i>Product explorer</a>
+<a class="nav-item product-item" href="./product-benchmark#decision"><i class="icon" aria-hidden="true">&#xf002;</i>Decision evidence</a>
+<a class="nav-item product-item" href="./product-benchmark#diagnostics"><i class="icon" aria-hidden="true">&#xf201;</i>Validation diagnostics</a>
+<a class="nav-item product-item" href="./product-benchmark#protocol"><i class="icon" aria-hidden="true">&#xf1c0;</i>Models and data</a>
+<a class="nav-item product-item" href="./product-benchmark#live"><i class="icon" aria-hidden="true">&#xf04b;</i>Live scoring</a>
+<p class="nav-group">Reviewer investigations</p>
+<a class="nav-item" data-tab="reviewer" href="#reviewer"><i class="icon" aria-hidden="true">&#xf007;</i>Reviewer lookup</a>
+<a class="nav-item" data-tab="dataset" href="#dataset"><i class="icon" aria-hidden="true">&#xf1c0;</i>Review explorer</a>
+<a class="nav-item" data-tab="anomaly-detection" href="#anomaly-detection"><i class="icon" aria-hidden="true">&#xe522;</i>Score interaction</a>
 <p class="nav-group">Campaign workspace</p>
-<a class="nav-item" data-tab="overview" href="#overview"><i class="icon" aria-hidden="true">&#xf84c;</i>Overview</a>
+<!-- Combined campaign links -->
+<a class="nav-item" data-tab="overview" href="#overview"><i class="icon" aria-hidden="true">&#xf84c;</i>Campaign overview</a>
 <a class="nav-item" data-tab="early-warning" href="#early-warning"><i class="icon" aria-hidden="true">&#xf017;</i>Seven-day watchlist</a>
 <a class="nav-item" data-tab="rolling-forecast" href="#rolling-forecast"><i class="icon" aria-hidden="true">&#xf080;</i>Rolling evaluation</a>
 <a class="nav-item" data-tab="campaigns" href="#campaigns"><i class="icon" aria-hidden="true">&#xf542;</i>Investigation queue</a>
 <a class="nav-item" data-tab="campaign-benchmark" href="#campaign-benchmark"><i class="icon" aria-hidden="true">&#xf201;</i>Campaign benchmark</a>
 <p class="nav-group">Interaction research</p>
-<a class="nav-item" data-tab="anomaly-detection" href="#anomaly-detection"><i class="icon" aria-hidden="true">&#xe522;</i>Score interaction</a>
 <a class="nav-item" data-tab="anomaly-analytics" href="#anomaly-analytics"><i class="icon" aria-hidden="true">&#xf201;</i>Score analytics</a>
 <a class="nav-item" data-tab="model-performance" href="#model-performance"><i class="icon" aria-hidden="true">&#xf233;</i>TGAT evaluation</a>
 <p class="nav-group">Data & service</p>
-<a class="nav-item" data-tab="dataset" href="#dataset"><i class="icon" aria-hidden="true">&#xf1c0;</i>Review explorer</a>
 <a class="nav-item" data-tab="graph-analytics" href="#graph-analytics"><i class="icon" aria-hidden="true">&#xf542;</i>Product graph</a>
 <a class="nav-item" data-tab="temporal-analysis" href="#temporal-analysis"><i class="icon" aria-hidden="true">&#xf1da;</i>Review timeline</a>
 <a class="nav-item" data-tab="system-health" href="#system-health"><i class="icon" aria-hidden="true">&#xf21e;</i>System health</a>
@@ -38,7 +52,7 @@
                     <span id="sidebar-status-text">Connecting…</span>
                 </div>
                 <div class="version-info">
-                    Models: TGAT &amp; reviewer overlap<br>
+                    Amazon review research<br>
                     Data: Amazon reviews and campaigns
                 </div>
             </div>
@@ -49,13 +63,66 @@
             <header class="topbar">
                 <button id="menu" aria-label="Open navigation" aria-expanded="false">☰</button><div class="topbar-left">
                     <h2 id="page-title"><span class="live-indicator"></span> Overview</h2>
-                    <p class="subtitle">Amazon review replay / Phase 1</p>
+                    <p class="subtitle">Amazon review replay &amp; campaign investigations</p>
                 </div>
                 <div class="topbar-right"><a class="workspace-link" href="#dataset">Review explorer</a></div>
             </header>
 
             <div class="content-scroll">
-<p id="error" role="alert"></p><section class="tab-content" id="tab-campaigns">
+<p id="error" role="alert"></p>
+<section class="tab-content" id="tab-reviewer">
+  <div class="investigation-head">
+    <div class="rv-title">
+      <span>Amazon Electronics · TGAT</span>
+      <h2>Reviewer investigation</h2>
+      <p>Trace a reviewer’s activity, inspect individual alerts and find other reviewers of the same products.</p>
+    </div>
+    <form id="rv-search">
+      <label for="rv-id">Reviewer ID</label>
+      <div><input id="rv-id" type="search" required maxlength="150" spellcheck="false" autocomplete="off" placeholder="Enter a reviewer ID"><button>Look up</button></div>
+      <div class="rv-examples"><span>Examples</span>
+        <button type="button" data-reviewer="A3P9WO6BXBSM54">Mixed scores</button>
+        <button type="button" data-reviewer="A2HDTOF8222KN3">Shared products</button>
+        <button type="button" data-reviewer="A3E7PG9CHDBICA">Same day</button>
+      </div>
+    </form>
+  </div>
+  <div id="rv-status" role="status"></div>
+  <div id="rv-report" hidden>
+    <div class="rv-summary" id="rv-summary"></div>
+    <div class="rv-columns">
+      <article class="card rv-timeline-card">
+        <h3>Review timeline</h3>
+        <p class="rv-sub" id="rv-timeline-note"></p>
+        <div id="rv-timeline" aria-label="Interaction scores by review" role="group"></div>
+        <div class="rv-legend"><span>Flagged</span><span>Below threshold</span><span>Unscored</span><span id="rv-threshold"></span></div>
+      </article>
+      <article class="card" id="rv-decision" aria-live="polite"></article>
+    </div>
+    <article class="card">
+      <h3>Activity indicators</h3>
+      <div id="rv-indicators"></div>
+      <p class="rv-sub">These patterns describe the available sample. TGAT flags individual interactions for review. A flag or shared product alone cannot establish fraud.</p>
+    </article>
+    <article class="card">
+      <div class="rv-heading"><h3>Reviewer–product network</h3>
+        <div class="rv-controls">
+          <label>Time range<select id="rv-scope"><option value="all">Full archive</option><option value="before">Before selected review</option></select></label>
+          <label>Product<select id="rv-product"></select></label>
+        </div>
+      </div>
+      <p class="rv-sub" id="rv-scope-note"></p>
+      <div id="rv-network"></div>
+    </article>
+    <article class="card">
+      <div class="rv-heading"><h3>Complete review history</h3><span id="rv-range"></span></div>
+      <p class="rv-sub" id="rv-coverage"></p>
+      <div id="rv-table"></div>
+    </article>
+  </div>
+</section>
+<!-- Combined campaign panels -->
+<section class="tab-content" id="tab-campaigns">
 <div class="investigation-head"><div><h2>Campaign investigations</h2><p>Inspect the shared reviewers behind a daily product alert across its 28-day evidence window.</p></div></div>
 <div class="pair"><article class="card"><div class="card-header"><h3>Investigation queue</h3></div><div class="card-body"><label>Replay date<select id="campaign-day"></select></label><p id="campaign-risk" class="note"></p><div id="campaign-queue"></div></div></article>
 <article class="card"><div class="card-header"><h3>Product evidence</h3></div><div class="card-body"><div id="campaign-details" aria-live="polite"></div><button class="btn btn-outline" id="campaign-remove" hidden></button><p class="note" id="campaign-effect" aria-live="polite"></p></div></article></div>
@@ -99,4 +166,4 @@
 <article class="card"><div class="card-header"><h3>Campaigns captured</h3></div><div class="card-body"><p class="note" id="workspace-horizon"></p><div id="workspace-captures"></div><a class="btn btn-outline" href="#campaign-benchmark">Compare investigator budgets</a></div></article></div>
 </section>
 <section class="tab-content" id="tab-campaign-benchmark"><h2>Campaign benchmark</h2><p class="description">Compare four product-level detectors at a fixed investigation budget.</p><article class="card capacity-panel"><div class="card-header"><h3>Campaign capture by investigator capacity</h3></div><div class="card-body"><p class="note">Campaigns captured within seven days at each daily alert budget. Select a detector in the legend to compare curves.</p><div class="plot"><canvas id="capacity-chart" aria-label="Campaign capture by daily alert budget"></canvas></div></div></article><article class="card"><div class="card-header"><h3>Development benchmark</h3></div><div class="card-body"><p id="campaign-period"></p><div id="campaign-results"></div><p id="campaign-coverage"></p><h3>Investigator capacity</h3><label>Daily alert slots<select id="campaign-capacity"></select></label><div id="campaign-workload"></div><h3>Why the coordination queue missed campaigns</h3><p>Seven-day outcomes for the five-slot queue.</p><div id="campaign-misses"></div><p class="note">Capture requires an alert from the recorded recruitment day through day six. Median delay covers captured campaigns only.</p></div></article></section><section class="tab-content" id="tab-anomaly-analytics"><h2>Electronics score analytics</h2><p class="description">Observed held-out reviews scored with the seed-13 checkpoint and its validation threshold.</p><div class="kpis"><article class="card kpi"><span>Recorded reviews</span><strong id="events">—</strong></article><article class="card kpi"><span>Reviewers</span><strong id="users">—</strong></article><article class="card kpi"><span>Products</span><strong id="products">—</strong></article><article class="card kpi"><span>Scored test reviews</span><strong id="eligible">—</strong></article></div><div class="pair"><article class="hero"><div class="herohead"><div><h3>Review volume</h3><p>Monthly interactions · final 24 months</p></div><span class="legend">● Electronics</span></div><div class="plot"><canvas id="timeline"></canvas></div></article><article class="card"><div class="card-header"><h3>Held-out replay</h3></div><div class="card-body"><div id="mix"></div><p class="note" id="period"></p></div></article></div><div class="pair"><article class="card"><div class="card-header"><h3>Model comparison</h3></div><div class="card-body"><div class="plot"><canvas id="compare"></canvas></div><button class="btn btn-outline" data-go="model-performance">Compare evaluation cohorts</button></div></article><article class="card"><div class="card-header"><h3>Rating distribution</h3></div><div class="card-body"><div class="plot"><canvas id="ratings"></canvas></div></div></article></div><article class="card"><div class="card-header"><h3>Score distribution</h3></div><div class="card-body"><div class="plot"><canvas id="dist"></canvas></div><p class="note" id="threshold"></p></div></article><article class="card"><div class="card-header"><h3>Flagged reviews</h3></div><div class="card-body"><div id="alerts"></div><button class="btn btn-outline" id="all-alerts">Browse all flagged reviews</button></div></article></section><section class="tab-content" id="tab-anomaly-detection"><div class="investigation-head"><div><h2>Interaction analysis</h2><p>Replay a reviewer–product interaction using only the history available before its review day.</p></div>
-<div class="edge-preview"><span class="edge-node"><i class="icon" aria-hidden="true">&#xf007;</i>Reviewer</span><span class="edge-line"></span><span class="edge-node"><i class="icon" aria-hidden="true">&#xf466;</i>Product</span></div></div><div class="pair"><article class="card"><div class="card-header"><h3>Interaction inputs</h3></div><div class="card-body"><form id="query"><label>Reviewer ID<input id="reviewer" required maxlength="150"></label><label>Product ASIN<input id="product" required maxlength="150"></label><label>Review day (UTC)<input id="day" type="date" required></label><button class="btn btn-primary">Score interaction</button> <button class="btn btn-outline" type="button" id="example">Load example</button></form></div></article><article class="card"><div class="card-header"><h3>Assessment</h3></div><div class="card-body"><div id="answer" aria-live="polite">Load an interaction to see its score.</div></div></article></div></section><section class="tab-content" id="tab-graph-analytics"><h2>Reviewer–product graph</h2><p class="description">Inspect a product’s latest 20 review events and up to four recent product links per reviewer across the source archive.</p><article class="card"><div class="card-header"><h3>Product neighborhood</h3></div><div class="card-body"><form id="graph-form" class="tools"><label>Product ASIN<input id="graph-id" required></label><label>Before UTC day (optional)<input id="graph-before" type="date"></label><button class="btn btn-primary">Explore graph</button></form><p class="note" id="graph-meta"></p><div id="network"></div></div></article></section><section class="tab-content" id="tab-temporal-analysis"><h2>Temporal analysis</h2><p class="description">Inspect the source timeline and the chronological evaluation boundaries.</p><article class="card"><div class="card-header"><h3>Monthly review volume</h3></div><div class="card-body"><div class="plot"><canvas id="fulltime"></canvas></div></div></article><article class="card"><div class="card-header"><h3>Evaluation periods</h3></div><div class="card-body"><div id="splits"></div></div></article></section><section class="tab-content" id="tab-model-performance"><h2>Model performance</h2><p class="description">Compare saved held-out metrics. The positive class is a sampled alternative link.</p><article class="card"><div class="card-header"><h3>Benchmark results</h3></div><div class="card-body"><div class="tools"><label>Cohort<select id="cohort"><option value="electronics">Amazon Electronics</option><option value="february">February 2020</option></select></label><label>Candidate policy<select id="policy"><option value="uniform">Uniform</option><option value="degree_matched">Popularity matched</option></select></label></div><div id="metrics"></div></div></article><article class="card"><div class="card-header"><h3>Matched-product stress test</h3></div><div class="card-body"><p class="note">Average precision when comparison products match both prior activity and recency. Reviewer history is masked only for the sensitivity check.</p><div id="stress-results"></div></div></article></section><section class="tab-content" id="tab-dataset"><h2>Review explorer</h2><p class="description">Search the complete held-out Electronics period. Select a row to replay the interaction.</p><article class="card"><div class="card-header"><h3>Held-out reviews</h3></div><div class="card-body"><form id="filters" class="tools"><label>Reviewer, ASIN or date<input id="search" type="search"></label><label>Decision<select id="filter"><option value="">All decisions</option><option>Flagged</option><option>Below threshold</option><option>Unseen product</option></select></label><button class="btn btn-primary">Search</button></form><div id="records"></div><div class="pager"><button id="prev" class="btn btn-outline">Previous</button><span id="count"></span><button id="next" class="btn btn-outline">Next</button></div></div></article></section><section class="tab-content" id="tab-system-health"><h2>System health</h2><p class="description">Read the current service and checkpoint status.</p><article class="card"><div class="card-header"><h3>Scoring service</h3></div><div class="card-body"><div id="service"></div><a class="btn btn-outline" href="./docs">API documentation</a></div></article></section></div></main></div></body></html>
+<div class="edge-preview"><span class="edge-node"><i class="icon" aria-hidden="true">&#xf007;</i>Reviewer</span><span class="edge-line"></span><span class="edge-node"><i class="icon" aria-hidden="true">&#xf466;</i>Product</span></div></div><div class="pair"><article class="card"><div class="card-header"><h3>Interaction inputs</h3></div><div class="card-body"><form id="query"><label>Reviewer ID<input id="reviewer" required maxlength="150"></label><label>Product ASIN<input id="product" required maxlength="150"></label><label>Review day (UTC)<input id="day" type="date" required></label><button class="btn btn-primary">Score interaction</button> <button class="btn btn-outline" type="button" id="example">Load example</button></form></div></article><article class="card"><div class="card-header"><h3>Assessment</h3></div><div class="card-body"><div id="answer" aria-live="polite">Load an interaction to see its score.</div></div></article></div></section><section class="tab-content" id="tab-graph-analytics"><h2>Reviewer–product graph</h2><p class="description">Inspect a product’s latest 20 review events and up to four recent product links per reviewer across the source archive.</p><article class="card"><div class="card-header"><h3>Product neighborhood</h3></div><div class="card-body"><form id="graph-form" class="tools"><label>Product ASIN<input id="graph-id" required></label><label>Before UTC day (optional)<input id="graph-before" type="date"></label><button class="btn btn-primary">Explore graph</button></form><p class="note" id="graph-meta"></p><div id="network"></div></div></article></section><section class="tab-content" id="tab-temporal-analysis"><h2>Temporal analysis</h2><article class="card"><div class="card-header"><h3>Monthly review volume</h3></div><div class="card-body"><div class="plot"><canvas id="fulltime"></canvas></div></div></article></section><section class="tab-content" id="tab-model-performance"><h2>Model performance</h2><p class="description">Compare saved held-out metrics. The positive class is a sampled alternative link.</p><article class="card"><div class="card-header"><h3>Benchmark results</h3></div><div class="card-body"><div class="tools"><label>Cohort<select id="cohort"><option value="electronics">Amazon Electronics</option><option value="february">February 2020</option></select></label><label>Candidate policy<select id="policy"><option value="uniform">Uniform</option><option value="degree_matched">Popularity matched</option></select></label></div><div id="metrics"></div></div></article><article class="card"><div class="card-header"><h3>Matched-product stress test</h3></div><div class="card-body"><p class="note">Average precision when comparison products match both prior activity and recency. Reviewer history is masked only for the sensitivity check.</p><div id="stress-results"></div></div></article></section><section class="tab-content" id="tab-dataset"><h2>Review explorer</h2><p class="description">Search the complete held-out Electronics period. Select a row to replay the interaction.</p><article class="card"><div class="card-header"><h3>Held-out reviews</h3></div><div class="card-body"><form id="filters" class="tools"><label>Reviewer, ASIN or date<input id="search" type="search"></label><label>Decision<select id="filter"><option value="">All decisions</option><option>Flagged</option><option>Below threshold</option><option>Unseen product</option></select></label><button class="btn btn-primary">Search</button></form><div id="records"></div><div class="pager"><button id="prev" class="btn btn-outline">Previous</button><span id="count"></span><button id="next" class="btn btn-outline">Next</button></div></div></article></section><section class="tab-content" id="tab-system-health"><h2>System health</h2><p class="description">Read the current service and checkpoint status.</p><article class="card"><div class="card-header"><h3>Scoring service</h3></div><div class="card-body"><div id="service"></div><a class="btn btn-outline" href="./docs">API documentation</a></div></article></section></div></main></div></body></html>

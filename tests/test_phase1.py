@@ -86,3 +86,25 @@ def test_stress_report_is_served_inside_dashboard():
     for cohort in report:
         assert cohort["metrics"]["all"]["review_pairs"] == cohort["eligible_pairs"]
         assert cohort["eligible_pairs"] <= cohort["known_product_test_reviews"]
+
+def test_phase1_pages_exclude_later_stage_experiments():
+    from app.main import app as combined_app
+
+    client = TestClient(app)
+    for path in ("/", "/product-benchmark"):
+        page = client.get(path)
+        page.raise_for_status()
+        assert page.headers["cache-control"] == "no-store"
+        assert "Phase 1 · Amazon reviews" in page.text
+        assert "Seven-day watchlist" in page.text
+        for fragment in ("#phase3", "#campaign-forecast", "First-campaign discovery",
+                         "phase1/phase2.js", "phase1/phase3.js", "phase1/trajectory.js"):
+            assert fragment not in page.text
+
+    mounted = TestClient(combined_app)
+    for path in ("/", "/product-benchmark"):
+        response = mounted.get("/phase1" + path)
+        response.raise_for_status()
+        assert response.text == client.get(path).text
+    assert client.get("/phase2/").status_code == 404
+    assert client.get("/phase3/").status_code == 404

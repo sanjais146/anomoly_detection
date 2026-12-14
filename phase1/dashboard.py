@@ -5,7 +5,7 @@ from functools import lru_cache
 
 import numpy as np
 import torch
-from fastapi import APIRouter, Query
+from fastapi import APIRouter, HTTPException, Query
 from phase1.api import load
 from phase1.prepare import EPOCH
 from phase1.model import score
@@ -71,6 +71,56 @@ def reviews(search: str="", decision: str="", page: int=Query(1, ge=1)):
           and any(needle in r[k].lower() for k in ("reviewer","product","day"))]
     offset=(page-1)*15
     return dict(rows=rows[offset:offset+15],total=len(rows),page=page)
+
+
+def attention_breakdown(model, tensor):
+    """Hold both endpoint summaries fixed, varying only their neighbor messages."""
+    # A negative edge age is the TGAT padding mask. Rows are neither, user only,
+    # product only and both. Average marginal changes across both insertion orders.
+    versions = np.repeat(tensor[None],4,axis=0)
+    versions[[0,2],0,1:,16] = -1
+    versions[[0,1],1,1:,16] = -1
+    base,user,product,full = map(float,score(model,torch.from_numpy(versions)))
+    return dict(summary_only=base,
+                reviewer_effect=((user-base)+(full-product))/2,
+                product_effect=((product-base)+(full-user))/2)
+
+
+@router.get("/reviewer")
+def reviewer_profile(reviewer: str=Query(min_length=1,max_length=150)):
+    """Full archive context and strictly earlier-day TGAT replay for one Electronics ID."""
+    events,index,model,checkpoint=load()
+    identifier=reviewer.strip().upper()
+    history=index.users.get(identifier)
+    if history is None:
+        raise HTTPException(404,"No matching Electronics reviewer. Use a full reviewer ID from Review explorer.")
+    start=checkpoint["first_test_day"]
+    saved={(r["day"],r["product"]):r for r in replay() if r["reviewer"]==identifier}
+    reviews=[]
+    for day,(product,stars) in zip(history.times,history.rows):
+        item=index.products[product]
+        n_user,n_product=history.prefix(day),item.prefix(day)
+        row=dict(day=iso(day),product=product,rating=stars,
+                 prior_reviewer=n_user,prior_product=n_product,
+                 last_product_day=iso(item.times[n_product-1]) if n_product else None,
+                 score=None,decision="History only",attention=None)
+        if day>=start:
+            recorded=saved[iso(day),product]
+            row.update(score=recorded["score"],decision=recorded["decision"])
+            if recorded["score"] is not None:
+                row["attention"]=attention_breakdown(model,index.tensor(day,identifier,product))
+        reviews.append(row)
+
+    # Descriptive co-review links use the whole archive. These are never features
+    # for the replay above. The UI can further restrict them to an earlier snapshot.
+    connections=[]
+    for product in sorted({p for p,_ in history.rows}):
+        item=index.products[product]
+        for stamp,(peer,_) in zip(item.times,item.rows):
+            if peer!=identifier:
+                connections.append(dict(reviewer=peer,product=product,day=iso(stamp)))
+    return dict(reviewer=identifier,reviews=reviews,connections=connections,
+                archive_end=iso(events[-1][0]),replay_start=iso(start),threshold=checkpoint["threshold"])
 
 
 @router.get("/neighborhood")

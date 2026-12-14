@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product recruitment · Phase 1 review</title>
+<style>__SHELL_STYLES__</style>
+<style>
+@scope (.benchmark) {
+
+*{box-sizing:border-box}:scope{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+a{color:var(--accent)}
+h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.035em;line-height:1.12}h1{font-size:clamp(2.25rem,5vw,4rem)}h2{font-size:clamp(1.42rem,3vw,2rem)}h3{font-size:1.08rem;margin-top:1.15rem}
+.intro{padding:clamp(24px,4vw,48px) 0 22px}section>p,.hint{color:var(--muted);max-width:82ch;margin-top:8px}
+/* A section hash selects a view. Keep the shared heading and model controls above it visible. */
+section{scroll-margin-block-start:100vh;margin:0 0 20px;background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(17px,3vw,32px)}
+.controls{margin:18px 0;align-items:flex-end}.controls label{flex:1;min-width:min(100%,220px);max-width:370px}
+label{font-size:.9rem;font-weight:650;display:block}select,button,input{font:inherit;max-width:100%}select{display:block;width:100%;margin-top:4px;padding:.53rem .6rem;background:white;color:var(--ink);border:1px solid #b1aac4;border-radius:6px}
+button{padding:.6rem 1rem;border:0;border-radius:6px;background:var(--accent);color:white;cursor:pointer;font-weight:650}button:hover{background:#45358e}
+:focus-visible{outline:3px solid #bd6b00;outline-offset:3px}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0}
+.cards>div{border:1px solid var(--line);border-top:3px solid var(--accent);padding:clamp(12px,2vw,24px);border-radius:8px;background:#faf9fd}
+dt{color:var(--muted);font-weight:600}dd{margin:2px 0;font-weight:700;letter-spacing:-.05em;font-size:clamp(1.6rem,3.2vw,2.8rem);font-variant-numeric:tabular-nums}
+small{font-size:.85rem;color:var(--muted)}.comparison{margin:22px 0}.legend{font-size:.9rem}.legend span:before{content:'';display:inline-block;width:11px;height:11px;margin-right:6px;border-radius:2px;background:var(--accent)}.legend span+span:before{background:var(--base)}
+.plots{display:grid;grid-template-columns:1fr 1fr;gap:22px}.pair{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 8px}.track{height:9px;background:#eae7f1;border-radius:3px;overflow:hidden}.track i{display:block;height:100%;background:var(--accent)}.track.baseline i{background:var(--base)}
+details{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}summary{cursor:pointer;color:var(--accent);font-weight:650}
+.scroll{overflow:auto;margin-top:12px}table{width:100%;border-collapse:collapse;font-size:.92rem;font-variant-numeric:tabular-nums}th,td{text-align:right;white-space:nowrap;border-bottom:1px solid #dae2df;padding:9px}th:first-child,td:first-child{text-align:left}th{background:#f3f2f8}tr.selected{background:#eeeafb;font-weight:650}
+.case-info{border-left:4px solid var(--accent);background:#f4f1fc;padding:12px 16px;margin-bottom:14px}#alert{font-weight:700}#outcome:not(:empty),#live-result:not(:empty){padding:12px 0;font-weight:600}.upload{margin:14px 0}.upload input{display:block;margin-top:4px}
+@media(max-width:730px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.plots{grid-template-columns:1fr;gap:0}.controls{gap:10px}nav{gap:14px;font-size:.9rem}}
+.band{background:#f1eff8;padding:14px;border-radius:8px}.plots>div{min-width:0}.bars{display:grid;gap:8px}.bar-row{display:grid;grid-template-columns:minmax(8em,1fr) 2fr 3em;gap:9px;align-items:center;font-size:.9rem}.bar-row b{text-align:right}.controls input[type=search]{width:100%;display:block;padding:.55rem .6rem;border:1px solid #b1aac4;border-radius:6px;margin-top:4px}.pager{display:flex;align-items:center;gap:12px;margin-top:12px}.pager button:disabled{opacity:.45}.case-link{padding:3px 7px;color:var(--accent);background:#f1eefb}.case-link:hover{background:#e5dff6}.evidence{margin-block:16px}.evidence h3{margin:0 0 10px}.matrix{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}.matrix div{background:#f0edf9;padding:10px;border-radius:5px}.matrix b{display:block;font-size:1.45rem}.matrix .error{background:#fcf0e7}
+.intro{position:relative;isolation:isolate;overflow:hidden;color:white;border-radius:18px;margin:0 0 22px;padding:clamp(24px,3vw,46px)}.intro p{color:#e1daef}.intro h1{font-size:clamp(2rem,4vw,3.6rem)}section{box-shadow:0 3px 14px #1b403506}.cards{margin-top:14px}.cards>div:first-child{background:#efecfb}.visual-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(210px,.9fr);gap:18px;margin-top:18px}.chart-panel,.sim-panel,.distribution{background:#f7f6fa;border:1px solid var(--line);border-radius:12px;padding:16px}.chart-panel{margin:0}.chart-panel figcaption,.distribution h3,.sim-panel h3{margin:0 0 6px;font-weight:700}.chart-panel canvas{display:block;width:100%;height:215px;cursor:crosshair}.sim-panel{display:flex;flex-direction:column;gap:10px}.sim-panel input{width:100%;accent-color:var(--accent)}.sim-panel output{font-variant-numeric:tabular-nums}.sim-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}.sim-stats dt{font-size:.8rem}.sim-stats dd{font-size:1.45rem}.secondary{color:var(--accent);background:white;border:1px solid #beb8d0}.secondary:hover{background:#eeeaf8}.distribution{margin-top:16px}.histogram{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;margin:12px 0 4px}.bin{display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;position:relative;min-width:0;height:108px;background:transparent;color:var(--ink);padding:0 2px;border-bottom:2px solid #b4acc8;border-radius:3px}.bin:hover,.bin[aria-pressed=true]{background:#e8e4f4}.bin i{background:#806cc1;border-radius:3px 3px 0 0;min-height:2px}.bin[aria-pressed=true] i{background:#483790}.bin span{font-size:.77rem;text-align:center}.bin.case-bin{border-bottom:4px solid #aa500e}.axis-ends{display:flex;justify-content:space-between;color:var(--muted);font-size:.82rem}.distribution-footer{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}.pager button,.secondary{min-height:36px}
+@media(max-width:760px){.visual-grid{grid-template-columns:1fr}.chart-panel canvas{height:185px}.histogram{gap:1px}.bin{padding:0 1px}.bin span{font-size:.68rem}}
+
+:scope{--ink:#171b32;--muted:#596177;--accent:#5746ae;--paper:#f4f5fa;--line:#dce0e9;--base:#68768a;max-width:1490px;margin:0 auto}
+#network{height:auto;background:none}
+.intro h1{font-size:clamp(2rem,3.3vw,3.5rem);letter-spacing:-.05em}
+.controls,.legend{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+.legend{color:var(--muted)}
+section>h2{font-size:clamp(1.35rem,2.25vw,1.8rem)}
+}
+@scope (.benchmark) {
+[hidden]{display:none!important}
+.intro{margin-bottom:16px;padding:clamp(20px,2.6vw,34px)}.intro h1{font-size:clamp(1.8rem,3.4vw,2.8rem)}
+.intro p{margin-top:6px}.review-settings,.case-selector,.assessment-title{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.review-settings{background:white;border:1px solid var(--line);padding:14px 20px;border-radius:12px;margin-bottom:16px}
+.review-settings small{display:block;max-width:40ch;font-size:.8rem}.review-settings .controls{margin:0;flex:1 1 532px;justify-content:flex-start}.review-settings label{min-width:min(254px,100%);max-width:300px}
+.review-settings .controls label:first-child{min-width:min(270px,100%)}
+.review-settings #active-rule{display:none}
+.case-selector{padding-bottom:20px}.case-selector label{min-width:min(240px,100%)}.case-selector a{font-size:.9rem;font-weight:600}
+.case-layout{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}.assessment,.case-record,.outcome-panel{border:1px solid var(--line);padding:clamp(15px,2vw,24px);border-radius:12px}
+.assessment{background:#f6f4fb}.assessment h2,.case-record h2{font-size:1.22rem}.assessment-title #alert{font-size:.78rem;background:#e7eaf1;color:#454c60;border-radius:14px;padding:4px 9px}.assessment-title #alert.flagged{background:#ffebca;color:#6b4000}
+#case-model,#score-reading,.outcome-panel p{font-size:.9rem;color:var(--muted);margin:8px 0}.score-values{display:flex;gap:2rem;margin:14px 0 4px}.score-values dd{font-size:clamp(1.4rem,3.6vw,2.25rem);color:#42327f}.score-values dt,#facts{font-size:.9rem}
+.score-gauge{position:relative;height:8px;background:#e1dcec;border-radius:4px}.score-gauge i{display:block;height:100%;background:#7968b7;border-radius:4px}.score-gauge b{position:absolute;border-left:2px solid #201b30;top:-3px;bottom:-3px}
+#facts{display:grid;grid-template-columns:1fr auto;align-items:center;margin-top:12px}#facts dt,#facts dd{border-bottom:1px solid var(--line);padding:6px 0}#facts dd{font:600 .92rem/1.5 system-ui;letter-spacing:0;text-align:right;margin:0}
+.outcome-panel h3{margin:0}.outcome-panel button{margin-top:4px}.outcome-panel #outcome:not(:empty){color:var(--ink);margin-bottom:0}
+@media(max-width:760px){.case-layout{grid-template-columns:1fr}.review-settings{display:grid}.review-settings .controls{justify-content:start}.case-selector{align-items:flex-start}.score-values{gap:1.25rem}}
+}
+@scope (.benchmark) {
+.compare-head{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}.compare-head h3{margin:0}.compare-head label{width:min(100%,280px)}
+.settings-toggle{display:none}
+@media(max-width:760px){
+.review-settings{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;padding:14px}.review-settings .controls{grid-column:1/-1}
+.review-settings #active-rule{display:block;grid-column:1/-1;max-width:none;color:var(--accent);font-weight:600}
+.settings-toggle{display:block;font-size:.82rem}.review-settings[data-compact="true"] .controls{display:none}
+}
+.empty-state{color:var(--muted);background:#f7f6fa;padding:14px;border-radius:8px;margin-top:8px}#clear-filters{align-self:end}
+}
+.benchmark-skip{position:absolute;left:-9999px}.benchmark-skip:focus{left:10px;top:10px;z-index:15;background:white;padding:8px}
+.report-offline .sidebar-nav>:not(.product-group):not(.product-item),.report-offline .product-item[data-page="live"]{display:none}
+__QUESTIONS_CSS__
+</style></head>
+<body class="report-offline"><a class="benchmark-skip" href="#screen-title">Skip to page content</a>
+__SHARED_SHELL__
+<div class="benchmark"><div class="intro investigation-head"><div><h1 id="screen-title" tabindex="-1">Product recruitment review</h1><p id="screen-description">Compare models on documented Amazon recruitment cases.</p></div>
+<a href="#questions" id="open-questions">Review Q&amp;A →</a>
+<form id="ask" hidden><label for="ask-text">Find a question or enter a product<span class="online-only"> or reviewer</span> ID</label><div><input type="search" id="ask-text" autocomplete="off" placeholder="Why is precision low?"><button>Show</button></div><p id="ask-note" role="status"></p></form></div>
+<div id="review-settings" class="review-settings"><div><strong>Evaluation settings</strong><small id="cohort"></small></div><button id="settings-toggle" class="secondary settings-toggle" aria-controls="evaluation-controls" aria-expanded="false">Edit settings</button><small id="active-rule"></small>
+<div class="controls" id="evaluation-controls"><label>Detection model<select id="model"></select></label><label id="threshold-setting">Threshold rule<select id="policy"><option value="high_recall">Target ≥80% calibration recall</option><option value="balanced_f1">Highest calibration F1</option></select></label></div></div>
+<section id="questions" hidden>
+<div class="qa-toolbar"><div id="topics" role="group" aria-label="Review questions"></div><button id="present" class="secondary" aria-pressed="false">Present</button></div>
+<div class="qa-head"><h2 id="question-title"></h2><label id="qa-picker">Validation product<select id="qa-product"></select></label></div>
+<p id="qa-summary" aria-live="polite"></p>
+<div id="qa-visual"></div>
+<div class="qa-footer"><span id="qa-note"></span><a id="qa-source"></a></div>
+</section>
+<section id="overview"><h2>Validation performance</h2><p id="overview-finding"></p>
+
+<dl class="cards">
+<div><dt>Recall</dt><dd id="recall"></dd><small id="caught"></small></div><div><dt>Precision</dt><dd id="precision"></dd><small id="precision-detail"></small></div>
+<div><dt>F1 score</dt><dd id="f1"></dd><small>Balances precision and recall</small></div><div><dt>Flagged products</dt><dd id="flags"></dd><small id="unmatched"></small></div></dl>
+<details><summary>How the selected model scores products</summary><p id="model-description"></p></details>
+<div class="comparison"><div class="compare-head"><h3>Baseline comparison</h3><label>Reference model<select id="reference"></select></label></div><div class="legend"><span id="chosen"></span><span id="reference-name"></span></div><div class="plots" id="plots"></div></div>
+<details><summary>View all model results</summary><div class="scroll"><table aria-label="Validation metrics by model" id="summary"></table></div></details></section>
+<section id="simulation"><h2>Explore the score threshold</h2><p>Use the chart or slider to try a cutoff on the validation products. The reported results use the saved calibration threshold. Moving the slider changes this chart only.</p>
+<div class="visual-grid"><figure class="chart-panel"><figcaption>Recorded cases caught by investigation workload</figcaption><canvas id="capture-chart" aria-label="Recorded cases caught versus products flagged across available thresholds"></canvas><small>Click the curve or use the slider to select the nearest available cutoff. Tied scores move together. The amber ring marks the calibrated setting.</small></figure>
+<div class="sim-panel"><h3 id="sim-model"></h3><label for="sim-slider">Simulated score cutoff · <output id="sim-cutoff"></output></label><input type="range" min="0" step="1" id="sim-slider"><dl class="sim-stats"><div><dt>Products flagged</dt><dd id="sim-flags"></dd></div><div><dt>Cases caught</dt><dd id="sim-caught"></dd></div><div><dt>Unmatched flags</dt><dd id="sim-unmatched"></dd></div><div><dt>F1 score</dt><dd id="sim-f1"></dd></div></dl><button class="secondary" id="restore-cutoff">Restore calibrated cutoff</button></div></div></section>
+<section id="workload"><h2>Investigations at equal capacity</h2><p>Each model receives the same total budget. Slots are split between the two decision dates according to the number of eligible products.</p><div class="controls"><label>Total investigation slots<select id="budget"><option>27</option><option>232</option></select></label></div><p id="capacity-result" role="status"></p><h3>Recorded cases found at this workload</h3><div id="ranking" class="bars"></div><details><summary>Compare workloads across all models</summary><div class="scroll"><table id="capacity"></table></div></details></section>
+<section id="explorer"><h2>Ranked validation products</h2><p>Filter the catalog by score, date or decision. Select a product ID to inspect the evidence behind its ranking.</p>
+<div class="distribution"><h3>Product score distribution</h3><p id="distribution-context"></p><div id="score-bins" class="histogram" role="group" aria-label="Filter products by score band"></div><div class="axis-ends"><span>0 · lower score</span><span>1 · higher score</span></div><div class="distribution-footer"><small id="bin-status"></small><button class="secondary" id="clear-bin">Show all score bands</button></div></div>
+<div class="controls"><label>Search product ID<input type="search" id="search-product" placeholder="Amazon product ID"></label><label>Decision date<select id="case-date"><option value="">All dates</option></select></label><label>Threshold decision<select id="case-filter"><option value="">All decisions</option><option value="flag">Flagged</option><option value="below">Below cutoff</option></select></label><button class="secondary" id="clear-filters">Reset filters</button></div>
+<div class="scroll"><table id="queue" aria-label="Ranked validation products"></table></div><p class="empty-state" id="no-matches" hidden>No products match these filters. Reset the filters to see the full validation catalog.</p><div class="pager"><button id="prev">Previous</button><span role="status" id="page-count"></span><button id="next">Next</button></div></section>
+<section id="decision"><div class="case-selector"><label>Validation product<select id="product"></select></label><a href="#explorer">Find a product in the explorer</a></div>
+<div class="case-layout">
+<article class="assessment"><div class="assessment-title"><h2>Model assessment</h2><span id="alert"></span></div><p id="case-model"></p>
+<dl class="score-values"><div><dt>Product score</dt><dd id="case-score"></dd></div><div><dt>Flagging threshold</dt><dd id="case-cut"></dd></div></dl>
+<div class="score-gauge" aria-hidden="true"><i id="gauge-fill"></i><b id="gauge-cut"></b></div><div class="axis-ends"><span>0</span><span>1</span></div><p id="score-reading"></p><a class="evidence-action" id="explain-score">Explain this score →</a></article>
+<article class="case-record"><h2>Review record</h2><dl id="facts"></dl></article></div>
+<div class="plots evidence"><div class="band"><h3>Review activity over 112 days</h3><div id="activity" class="bars"></div><small>Review counts in four consecutive 28-day windows.</small></div><div class="band"><h3>Shared-reviewer evidence</h3><div id="network"></div><a class="evidence-action" id="inspect-paths">Explore reviewer links →</a></div></div>
+<div class="outcome-panel"><h3>Recorded recruitment outcome</h3><p>Compare the decision with the first documented recruitment post in the 28-day window.</p><button id="reveal">Reveal recorded outcome</button><p id="outcome" role="status"></p></div>
+<details><summary>Compare all model scores for this product</summary><div class="scroll"><table id="case-scores"></table></div></details>
+</section><section id="diagnostics"><h2>Errors at the calibrated threshold</h2><p id="diagnostic-model"></p><div class="plots evidence"><div><h3>Decision outcomes</h3><div id="matrix" class="matrix"></div></div><div><h3>Calibration and validation</h3><p id="transfer"></p><p id="interval" class="hint"></p></div></div><h3>Results by decision date</h3><div class="scroll"><table id="dates"></table></div><h3>Errors by review volume</h3><div class="scroll"><table id="errors"></table></div><p class="hint" id="audit"></p></section>
+<section id="protocol"><h2>Study protocol</h2>
+<div class="plots"><div><h3>Prediction target</h3><p>Each product receives a score at the end of its assigned review window. A match requires a documented first recruitment post within those 28 days. Products without a matching record can still have unobserved recruitment.</p></div>
+<div><h3>Evaluation design</h3><p>Training, threshold calibration and validation use separate products and chronological cutoffs. The 445 reserved products are held for final evaluation. Validation results describe this sample of Amazon products.</p></div></div>
+<h3>Products and observations by dataset</h3><div class="scroll"><table id="support"></table></div>
+<p class="hint">Expanded training reuses training products at additional dates. Each model can use only review activity available by the decision date. Shared reviewers are counted against training products.</p>
+<h3>How to interpret the results</h3>
+<p>The high-recall rule maximizes precision among cutoffs that found at least 80% of recorded cases during calibration. The F1 rule maximizes the harmonic mean of precision and recall. Both cutoffs stay fixed during validation, where recall can fall below 80%.</p>
+<p>The product benchmark measures detection within a 28-day window. The campaign watchlist forecasts future recruitment, and the TGAT interaction study compares observed reviews with sampled alternatives. Their scores answer different questions.</p>
+<p>Source data and limitations are described in the <a href="https://bretthollenbeck.com/fake-reviews-data/" target="_blank" rel="noopener noreferrer">Amazon review dataset documentation</a>.</p></section>
+<section id="live" hidden><h2>Score a review batch</h2><p>Run the example or upload a JSON file with dated reviews for one product. Include its reviewers’ activity on other training products so the models can measure overlap. Missing history can change the scores.</p>
+<p>The table compares six saved models at both calibrated thresholds. The summary always uses weighted CatBoost with the high-recall rule, independent of the overview settings.</p>
+<div class="controls"><button id="rerun">Run packaged case</button><a href="./product-benchmark/example">View example JSON</a></div><label class="upload">Upload review batch<input id="upload" type="file" accept=".json,application/json"></label><p id="live-result" role="status"></p><div class="scroll"><table id="live-models" aria-label="Live model scores"></table></div></section>
+</div></div></main></div><script>const data=__REPORT_DATA__;
+const el=id=>document.getElementById(id), pct=v=>(100*v).toFixed(1)+'%';
+const names={boosted:'Original boosted tree',history_boosted:'History tree',frozen_tgat:'Frozen TGAT transfer',
+logistic:'Logistic regression',always_positive:'Flag all',single_activity:'CatBoost · activity',
+expanded_activity:'CatBoost · expanded activity',expanded_graph:'CatBoost · coordination',hard_graph:'CatBoost · weighted background',
+additive_graph:'Additive · coordination',additive_lifetime:'Additive · observed lifetime'};
+const keys=Object.keys(names), rule=()=>el('policy').value, key=()=>el('model').value;
+function table(id,headers,lines){const t=el(id);t.replaceChildren();const head=t.createTHead().insertRow();
+headers.forEach(s=>{const h=document.createElement('th');h.textContent=s;head.append(h);});
+const body=t.createTBody();lines.forEach(line=>{const r=body.insertRow();line.forEach(s=>r.insertCell().textContent=s);if(line[0]===names[key()])r.className='selected';});}
+function drawBars(id, rows, maximum) {
+  const chart=el(id);
+  chart.replaceChildren();
+  for (const [label,value] of rows) {
+    const row=document.createElement('div'), caption=document.createElement('span');
+    const track=document.createElement('div'), bar=document.createElement('i'), number=document.createElement('b');
+    row.className='bar-row'; track.className='track';
+    caption.textContent=label; number.textContent=value;
+    bar.style.width=(100*value/Math.max(1,maximum))+'%';
+    track.append(bar);row.append(caption,track,number);chart.append(row);
+  }
+}
+
+let page=0;
+const pageSize=8;
+const catalog=data.cases.map((product,index)=>({product,index}));
+for (const date of [...new Set(data.cases.map(c=>c.cutoff))].sort()) el('case-date').add(new Option(date,date));
+
+function browse() {
+  const model=key(), cutoff=data.methods[model][rule()].validation.threshold;
+  const search=el('search-product').value.trim().toUpperCase();
+  const day=el('case-date').value, filter=el('case-filter').value;
+  const entries=catalog.filter(({product:c})=>{
+    const decision=c.scores[model]>=cutoff?'flag':'below';
+    return (selectedBin===null || scoreBand(c.scores[model])===selectedBin) && c.product.includes(search) && (!day || day===c.cutoff) && (!filter || filter===decision);
+  }).sort((a,b)=>b.product.scores[model]-a.product.scores[model] || a.product.product.localeCompare(b.product.product));
+  const start=page*pageSize, visible=entries.slice(start,start+pageSize);
+  table('queue',['Product','Decision date','Reviews','Shared reviewers','Score','Decision'],visible.map(({product:c})=>
+    [c.product,c.cutoff,c.features.reviews,c.features.shared_reviewers,c.scores[model].toFixed(4),c.scores[model]>=cutoff?'Flagged':'Below cutoff']));
+  visible.forEach(({product},i)=>{
+    const link=document.createElement('a');
+    link.className='case-link'; link.href=reviewHash('decision',product.product); link.textContent=product.product;
+
+    el('queue').tBodies[0].rows[i].cells[0].replaceChildren(link);
+  });
+  el('no-matches').hidden=entries.length>0;
+  el('clear-filters').disabled=!(search || day || filter || selectedBin!==null);
+  el('prev').disabled=page===0;el('next').disabled=start+pageSize>=entries.length;
+  el('page-count').textContent=entries.length?(start+1)+'–'+(start+visible.length)+' of '+entries.length+' products':'No matching products';
+}
+function resetBrowse(){page=0;browse();}
+el('clear-filters').onclick=()=>{
+  el('search-product').value='';el('case-date').value='';el('case-filter').value='';
+  selectBand(null);el('search-product').focus();
+};
+el('search-product').oninput=resetBrowse;
+el('case-date').onchange=resetBrowse;
+el('case-filter').onchange=resetBrowse;
+el('prev').onclick=()=>{page--;browse();};
+el('next').onclick=()=>{page++;browse();};
+
+function evidence(c) {
+  highlightProduct(c);
+  const f=c.features;
+  const windows=[['85–112 days',f.reviews_85_112],['57–84 days',f.reviews_57_84],['29–56 days',f.reviews_29_56],['Latest 28 days',f.reviews]];
+  drawBars('activity',windows,Math.max(...windows.map(row=>row[1])));
+  const people=f.reviewers===1?'reviewer':'reviewers';
+  el('network').textContent=f.shared_reviewers
+    ? f.shared_reviewers+' of '+f.reviewers+' '+people+' also reviewed '+f.distinct_partners+' other '+(f.distinct_partners===1?'product':'products')+' in the training catalog. The largest overlap was '+f.max_shared_support+' '+(f.max_shared_support===1?'reviewer.':'reviewers.')
+    : 'No overlap with the training catalog was observed for the '+f.reviewers+' '+people+' in this 28-day window.';
+  table('case-scores',['Model','Score','Threshold','Decision'],keys.map(k=>{
+    const score=c.scores[k], cutoff=data.methods[k][rule()].validation.threshold;
+    return [names[k],score.toFixed(4),cutoff.toFixed(4),score>=cutoff?'Flagged':'Below cutoff'];
+  }));
+}
+
+function diagnostics() {
+  const report=data.methods[key()][rule()], m=report.validation;
+  el('diagnostic-model').textContent=names[key()]+' · '+el('policy').selectedOptions[0].textContent;
+  el('interval').textContent='Product bootstrap 95% interval for validation F1: '+m.f1_interval.map(pct).join(' to ')+'. Products can share reviewers.';
+  table('dates',['Decision date','Products','Recorded','Matched','Unmatched','Missed'],Object.entries(report.by_date).map(([date,r])=>
+    [date,r.products,r.positives,r.matched,r.unmatched,r.missed]));
+  const matrix=el('matrix');matrix.replaceChildren();
+  for(const [field,label] of [['tp','Flagged · recorded'],['fp','Flagged · no record in window'],['fn','Below cutoff · recorded'],['tn','Below cutoff · no record in window']]){
+    const cell=document.createElement('div'), count=document.createElement('b');
+    if(field==='fp'||field==='fn') cell.className='error';
+    count.textContent=m[field];cell.append(count,label);matrix.append(cell);
+  }
+}
+const descriptions={
+  boosted:'A histogram gradient-boosted tree scores review volume, timing and ratings in the latest 28 days.',
+  history_boosted:'The history tree extends the 28-day activity baseline with three earlier review windows, changes in review volume and changes in rating.',
+  frozen_tgat:'The frozen Electronics TGAT scores individual interactions using earlier graph history. Their mean anomaly score ranks each product.',
+  logistic:'A class-balanced logistic regression scores the original 28-day activity features.',
+  always_positive:'This baseline flags every product, regardless of review activity.',
+  single_activity:'CatBoost uses 112-day activity features and the original single training window per product.',
+  expanded_activity:'CatBoost uses activity features with additional dated training windows per product.',
+  expanded_graph:'CatBoost adds shared-reviewer evidence from the training catalog to expanded activity training.',
+  hard_graph:'The coordination model gives extra training weight to background examples with activity and ratings similar to recorded cases.',
+  additive_graph:'A logistic model combines spline-transformed activity and reviewer-coordination features.',
+  additive_lifetime:'The additive model also includes observed age, lifetime review count, older reviews and active months.'
+};
+table('support',['Dataset','Distinct products','Training or evaluation rows','Products with a first recruitment post in the window'],[
+  ['Original training','train'],['Expanded training','expanded'],['Threshold calibration','calibrate'],['Validation','validation']
+].map(([label,role])=>{const g=data.support[role];return [label,g.products,g.rows,g.positive_products];}));
+const cohort=data.support.validation;
+const caseEvidence=__CASE_DATA__;
+__QUESTIONS_JS__
+__VISUALS__
+el('cohort').textContent=cohort.products+' validation products · '+cohort.positive_products+' with a first recorded recruitment post in the 28-day window.';
+function comparison(previous=el('reference').value){
+  const peers=keys.filter(k=>k!==key());
+  el('reference').replaceChildren(...peers.map(k=>new Option(names[k],k)));
+  const peer=peers.includes(previous)?previous:(key()==='frozen_tgat'?'boosted':'frozen_tgat');
+  el('reference').value=peer;
+  const result=data.methods[key()][rule()].validation, baseline=data.methods[peer][rule()].validation;
+  el('reference-name').textContent=names[peer];
+  for(const metric of ['recall','precision','f1']) el(metric).textContent=pct(result[metric]);
+  el('flags').textContent=result.flags;
+  el('caught').textContent=result.tp+' of '+cohort.positive_products+' recorded cases found';
+  el('precision-detail').textContent=result.tp+(result.tp===1?' match among ':' matches among ')+result.flags+' flags';
+  el('unmatched').textContent=result.fp+' without a matching record';
+  el('chosen').textContent=names[key()];
+  el('model-description').textContent=descriptions[key()];
+  el('case-model').textContent=names[key()]+' · '+el('policy').selectedOptions[0].textContent;
+  const caught=result.tp-baseline.tp, flags=result.flags-baseline.flags;
+  const delta=(value,noun)=>value===0?'the same number of '+noun+'s':Math.abs(value)+' '+(value>0?'more ':'fewer ')+noun+(Math.abs(value)===1?'':'s');
+  el('overview-finding').textContent=names[key()]+' caught '+result.tp+' of '+cohort.positive_products+' recorded cases and flagged '+result.flags+' products. Compared with '+names[peer]+', it caught '+delta(caught,'case')+' and issued '+delta(flags,'flag')+'.';
+  const plots=el('plots'); plots.replaceChildren();
+  for(const [field,label,total] of [['tp','Recorded cases found',cohort.positive_products],['flags','Products flagged',cohort.products]]){
+    const group=document.createElement('div'),title=document.createElement('h3'),pair=document.createElement('div');
+    title.textContent=label+' (of '+total+')';pair.className='pair';
+    for(const [name,value,isBaseline] of [[names[key()],result[field],false],[names[peer],baseline[field],true]]){
+      const track=document.createElement('div'),bar=document.createElement('i'),count=document.createElement('span');
+      track.className=isBaseline?'track baseline':'track';bar.style.width=100*value/total+'%';
+      track.append(bar);count.textContent=value;count.setAttribute('aria-label',name+' '+value);pair.append(track,count);
+    }
+    group.append(title,pair);plots.append(group);
+  }
+}
+function summary(){table('summary',['Model','Flagged','Matched','Unmatched','Missed','Precision','Recall','F1','Average precision'],
+keys.map(k=>{const m=data.methods[k][rule()].validation;return [names[k],m.flags,m.tp,m.fp,m.fn,pct(m.precision),pct(m.recall),pct(m.f1),pct(m.average_precision)];}));}
+function capacity(){const b=el('budget').value;
+const ranked=keys.map(k=>[names[k],data.methods[k].at_capacity[b]]).sort((a,c)=>c[1]-a[1]);
+drawBars('ranking',ranked,Math.min(Number(b),cohort.positive_products));
+const peer=el('reference').value;
+el('capacity-result').textContent='Recorded cases found with '+b+' slots: '+names[key()]+' ('+data.methods[key()].at_capacity[b]+') and '+names[peer]+' ('+data.methods[peer].at_capacity[b]+').';table('capacity',['Model','Slots','Matched','Precision'],
+keys.map(k=>{const n=data.methods[k].at_capacity[b];return [names[k],b,n,pct(n/b)];}));}
+function show(){const c=data.cases[Number(el('product').value)], f=c.features, res=data.methods[key()][rule()];
+evidence(c);
+const facts=el('facts');facts.replaceChildren();
+for(const [label,value] of [['Product ID',c.product],['Decision date (UTC)',c.cutoff],['Reviews in 28 days',f.reviews],['Distinct reviewers',f.reviewers]]){
+  const term=document.createElement('dt'),detail=document.createElement('dd');
+  term.textContent=label;detail.textContent=value;facts.append(term,detail);
+}
+const cut=res.validation.threshold, score=c.scores[key()], flagged=score>=cut;
+el('alert').textContent=flagged?'Flagged for review':'Below threshold';
+el('alert').classList.toggle('flagged',flagged);
+const digits=decisionDigits(score,cut);
+el('case-score').textContent=score.toFixed(digits);el('case-cut').textContent=cut.toFixed(digits);
+el('gauge-fill').style.width=100*score+'%';el('gauge-cut').style.left=100*cut+'%';
+el('score-reading').textContent='The model flags scores at or above '+cut.toFixed(digits)+'. The marker shows this calibrated threshold.';
+el('outcome').textContent='';el('reveal').textContent='Reveal recorded outcome';el('reveal').setAttribute('aria-expanded','false');
+const u=res.unmatched_outcomes;el('audit').textContent='Among unmatched flags: '+u.earlier_record+' had an earlier recruitment record, '+u.later_record+' had a later record, and '+u.no_record+' had no record. These dates are used only for retrospective evaluation.';
+el('transfer').textContent='Calibration: '+pct(res.calibration.precision)+' precision, '+pct(res.calibration.recall)+' recall. Validation at the same threshold: '+pct(res.validation.precision)+' precision, '+pct(res.validation.recall)+' recall.';
+table('errors',['Reviews','Products','Matched','Unmatched','Missed'],['1–2','3–9','10+'].map(v=>{const g=res.by_volume[v];return [v,g.products,g.matched,g.unmatched,g.missed];}));}
+keys.forEach(k=>el('model').add(new Option(names[k],k)));el('model').value='history_boosted';
+data.cases.forEach((c,i)=>el('product').add(new Option(c.product,i)));
+el('reveal').setAttribute('aria-controls','outcome');
+el('reveal').onclick=()=>{
+  const reveal=el('reveal').getAttribute('aria-expanded')!=='true';
+  const recorded=data.cases[Number(el('product').value)].recorded;
+  el('reveal').setAttribute('aria-expanded',String(reveal));
+  el('reveal').textContent=reveal?'Hide recorded outcome':'Reveal recorded outcome';
+  el('outcome').textContent=reveal?(recorded?'A first recruitment post was recorded in this window.':'No first recruitment post was recorded in this window. Recruitment may have gone unobserved.'):'';
+};
+const refresh=(peer)=>{comparison(peer);buildLab();buildHistogram();summary();capacity();diagnostics();show();};
+el('budget').onchange=()=>{capacity();saveReview();};
+el('reference').onchange=()=>{comparison();capacity();saveReview();browse();};
+el('policy').onchange=el('model').onchange=()=>{refresh();saveReview();};
+el('product').onchange=()=>{show();saveReview();};
+if(location.pathname.endsWith('/product-benchmark')){
+el('live').hidden=false;document.body.classList.remove('report-offline');
+let liveTicket=0;
+async function run(file){const ticket=++liveTicket;el('live-models').replaceChildren();el('live-result').textContent='Scoring dated reviews…';
+try{
+let raw;
+if(file){
+  raw=await file.text();
+  if(ticket!==liveTicket)return;
+  try { JSON.parse(raw); } catch { throw Error('This file contains invalid JSON. Open the example input to check the file format.'); }
+}
+let res;
+try {
+  res=await fetch(location.pathname+(file?'/score':'/replay'),file?{
+    method:'POST',headers:{'Content-Type':'application/json'},body:raw}:{cache:'no-store'});
+} catch {
+  throw Error('Could not reach the scoring service. Run start-product-phase1.cmd, keep its window open and try again.');
+}
+const result=await res.json().catch(()=>null);
+if(!result || typeof result!=='object')throw Error('The scoring service returned an unreadable response. Check the server and try again.');
+if(!res.ok){
+  const first=Array.isArray(result.detail)?result.detail[0]:null;
+  const field=first?.loc?.filter(v=>v!=='body').join('.');
+  throw Error(typeof result.detail==='string'?result.detail:(first?[field,first.msg].filter(Boolean).join(' — '):'Scoring service returned HTTP '+res.status+'.'));
+}
+if(ticket!==liveTicket)return;
+const m=result.models?.hard_graph;
+if(!m || !result.product || !result.as_of || Object.values(result.models).some(value=>
+  !Number.isFinite(value?.score) || ['high_recall','balanced_f1'].some(rule=>{
+    const point=value.operating_points?.[rule];
+    return !Number.isFinite(point?.threshold) || typeof point.flagged!=='boolean';
+  })))throw Error('The scoring response is incomplete. Check the Phase 1 model files and try again.');
+table('live-models',['Model','Score','Recall threshold','Decision','F1 threshold','Decision'],Object.entries(result.models).map(([k,value])=>{
+  const cells=[names[k]||k,value.score.toFixed(4)];
+  for(const policy of ['high_recall','balanced_f1']){
+    const point=value.operating_points[policy];
+    cells.push(point.threshold.toFixed(4),point.flagged?'Flagged':'Below cutoff');
+  }
+  return cells;
+}));
+el('live-result').textContent=result.product+' · '+result.as_of+' · weighted CatBoost score '+m.score.toFixed(4)+' · '+(m.operating_points.high_recall.flagged?'flagged':'below calibrated recall cutoff');
+}catch(e){if(ticket===liveTicket)el('live-result').textContent=e.message;}}
+el('rerun').onclick=()=>run();el('upload').onchange=e=>{const file=e.target.files[0];e.target.value='';if(file)run(file);};
+}
+openReviewPage();
+</script></body></html>

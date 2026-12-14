@@ -1,10 +1,63 @@
-# E-commerce anomaly detection · Phase 1
+# Phase 1 review · Detecting recruitment in Amazon product reviews
 
-This version scores an Amazon reviewer–product link using earlier review history. Use the tagged Phase 1 release for review. The upstream application and its historical metrics are preserved at `baseline/upstream-fdac653`. The Phase 1 dashboard also exposes the upstream application at `/legacy` when using the combined entry point.
+The Phase 1 product benchmark asks whether a product's review activity identifies a first documented recruitment post in the 28 days ending on the decision date. It compares 11 methods on 452 validation products, 42 of which have a matching record. An unmatched alert means the archive has no matching record in that window.
 
-## Phase 1 review
+## Start the review
 
-On Windows, run `start-phase1.cmd` from this checkout and keep its terminal open during the demo. The launcher sets its own working directory and looks for an environment that can import the app. On other platforms use the Uvicorn command below.
+On Windows run **[start-product-phase1.cmd](start-product-phase1.cmd)** in this checkout. Wait for Uvicorn to report startup, then open the [Phase 1 dashboard](http://127.0.0.1:8011/product-benchmark). Keep the terminal open for live scoring. A fresh environment needs Python 3.14 and the packages in `requirements-phase1.txt`. To run without the Windows launcher, use `python -m uvicorn phase1.api:app --host 127.0.0.1 --port 8011` from this directory.
+
+The [offline dashboard](reports/product_phase1/coordination-review.html) includes saved scores, model comparisons and case evidence. Live uploads and replay require the server. The [review PDF](reports/product_phase1/Phase-1-Product-Review.pdf) and [experimental report](reports/product_phase1/COMPLETION.md) document the study.
+
+## Five-minute walkthrough
+
+1. Open **Model overview**. Choose **Additive · coordination** and **Highest calibration F1**. Of 36 flags, 13 matched recorded recruitment. The model missed 29 of 42 recorded cases, giving 33.33% F1. The original product tree reached 25.55%. The paired uncertainty interval for the difference includes zero.
+2. Open **Investigation capacity**. Switch between 27 and 232 total investigation slots to see how many recorded cases each ranking catches at equal workload.
+3. Open **Decision evidence** with the same model and rule. Select **B07L4L5KQH** (detected) and then **B019M576XW** (missed). For each, compare its score with the threshold before revealing its recorded outcome.
+4. Open **Live scoring** and run the packaged case to recompute predictions from dated reviews. This panel reports the weighted CatBoost score. It uses a different model from the additive case walkthrough.
+
+## Investigating one reviewer
+
+Use the running [Reviewer lookup](http://127.0.0.1:8011/#reviewer). Paste a full Electronics reviewer ID, choose an example, or select a reviewer in **Review explorer**. The online **Review Q&A** search also accepts these IDs. A bookmark keeps the selected reviewer and product.
+
+| Question | Demonstration |
+| --- | --- |
+| Why did one reviewer receive different decisions? | Open [A3P9WO6BXBSM54](http://127.0.0.1:8011/#reviewer?id=A3P9WO6BXBSM54). Select each point to compare 0.8889 and 0.0313 with the 0.4214 threshold. Expand **What changed the score?** and use **Replay score** to reproduce the decision. |
+| Who reviewed the same products? | Choose [A2HDTOF8222KN3](http://127.0.0.1:8011/#reviewer?id=A2HDTOF8222KN3). Select a connected reviewer for the two sets of dates. Choose **Before selected review** to remove later and same-day links, keeping the selected interaction in view. |
+| Why is a score missing? | Choose [A3E7PG9CHDBICA](http://127.0.0.1:8011/#reviewer?id=A3E7PG9CHDBICA). One product had no earlier reviews. All three interactions occurred on the same day, so none could use the other two as history. |
+
+The local Electronics sample contains 20,000 reviews from 19,236 reviewers. Only 554 reviewers have multiple reviews here. The lookup covers the available sample, not a reviewer's entire Amazon account. TGAT scores individual interactions. Shared products alone cannot establish coordinated fraud. Aliases like R1 in the product benchmark are local to a product case and cannot be used as Electronics reviewer IDs.
+
+## Answering examiner questions
+
+Open [Review Q&A](http://127.0.0.1:8011/product-benchmark#questions) and choose **Present**. Press `/` to search the nine topics and `Esc` to exit presentation mode. This local search uses keywords and validation product IDs. The offline dashboard contains the same product evidence. Reviewer lookup and live replay need the local server.
+
+| Examiner question | Show this |
+|---|---|
+| How does the algorithm work? | Choose **Pipeline**. Select each step from feature extraction through calibration and validation. |
+| Why did this product trigger an alert? | Enter **B00003008E** with History tree and the high-recall rule. Select the feature bars to inspect the counts behind the score. |
+| Can you show a real reviewer connection? | Open [the graph for B083DL9WTK](http://127.0.0.1:8011/product-benchmark#questions?topic=graph&model=expanded_graph&product=B083DL9WTK). Select R3 or a partner product to see the review dates. |
+| What improved over TGAT? | Choose **TGAT comparison**. Compare precision and recall, then check how many cases each method finds with identical investigation budgets. |
+| Why is precision low? | Choose **Metrics** and select precision. Switch to recall, F1 or accuracy to see each calculation. |
+| Can you show a mistake? | Type **false negative**. Inspect a missed case, compare its score with the cutoff and reveal the record. |
+| What if we change the threshold? | Choose **Threshold**. Move the slider and reset it. The simulation cannot overwrite the calibrated results. |
+| What if the team has fewer slots? | Choose **Capacity**. Compare 27 and 232 total slots across the two validation dates. |
+| Did the model use future reviews? | Choose **Data leakage**. Select the dated windows, then explain the separate training, calibration, validation and reserved products. |
+
+## Get the standalone Phase 1 release
+
+```powershell
+git clone --single-branch --branch phase-1-baseline https://github.com/sanjais146/anomoly_detection.git phase1-review
+cd phase1-review
+.\start-product-phase1.cmd
+```
+
+The [project review and viva guide](reports/product_phase1/Phase-1-Project-Review-and-Viva.pdf) includes a five-minute demonstration. The reviewed source checkpoint is `c5f13eb`. This release keeps the product models, dashboard, reviewer lookup, interaction replay and early campaign experiments together on the original Phase 1 history. It excludes later-stage forecasting and discovery modules. The product scoring service defines its own review input schema.
+
+The historical interaction study scores an Amazon reviewer–product link using earlier review history. The upstream application and its historical metrics are preserved at commit `fdac653`. The Phase 1 dashboard also exposes the upstream application at `/legacy` when using the combined entry point.
+
+## Earlier interaction and campaign review
+
+Both Phase 1 Windows launchers open the same service on port 8011. Its sidebar includes the original watchlist, campaign benchmark, and TGAT research tools. The following commands are for the separate combined application.
 
 Start the combined app from this checkout with `python -m uvicorn app.main:app --host 127.0.0.1 --port 8000`. Open [Rolling evaluation](http://127.0.0.1:8000/phase1/#rolling-forecast). Select April 9 and product B083BC2VWW to inspect the fitted rank margin and reveal the April 14 recruitment post. Compare models over all 33 forecast dates or inspect an individual weekly refit. For an offline consistency check, run `python -m phase1.verify_rolling`.
 
@@ -54,7 +107,7 @@ python -m phase1.campaign_census public_reviews_dataset_cleaned.csv_.zip
 
 Preparation checks the SHA-256 of the first 20,000 raw Electronics lines and the full campaign ZIP. It writes four columns per event and sorts by UTC day and IDs. The second cohort comprises all reviews dated February 2020 in the cleaned release. It starts with an empty history. Campaign evidence is used by the separate descriptive census and product campaign benchmark. The original dashboard JSON is excluded from both experiments.
 
-### Restore the Git checkpoint
+### Restore the earlier interaction and campaign checkpoint
 
 ```sh
 git clone -b phase-1-baseline phase1-review.bundle review
